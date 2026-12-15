@@ -1202,73 +1202,73 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: AMD Ryzen™ 7000 series / AMD Ryzen™ 9000 series
 - **Processor System - Socket**: AM5
-- **Processor System - Max. Speed**: Ryzen 7000 / Up to 5.4 Ghz / Ryzen 9000 / Up to 5.7 Ghz
+- **Processor System - Max speed**: Ryzen 7000 / Up to 5.4 Ghz / Ryzen 9000 / Up to 5.7 Ghz
 - **Processor System - TDP**: 170W/120W 105W/ 65W
-- **Processor System - L2 Cache**: Up to 16MB
-- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - L2 cache**: Up to 16MB
+- **Processor System - L3 cache**: Up to 128MB
 - **Processor System - Chipset**: B650
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Technology**: 1
-- **Memory - Max. Capacity**: 1 (x4 slot)
-- **Memory - Socket**: - / 1 (M-Key)
-- **Graphics - Controller**: Ryzen 7000 / Dual Channel DDR5 5200MHz UDRAM / Ryzen 9000 / Dual Channel DDR5 5600MHz UDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: Ryzen 7000 / 128GB / up to 32GB per DIMM / Ryzen 9000 / 192GB / up to 48GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Radeon Graphics
-- **Graphics - Multiple Display**: Shared system memory
-- **TPM**: 2
-- **SATA - Max Data Transfer Rate**: 1 / -
-- **SATA - Channel**: 2 HDMI, HDMI+DP
-- **SATA - eSATA/mSATA**: 2 HDMI + 1 DP
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN 1~6: Intel I226V (523BF) / LAN 1~2: Intel I226V (523BL)
-- **Rear I/O - USB**: RJ45 x6 (523BF) / RJ45 x2 (523BFL)
-- **Rear I/O - Audio**: TPM 2.0
-- **Rear I/O - Serial**: 600 MB/S
-- **Rear I/O - PS/2**: 4
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - VGA**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
-- **Internal Connector - USB**: 4 (2 x RS-232 & 2 x RS-232/422/485)
-- **Internal Connector - eMMC/UFS**: 6
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x4**: 1
+- **Expansion Slot - PCIe x1**: 1 (x4 slot)
+- **Expansion Slot - mini-PCIe/ M.2**: - / 1 (M-Key)
+- **Memory - Technology**: Ryzen 7000 / Dual Channel DDR5 5200MHz UDRAM / Ryzen 9000 / Dual Channel DDR5 5600MHz UDRAM
+- **Memory - Max. Capacity**: Ryzen 7000 / 128GB / up to 32GB per DIMM / Ryzen 9000 / 192GB / up to 48GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM
+- **Graphics - Controller**: Radeon Graphics
+- **Graphics - VRAM**: Shared system memory
+- **Graphics - HDMI**: 2
+- **Graphics - DP/eDP**: 1 / -
+- **Graphics - Dual Display**: 2 HDMI, HDMI+DP
+- **Graphics - Triple Display**: 2 HDMI + 1 DP
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN 1~6: Intel I226V (523BF) / LAN 1~2: Intel I226V (523BL)
+- **Ethernet - Connector**: RJ45 x6 (523BF) / RJ45 x2 (523BFL)
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer**: 600 MB/S
+- **SATA - Channel**: 4
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - USB**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
+- **I/O Interface - Serial**: 4 (2 x RS-232 & 2 x RS-232/422/485)
+- **I/O Interface - Ethernet (GbE)**: 6
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-523E
-- **Mini-ITX**: DVT
+- **Micro-ATX**: DVT
 - **Form Factor**: Micro-ATX
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: AMD EPYC™ 4005 series
 - **Processor System - Socket**: AM5
-- **Processor System - Max. Speed**: Up to 5.7 Ghz
+- **Processor System - Max speed**: Up to 5.7 Ghz
 - **Processor System - TDP**: 170W/ 65W
-- **Processor System - L2 Cache**: Up to 16MB
-- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - L2 cache**: Up to 16MB
+- **Processor System - L3 cache**: Up to 128MB
 - **Processor System - Chipset**: B650
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Technology**: 1
-- **Memory - Max. Capacity**: 1 (x4 slot)
-- **Memory - Socket**: - / 1 (M-Key)
-- **Graphics - Controller**: Dual Channel DDR5 5600MHz UDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB / up to 48GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Radeon Graphics
-- **TPM**: 1 (ONLY for console management)
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN 1~6: Intel I226LM / (LAN5/6 optional PSE LAN)
-- **Rear I/O - USB**: RJ-45 x 6
-- **Rear I/O - Audio**: TPM 2.0
-- **Rear I/O - Serial**: 600 MB/S
-- **Rear I/O - PS/2**: 4
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - VGA**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
-- **Internal Connector - USB**: 4 (2 x RS-232 & 2 x RS-232/422/485)
-- **Internal Connector - eMMC/UFS**: 6
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x4**: 1
+- **Expansion Slot - PCIe x1**: 1 (x4 slot)
+- **Expansion Slot - mini-PCIe/ M.2**: - / 1 (M-Key)
+- **Memory - Technology**: Dual Channel DDR5 5600MHz UDRAM
+- **Memory - Max. Capacity**: 192GB / up to 48GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM
+- **Graphics - Controller**: Radeon Graphics
+- **Graphics - HDMI**: 1 (ONLY for console management)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN 1~6: Intel I226LM / (LAN5/6 optional PSE LAN)
+- **Ethernet - Connector**: RJ-45 x 6
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer**: 600 MB/S
+- **SATA - Channel**: 4
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - USB**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
+- **I/O Interface - Serial**: 4 (2 x RS-232 & 2 x RS-232/422/485)
+- **I/O Interface - Ethernet (GbE)**: 6
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-522 A2
@@ -1276,64 +1276,64 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: AMD Ryzen™ 5000 series
 - **Processor System - Socket**: AM4
-- **Processor System - Max. Speed**: Up to 3.9 Ghz
+- **Processor System - Max speed**: Up to 3.9 Ghz
 - **Processor System - TDP**: 105W/ 65W
-- **Processor System - L3 Cache**: Up to 64MB
+- **Processor System - L3 cache**: Up to 64MB
 - **Processor System - Chipset**: X570
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Technology**: 2
-- **Memory - Socket**: - / 2 (M-Key & E-Key)
-- **Graphics - Controller**: Dual Channel DDR4 2666MHz UDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Radeon Graphics (APU only)
-- **Graphics - Multiple Display**: Shared system memory
-- **Ethernet - Interface**: 1
-- **TPM**: 1
-- **SATA - Max Data Transfer Rate**: 1 / -
-- **SATA - eSATA/mSATA**: VGA+DP+HDMI / (with CPU 5600G/5700G only)
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN 1/2: Intel® I226LM / LAN 3/4: RTL8119i
-- **Rear I/O - USB**: RJ-45 x 4
-- **Rear I/O - Audio**: TPM 2.0
-- **Rear I/O - Serial**: 600 MB/S
-- **Rear I/O - PS/2**: 4
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - LVDS/eDP**: 1
-- **Internal Connector - VGA**: 8 x USB 3.2 Gen 2 / 3 x USB 2.0
-- **Internal Connector - USB**: 6 (4 x RS-232; 2 x RS-232/422/485)
-- **Internal Connector - eMMC/UFS**: 4
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x4**: 2
+- **Expansion Slot - mini-PCIe/ M.2**: - / 2 (M-Key & E-Key)
+- **Memory - Technology**: Dual Channel DDR4 2666MHz UDRAM
+- **Memory - Max. Capacity**: 128GB / up to 32GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM
+- **Graphics - Controller**: Radeon Graphics (APU only)
+- **Graphics - VRAM**: Shared system memory
+- **Graphics - VGA**: 1
+- **Graphics - HDMI**: 1
+- **Graphics - DP/eDP**: 1 / -
+- **Graphics - Triple Display**: VGA+DP+HDMI / (with CPU 5600G/5700G only)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN 1/2: Intel® I226LM / LAN 3/4: RTL8119i
+- **Ethernet - Connector**: RJ-45 x 4
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer**: 600 MB/S
+- **SATA - Channel**: 4
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - VGA**: 1
+- **I/O Interface - USB**: 8 x USB 3.2 Gen 2 / 3 x USB 2.0
+- **I/O Interface - Serial**: 6 (4 x RS-232; 2 x RS-232/422/485)
+- **I/O Interface - Ethernet (GbE)**: 4
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-593
-- **Mini-ITX**: DVT
+- **Micro-ATX**: DVT
 - **Form Factor**: Micro-ATX
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: AMD EPYC™ 7003 series
 - **Processor System - Socket**: SP6
-- **Processor System - Max. Speed**: Up to 3.1 Ghz
+- **Processor System - Max speed**: Up to 3.1 Ghz
 - **Processor System - TDP**: 200W/180W / 160W/125W / 100W
-- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - L3 cache**: Up to 128MB
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 4
-- **Memory - Socket**: - /2 x M-key
-- **Graphics - Controller**: Six Channel DDR5 up to 4800 MHz RDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 576GB / up to 96GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 6 x 288-pin DIMM
-- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
-- **Rear I/O - Ethernet**: LAN1~2: 2.5GbE Intel i226-LM  / LAN3~4: 10GbE Intel X710-AT2
-- **Rear I/O - USB**: RJ-45 x 4
-- **Rear I/O - Audio**: TPM 2.0
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - VGA**: 5 x USB 3.2 Gen 1
-- **Internal Connector - USB**: 1 x RS-232
-- **Internal Connector - eMMC/UFS**: 4
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 4
+- **Expansion Slot - mini-PCIe/ M.2**: - /2 x M-key
+- **Memory - Technology**: Six Channel DDR5 up to 4800 MHz RDRAM
+- **Memory - Max. Capacity**: 576GB / up to 96GB per DIMM
+- **Memory - Socket**: 6 x 288-pin DIMM
+- **Ethernet - Interface**: 10/100/1000/10GbE Mbps
+- **Ethernet - Controller**: LAN1~2: 2.5GbE Intel i226-LM  / LAN3~4: 10GbE Intel X710-AT2
+- **Ethernet - Connector**: RJ-45 x 4
+- **TPM**: TPM 2.0
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - USB**: 5 x USB 3.2 Gen 1
+- **I/O Interface - Serial**: 1 x RS-232
+- **I/O Interface - Ethernet (GbE)**: 4
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class A
 
 ### AIMB-592
@@ -1341,68 +1341,68 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: AMD EPYC™ 7003 series
 - **Processor System - Socket**: SP3
-- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - Max speed**: up to 3.7 Ghz
 - **Processor System - TDP**: 155W/225W
-- **Processor System - L3 Cache**: Up to 256MB
+- **Processor System - L3 cache**: Up to 256MB
 - **Processor System - BIOS**: AMI BIOS 256 Mbit SPI
-- **Expansion Slot - Mini PCIe**: 4
-- **Memory - Socket**: - /1 x M-key
-- **Graphics - Controller**: Six Channel DDR4 up to 3200 MHz RDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 768GB / up to 128GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 6 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: BMC  (AST2500/AST2510)
-- **Ethernet - Interface**: 1
-- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
-- **Rear I/O - Ethernet**: LAN1~2: 2.5GbE Intel i226-LM / LAN3~4: 10GbE Intel X550 / LAN5: BMC LAN
-- **Rear I/O - USB**: RJ45 x5 (592SF) / RJ45 x2 (592SL)
-- **Rear I/O - Audio**: TPM2.0
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 8
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - LVDS/eDP**: 1
-- **Internal Connector - VGA**: 5 x USB 3.2 Gen 1
-- **Internal Connector - USB**: 1 x RS-232
-- **Internal Connector - eMMC/UFS**: 5
-- **Certification**: 8-bit GPIO
-- **Certification**: ATX input
+- **Expansion Slot - PCIe x16**: 4
+- **Expansion Slot - mini-PCIe/ M.2**: - /1 x M-key
+- **Memory - Technology**: Six Channel DDR4 up to 3200 MHz RDRAM
+- **Memory - Max. Capacity**: 768GB / up to 128GB per DIMM
+- **Memory - Socket**: 6 x 288-pin DIMM
+- **Graphics - Controller**: BMC  (AST2500/AST2510)
+- **Graphics - VGA**: 1
+- **Ethernet - Interface**: 10/100/1000/10GbE Mbps
+- **Ethernet - Controller**: LAN1~2: 2.5GbE Intel i226-LM / LAN3~4: 10GbE Intel X550 / LAN5: BMC LAN
+- **Ethernet - Connector**: RJ45 x5 (592SF) / RJ45 x2 (592SL)
+- **TPM**: TPM2.0
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 8
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - VGA**: 1
+- **I/O Interface - USB**: 5 x USB 3.2 Gen 1
+- **I/O Interface - Serial**: 1 x RS-232
+- **I/O Interface - Ethernet (GbE)**: 5
+- **I/O Interface - GPIO**: 8-bit GPIO
+- **Power Input**: ATX input
 - **Certification**: CE/FCC Class B
 
 ### AIMB-589
-- **Mini-ITX**: DVT
+- **Micro-ATX**: DVT
 - **Form Factor**: Micro-ATX
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: Intel® Core™ Ultra Series 2
 - **Processor System - Socket**: LGA1851
-- **Processor System - Max. Speed**: Up to 5.6 Ghz
+- **Processor System - Max speed**: Up to 5.6 Ghz
 - **Processor System - TDP**: 65W/35W
-- **Processor System - L3 Cache**: Up to 30MB
+- **Processor System - L3 cache**: Up to 30MB
 - **Processor System - Chipset**: Intel® W880/Q870
 - **Processor System - BIOS**: AMI EFI 512Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 2
-- **Memory - Technology**: 2
-- **Memory - Socket**: - /2 x M-key
-- **Graphics - Controller**: Dual Channel DDR5 up to 5600 MT/s
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB/ up to 48GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Intel® Xe LPG
-- **TPM**: 1
-- **SATA - Max Data Transfer Rate**: 2 / 1
-- **SATA - Channel**: DP + HDMI, DP + DP, DP + eDP, HDMI + eDP
-- **SATA - eSATA/mSATA**: DP + DP + HDMI, DP + DP + eDP, / DP + HDMI + eDP
-- **Rear I/O - VGA/DVI/HDMI/DP**: DP + DP + HDMI + Edp
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN 1: Intel I226LM / LAN 2: Intel I226V / LAN 3~4: Intel I210AT
-- **Rear I/O - USB**: RJ45 x4 (589WF) / RJ45 x2 (589QM)
-- **Rear I/O - Audio**: TPM 2.0
-- **Rear I/O - Serial**: 600 MB/S
-- **Rear I/O - PS/2**: 8
-- **Rear I/O - DC Jack**: -/-
-- **Internal Connector - VGA**: AIMB-589WF: / 1 x USB4 Gen 3×2 40Gbps Type-C / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0 / AIMB-589QM: / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0
-- **Internal Connector - USB**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
-- **Internal Connector - eMMC/UFS**: 4
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 2
+- **Expansion Slot - PCIe x4**: 2
+- **Expansion Slot - mini-PCIe/ M.2**: - /2 x M-key
+- **Memory - Technology**: Dual Channel DDR5 up to 5600 MT/s
+- **Memory - Max. Capacity**: 192GB/ up to 48GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM
+- **Graphics - Controller**: Intel® Xe LPG
+- **Graphics - HDMI**: 1
+- **Graphics - DP/eDP**: 2 / 1
+- **Graphics - Dual Display**: DP + HDMI, DP + DP, DP + eDP, HDMI + eDP
+- **Graphics - Triple Display**: DP + DP + HDMI, DP + DP + eDP, / DP + HDMI + eDP
+- **Graphics - Quad Display**: DP + DP + HDMI + Edp
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN 1: Intel I226LM / LAN 2: Intel I226V / LAN 3~4: Intel I210AT
+- **Ethernet - Connector**: RJ45 x4 (589WF) / RJ45 x2 (589QM)
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer**: 600 MB/S
+- **SATA - Channel**: 8
+- **SATA - mSATA/M.2**: -/-
+- **I/O Interface - USB**: AIMB-589WF: / 1 x USB4 Gen 3×2 40Gbps Type-C / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0 / AIMB-589QM: / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0
+- **I/O Interface - Serial**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
+- **I/O Interface - Ethernet (GbE)**: 4
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-588 B1
@@ -1410,37 +1410,37 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: Core Series 2 & 14th/13th/12th Gen Intel® Core™ Desktop
 - **Processor System - Socket**: LGA1700
-- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
+- **Processor System - Max speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
 - **Processor System - TDP**: 65W/60W/46W/35W
-- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - L3 cache**: Up to 36MB
 - **Processor System - Chipset**: Intel® R680E/Q670E/H610E
 - **Processor System - BIOS**: AMI EFI 256Mbit SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Expansion Slot - PCIe**: 1 (R optional)
-- **Memory - Technology**: 2
-- **Memory - Socket**: 1 x M-key
-- **Graphics - Controller**: Dual Channel DDR5 up to 4400 MT/s
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB/ up to 48GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Intel® UHD Graphics
-- **TPM**: 1
-- **SATA - Max Data Transfer Rate**: 1 / 1
-- **SATA - Channel**: DP + HDMI, DP + DP, DP / + eDP, HDMI + eDP
-- **SATA - eSATA/mSATA**: DP + DP + HDMI, DP + DP / + eDP, / DP + HDMI + eDP
-- **Rear I/O - VGA/DVI/HDMI/DP**: DP + DP + HDMI + eDP / (R/Q sku)
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN1: Intel® I219LM / LAN2: Intel® I226LM / LAN3: Intel® I226LM / LAN4: Intel® I226LM
-- **Rear I/O - USB**: RJ45 x2 (588QM) / RJ45 x4 (588RF) / RJ45 x1 (588HL)
-- **Rear I/O - Audio**: TPM2.0
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 8
-- **Rear I/O - DC Jack**: - / 1 (M-key)
-- **Internal Connector - VGA**: AIMB-588QM: 4 USB 3.2 Gen2 type A; 1 USB 3.2 Gen1 type A; 1 USB3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588RF: 5 USB 3.2 Gen2 type A; 1 USB 3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588HL: 2 USB 3.2 Gen2 type A; 4 USB 2.0
-- **Internal Connector - USB**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
-- **Internal Connector - eMMC/UFS**: Up to 4 (1 x 1GbE, 3 x 2.5GbE)
-- **Power Input**: Mic-in/ Line-out
-- **Certification**: 8-bit GPIO
-- **Certification**: ATX input
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x 8**: 1 (R optional)
+- **Expansion Slot - PCIe x4**: 2
+- **Expansion Slot - mini-PCIe/ M.2**: 1 x M-key
+- **Memory - Technology**: Dual Channel DDR5 up to 4400 MT/s
+- **Memory - Max. Capacity**: 192GB/ up to 48GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - HDMI**: 1
+- **Graphics - DP/eDP**: 1 / 1
+- **Graphics - Dual Display**: DP + HDMI, DP + DP, DP / + eDP, HDMI + eDP
+- **Graphics - Triple Display**: DP + DP + HDMI, DP + DP / + eDP, / DP + HDMI + eDP
+- **Graphics - Quad Display**: DP + DP + HDMI + eDP / (R/Q sku)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM / LAN2: Intel® I226LM / LAN3: Intel® I226LM / LAN4: Intel® I226LM
+- **Ethernet - Connector**: RJ45 x2 (588QM) / RJ45 x4 (588RF) / RJ45 x1 (588HL)
+- **TPM**: TPM2.0
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 8
+- **SATA - mSATA/M.2**: - / 1 (M-key)
+- **I/O Interface - USB**: AIMB-588QM: 4 USB 3.2 Gen2 type A; 1 USB 3.2 Gen1 type A; 1 USB3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588RF: 5 USB 3.2 Gen2 type A; 1 USB 3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588HL: 2 USB 3.2 Gen2 type A; 4 USB 2.0
+- **I/O Interface - Serial**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
+- **I/O Interface - Ethernet (GbE)**: Up to 4 (1 x 1GbE, 3 x 2.5GbE)
+- **I/O Interface - Audio**: Mic-in/ Line-out
+- **I/O Interface - GPIO**: 8-bit GPIO
+- **Power Input**: ATX input
 - **Certification**: CE/FCC Class B
 
 ### AIMB-587
@@ -1448,40 +1448,40 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 10th Gen Intel® Xeon®/ Core™ Desktop
 - **Processor System - Socket**: LGA1200
-- **Processor System - Max. Speed**: up to 3.8 Ghz
+- **Processor System - Max speed**: up to 3.8 Ghz
 - **Processor System - TDP**: 95W/ 80W/ 65W/ 58W/ 35W
-- **Processor System - L3 Cache**: up to 20MB
+- **Processor System - L3 cache**: up to 20MB
 - **Processor System - Chipset**: Q470E/ W480E/ H420
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Expansion Slot - PCIe**: 1 (F/WG2/QG2 option)
-- **Memory - Technology**: 1
-- **Memory - Max. Capacity**: 1
-- **Memory - Socket**: - / 1(M-Key for QG2/F/ WG2)
-- **Graphics - Controller**: Dual Channel DDR4 2400/2666/2933 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM (QG2/F/ WG2), / 2 x 288-pin DIMM (L)
-- **Graphics - Type-C Alt.**: Intel® HD Graphics
-- **Graphics - Multiple Display**: Shared system memory up to 1GB
-- **Ethernet - Interface**: 1 (WG2/QG2/L option)
-- **SATA - Max Data Transfer Rate**: 2/1 (WG2/L option)
-- **SATA - Channel**: DP++ + VGA, DP++ + DP++ DP++ + eDP, VGA + eDP
-- **SATA - eSATA/mSATA**: DP++ + DP++ + VGA, DP++ + DP++ + eDP, DP++ + VGA + eDP
-- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
-- **Rear I/O - Ethernet**: LAN1: Intel® I219LM / LAN2: Intel® I210 / LAN3/4: X550-AT2
-- **Rear I/O - USB**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2) / RJ 45 x 4 (F)
-- **Rear I/O - Audio**: Optional
-- **Rear I/O - Serial**: 600 MB/S
-- **Rear I/O - PS/2**: 6 -QG2 SKU; 8 - WG2/F SKU (SW RAID)
-- **Rear I/O - DC Jack**: - / 1 (M-Key)
-- **Internal Connector - LVDS/eDP**: 1 (QG2/WG2/L)
-- **Internal Connector - VGA**: 6 x USB2.0 / 6 x USB3.2 Gen1 / 4 x USB3.2 Gen2
-- **Internal Connector - USB**: F/QG2 SKU: 6 (5 x RS-232, 1 x RS-232/422/485) / WG2/L SKU: 2 (1 x RS-232, 1 x RS-232/422/485)
-- **Internal Connector - SATA**: 1 (on board)
-- **Internal Connector - eMMC/UFS**: Up to 4 (2 x 1GbE, 2 x 10GbE)
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 16-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x 8**: 1 (F/WG2/QG2 option)
+- **Expansion Slot - PCIe x4**: 1
+- **Expansion Slot - PCIe x1**: 1
+- **Expansion Slot - mini-PCIe/ M.2**: - / 1(M-Key for QG2/F/ WG2)
+- **Memory - Technology**: Dual Channel DDR4 2400/2666/2933 MHz SDRAM
+- **Memory - Max. Capacity**: 128GB / up to 32GB per DIMM
+- **Memory - Socket**: 4 x 288-pin DIMM (QG2/F/ WG2), / 2 x 288-pin DIMM (L)
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VRAM**: Shared system memory up to 1GB
+- **Graphics - VGA**: 1 (WG2/QG2/L option)
+- **Graphics - DP/eDP**: 2/1 (WG2/L option)
+- **Graphics - Dual Display**: DP++ + VGA, DP++ + DP++ DP++ + eDP, VGA + eDP
+- **Graphics - Triple Display**: DP++ + DP++ + VGA, DP++ + DP++ + eDP, DP++ + VGA + eDP
+- **Ethernet - Interface**: 10/100/1000/10GbE Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM / LAN2: Intel® I210 / LAN3/4: X550-AT2
+- **Ethernet - Connector**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2) / RJ 45 x 4 (F)
+- **TPM**: Optional
+- **SATA - Max Data Transfer**: 600 MB/S
+- **SATA - Channel**: 6 -QG2 SKU; 8 - WG2/F SKU (SW RAID)
+- **SATA - mSATA/M.2**: - / 1 (M-Key)
+- **I/O Interface - VGA**: 1 (QG2/WG2/L)
+- **I/O Interface - USB**: 6 x USB2.0 / 6 x USB3.2 Gen1 / 4 x USB3.2 Gen2
+- **I/O Interface - Serial**: F/QG2 SKU: 6 (5 x RS-232, 1 x RS-232/422/485) / WG2/L SKU: 2 (1 x RS-232, 1 x RS-232/422/485)
+- **I/O Interface - PS/2**: 1 (on board)
+- **I/O Interface - Ethernet (GbE)**: Up to 4 (2 x 1GbE, 2 x 10GbE)
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 16-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-586
@@ -1489,39 +1489,39 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 8th/9th Gen Intel® Xeon®/ Core™ Desktop
 - **Processor System - Socket**: LGA1151
-- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - Max speed**: up to 3.7 Ghz
 - **Processor System - TDP**: 80W/ 71W/ 65W/ 35W
-- **Processor System - L3 Cache**: Up to 16MB
+- **Processor System - L3 cache**: Up to 16MB
 - **Processor System - Chipset**: Intel® Q370/ C246/H310
 - **Processor System - BIOS**: AMI EFI 256Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1 (QG2/L: x16 link, WG2: x8 link)
-- **Expansion Slot - PCIe**: 1 (WG2 only)
-- **Memory - Technology**: 1
-- **Memory - Max. Capacity**: 1 (QG2/WG2 only)
-- **Memory - Socket**: -/ 2 (M-Key & E-Key, QG2/WG2 only)
-- **Graphics - Controller**: Dual Channel DDR4 2400/2666 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288 pin U DIMM (QG2/WG2) / 2 x 288 pin U DIMM (L)
-- **Graphics - Type-C Alt.**: Intel® HD Graphics
-- **Graphics - Multiple Display**: Shared system memory up to 1GB
-- **TPM**: 1 (QG2/WG2 for optional HDMI 2.0a)
-- **SATA - Max Data Transfer Rate**: 2 / 1 (L: eDP is option)
-- **SATA - Channel**: DP++ + HDMI, DP++ + DP++, DP++ + eDP/LVDS, HDMI + eDP/LVDS
-- **SATA - eSATA/mSATA**: DP++ + DP++ + HDMI, DP++ + DP++ + eDP/LVDS, DP++ + HDMI + eDP/LVDS
-- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
-- **Rear I/O - Ethernet**: LAN1: Intel® I219LM LAN2: Intel® I220 / LAN3/4: RTL8111H
-- **Rear I/O - USB**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2)
-- **Rear I/O - Audio**: Optional
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 6 (QG2); 8 (WG2), 1 colay with M.2 M key; 4 (L)
-- **Rear I/O - DC Jack**: - / 1 M-Key, 1 E-Key
-- **Internal Connector - VGA**: 4 x USB3.1, 2 x USB3.0 (QG2/WG2 SKU) / 4 x USB3.0 (L SKU) / 6 x USB2.0 ( all SKU has option with added 2 x USB2.0)
-- **Internal Connector - USB**: 5 (4 x RS-232, 1 x RS-232/422/485 with auto flow control supported on QG2/WG2) / 1 (1 x RS-232/422/485with auto flow control supported on L )
-- **Internal Connector - SATA**: 1 (on board)
-- **Internal Connector - eMMC/UFS**: 4 (2 optional)
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 16-bit
-- **Certification**: ATX or 12V DC-in Internal: ATX 24-pin+4-pin(12V) or / 8-pin(12V)
+- **Expansion Slot - PCIe x16**: 1 (QG2/L: x16 link, WG2: x8 link)
+- **Expansion Slot - PCIe x 8**: 1 (WG2 only)
+- **Expansion Slot - PCIe x4**: 1
+- **Expansion Slot - PCIe x1**: 1 (QG2/WG2 only)
+- **Expansion Slot - mini-PCIe/ M.2**: -/ 2 (M-Key & E-Key, QG2/WG2 only)
+- **Memory - Technology**: Dual Channel DDR4 2400/2666 MHz SDRAM
+- **Memory - Max. Capacity**: 128GB / up to 32GB per DIMM
+- **Memory - Socket**: 4 x 288 pin U DIMM (QG2/WG2) / 2 x 288 pin U DIMM (L)
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VRAM**: Shared system memory up to 1GB
+- **Graphics - HDMI**: 1 (QG2/WG2 for optional HDMI 2.0a)
+- **Graphics - DP/eDP**: 2 / 1 (L: eDP is option)
+- **Graphics - Dual Display**: DP++ + HDMI, DP++ + DP++, DP++ + eDP/LVDS, HDMI + eDP/LVDS
+- **Graphics - Triple Display**: DP++ + DP++ + HDMI, DP++ + DP++ + eDP/LVDS, DP++ + HDMI + eDP/LVDS
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I220 / LAN3/4: RTL8111H
+- **Ethernet - Connector**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2)
+- **TPM**: Optional
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 6 (QG2); 8 (WG2), 1 colay with M.2 M key; 4 (L)
+- **SATA - mSATA/M.2**: - / 1 M-Key, 1 E-Key
+- **I/O Interface - USB**: 4 x USB3.1, 2 x USB3.0 (QG2/WG2 SKU) / 4 x USB3.0 (L SKU) / 6 x USB2.0 ( all SKU has option with added 2 x USB2.0)
+- **I/O Interface - Serial**: 5 (4 x RS-232, 1 x RS-232/422/485 with auto flow control supported on QG2/WG2) / 1 (1 x RS-232/422/485with auto flow control supported on L )
+- **I/O Interface - PS/2**: 1 (on board)
+- **I/O Interface - Ethernet (GbE)**: 4 (2 optional)
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 16-bit
+- **Power Input**: ATX or 12V DC-in Internal: ATX 24-pin+4-pin(12V) or / 8-pin(12V)
 - **Certification**: CE/FCC Class B
 
 ### AIMB-585 SV
@@ -1529,40 +1529,40 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 6th/7th Gen Intel® Xeon®/ Core™ Desktop
 - **Processor System - Socket**: LGA1151
-- **Processor System - Max. Speed**: up to 3.8 Ghz
+- **Processor System - Max speed**: up to 3.8 Ghz
 - **Processor System - TDP**: 80W/ 65W/ 51W/ 35W
-- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - L3 cache**: Up to 8MB
 - **Processor System - Chipset**: C236
 - **Processor System - BIOS**: AMI EFI 128Mbit, SPI
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Technology**: 1(L SKU: 0)
-- **Memory - Socket**: 1/-
-- **Graphics - Controller**: Dual Channel DDR4 2133 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB/ up to 16GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin UDIMM (can up to 4 DIMM)
-- **Graphics - Type-C Alt.**: Intel® HD Graphics
-- **Graphics - Multiple Display**: Shared system memory up to 1GB
-- **Ethernet - Interface**: 1 (optional)
-- **Ethernet - Connector**: 1
-- **TPM**: 1 (QG2/WG2 for optional HDMI 2.0a)
-- **SATA - Max Data Transfer Rate**: support max resolution / 1 (option)
-- **SATA - Channel**: DP++ + HDMI, DP++ + DVI-D, DP++ + eDP/ VGA, HDMI + DVI-D, HDMI + eDP/ VGA, eDP, VGA + DVI-D
-- **SATA - eSATA/mSATA**: eDP/ VGA + DP++ + HDMI, eDP/ VGA + HDMI + DVI-D, DP++ + / eDP/ VGA + DVI-D, DVI-D + DP++ + HDMI
-- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
-- **Rear I/O - Ethernet**: LAN1: Intel® I219LM LAN2: Intel® I210AT
-- **Rear I/O - USB**: RJ-45 x2
-- **Rear I/O - Audio**: Optional
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 8
-- **Rear I/O - DC Jack**: 1 / -
-- **Internal Connector - LVDS/eDP**: 1 (on board, option)
-- **Internal Connector - VGA**: 10 x USB3.0 (QG2/WG2 optional with added 2 x USB3.0) / 2 x USB2.0 (L default has 4 x USB2.0)
-- **Internal Connector - USB**: 2 (2 x RS-232, 1 x RS-422/485 BOM change)
-- **Internal Connector - SATA**: 1 (on board)
-- **Internal Connector - eMMC/UFS**: 2
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 16-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x4**: 1(L SKU: 0)
+- **Expansion Slot - mini-PCIe/ M.2**: 1/-
+- **Memory - Technology**: Dual Channel DDR4 2133 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB/ up to 16GB per DIMM
+- **Memory - Socket**: 2 x 288-pin UDIMM (can up to 4 DIMM)
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VRAM**: Shared system memory up to 1GB
+- **Graphics - VGA**: 1 (optional)
+- **Graphics - DVI-D**: 1
+- **Graphics - HDMI**: 1 (QG2/WG2 for optional HDMI 2.0a)
+- **Graphics - DP/eDP**: support max resolution / 1 (option)
+- **Graphics - Dual Display**: DP++ + HDMI, DP++ + DVI-D, DP++ + eDP/ VGA, HDMI + DVI-D, HDMI + eDP/ VGA, eDP, VGA + DVI-D
+- **Graphics - Triple Display**: eDP/ VGA + DP++ + HDMI, eDP/ VGA + HDMI + DVI-D, DP++ + / eDP/ VGA + DVI-D, DVI-D + DP++ + HDMI
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210AT
+- **Ethernet - Connector**: RJ-45 x2
+- **TPM**: Optional
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 8
+- **SATA - mSATA/M.2**: 1 / -
+- **I/O Interface - VGA**: 1 (on board, option)
+- **I/O Interface - USB**: 10 x USB3.0 (QG2/WG2 optional with added 2 x USB3.0) / 2 x USB2.0 (L default has 4 x USB2.0)
+- **I/O Interface - Serial**: 2 (2 x RS-232, 1 x RS-422/485 BOM change)
+- **I/O Interface - PS/2**: 1 (on board)
+- **I/O Interface - Ethernet (GbE)**: 2
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 16-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 4-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-508
@@ -1570,39 +1570,39 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
 - **Processor System - Socket**: LGA1700
-- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 5.5 GHz
+- **Processor System - Max speed**: P-core up to 5.8 GHz / E-core up to 5.5 GHz
 - **Processor System - TDP**: 65W/60W/46W/35W
-- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - L3 cache**: Up to 36MB
 - **Processor System - Chipset**: Intel® H610E
 - **Processor System - BIOS**: AMI EFI 256Mbit SPI
-- **Expansion Slot - M.2**: 2
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Technology**: 1
-- **Memory - Socket**: 1 x M-key
-- **Graphics - Controller**: Dual Channel DDR4 3200 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB/ up to 32GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Intel® UHD Graphics
-- **Graphics - Multiple Display**: 1/-/1/1
-- **Ethernet - Interface**: 1
-- **TPM**: 1
-- **SATA - Max Data Transfer Rate**: 1 / 1
-- **SATA - Channel**: DP +VGA, DP+eDP, DP +HDMI, HDMI + eDP, HDMI + VGA, eDP+VGA
-- **SATA - eSATA/mSATA**: eDP+HDMI+DP, eDP+VGA+DP, HDMI+DP+VGA, HDMI+eDP+VGA
-- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
-- **Rear I/O - Ethernet**: LAN1: Intel® I219V / LAN2: Intel® I226V
-- **Rear I/O - USB**: RJ-45 x 2
-- **Rear I/O - Audio**: Optional
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 4
-- **Rear I/O - DC Jack**: - / 1 (M-key)
-- **Internal Connector - LVDS/eDP**: 1
-- **Internal Connector - VGA**: 8 x USB3.2 Gen1 / 4 x USB2.0
-- **Internal Connector - USB**: 9 (AIMB-508HF); 4 (AIMB-508HL)
-- **Internal Connector - eMMC/UFS**: 2 (1 x 1GbE, 1 x 2.5GbE)
-- **Power Input**: Mic-in, Line-out, Line-in
-- **Certification**: 8-bit GPIO
-- **Certification**: ATX input
+- **Expansion Slot - PCI**: 2
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x4**: 1
+- **Expansion Slot - mini-PCIe/ M.2**: 1 x M-key
+- **Memory - Technology**: Dual Channel DDR4 3200 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB/ up to 32GB per DIMM
+- **Memory - Socket**: 2 x 288-pin DIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VRAM**: 1/-/1/1
+- **Graphics - VGA**: 1
+- **Graphics - HDMI**: 1
+- **Graphics - DP/eDP**: 1 / 1
+- **Graphics - Dual Display**: DP +VGA, DP+eDP, DP +HDMI, HDMI + eDP, HDMI + VGA, eDP+VGA
+- **Graphics - Triple Display**: eDP+HDMI+DP, eDP+VGA+DP, HDMI+DP+VGA, HDMI+eDP+VGA
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219V / LAN2: Intel® I226V
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 4
+- **SATA - mSATA/M.2**: - / 1 (M-key)
+- **I/O Interface - VGA**: 1
+- **I/O Interface - USB**: 8 x USB3.2 Gen1 / 4 x USB2.0
+- **I/O Interface - Serial**: 9 (AIMB-508HF); 4 (AIMB-508HL)
+- **I/O Interface - Ethernet (GbE)**: 2 (1 x 1GbE, 1 x 2.5GbE)
+- **I/O Interface - Audio**: Mic-in, Line-out, Line-in
+- **I/O Interface - GPIO**: 8-bit GPIO
+- **Power Input**: ATX input
 - **Certification**: CE/FCC Class B
 
 ### AIMB-506 A3
@@ -1610,84 +1610,85 @@
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 8th/9th Gen Intel® Xeon®/ Core™ Desktop
 - **Processor System - Socket**: LGA1151
-- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - Max speed**: up to 3.7 Ghz
 - **Processor System - TDP**: 65W/ 58W/ 35W
-- **Processor System - L3 Cache**: Up to 12MB
+- **Processor System - L3 cache**: Up to 12MB
 - **Processor System - Chipset**: Intel® H310
 - **Processor System - BIOS**: AMI EFI 128Mbit, SPI
-- **Expansion Slot - M.2**: 2 (L SKU: 0)
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Max. Capacity**: 1
-- **Memory - Socket**: -/ 1 (B-Key, L SKU:0)
-- **Graphics - Controller**: Dual Channel DDR4 2666 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB / up to 32GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Intel® HD Graphics
-- **Graphics - Multiple Display**: Shared system memory up to 1GB
-- **Ethernet - Interface**: 1
-- **Ethernet - Controller**: Dual Channel 48-bit LVDS (optional)
-- **Ethernet - Connector**: 1
-- **SATA - Max Data Transfer Rate**: 1/1 ( G2/ L SKU without eDP)
-- **SATA - Channel**: DP+ DVI-D, DP+VGA, DVI- D+VGA, DP+eDP(LVDS), DVI- D+eDP(LVDS), VGA+eDP(LVDS)
-- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
-- **Rear I/O - Ethernet**: LAN1: RTL8111K / LAN2:  RTL8111K
-- **Rear I/O - USB**: RJ-45 x2
-- **Rear I/O - Audio**: TPM2.0
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 3
-- **Rear I/O - DC Jack**: - /1 (B-Key, F, G2 SKU)
-- **Internal Connector - LVDS/eDP**: 1
-- **Internal Connector - VGA**: F SKU: 20 (8 USB 3.0 + 12 / USB 2.0) / G2 SKU: 12 (4 USB 3.0 + 8 / USB 2.0) / L SKU: 8 (4 USB 3.0 + 4 / USB 2.0)
-- **Internal Connector - USB**: F SKU: 14 (12 x RS-232; / 2 x RS-232/422/485) / G2 SKU: 10 (8 x RS-232; / 2 x RS-232/422/485) / L SKU: 2 (2 x RS-232)
-- **Internal Connector - Parallel**: 1 (L SKU:0)
-- **Internal Connector - SATA**: 1 (on board)
-- **Internal Connector - eMMC/UFS**: 2
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 16-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Expansion Slot - PCI**: 2 (L SKU: 0)
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x1**: 1
+- **Expansion Slot - mini-PCIe/ M.2**: -/ 1 (B-Key, L SKU:0)
+- **Memory - Technology**: Dual Channel DDR4 2666 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB / up to 32GB per DIMM
+- **Memory - Socket**: 2 x 288-pin DIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VRAM**: Shared system memory up to 1GB
+- **Graphics - VGA**: 1
+- **Graphics - LCD**: Dual Channel 48-bit LVDS (optional)
+- **Graphics - DVI-D**: 1
+- **Graphics - DP/eDP**: 1/1 ( G2/ L SKU without eDP)
+- **Graphics - Dual Display**: DP+ DVI-D, DP+VGA, DVI- D+VGA, DP+eDP(LVDS), DVI- D+eDP(LVDS), VGA+eDP(LVDS)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: RTL8111K / LAN2:  RTL8111K
+- **Ethernet - Connector**: RJ-45 x2
+- **TPM**: TPM2.0
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - mSATA/M.2**: - /1 (B-Key, F, G2 SKU)
+- **I/O Interface - VGA**: 1
+- **I/O Interface - USB**: F SKU: 20 (8 USB 3.0 + 12 / USB 2.0) / G2 SKU: 12 (4 USB 3.0 + 8 / USB 2.0) / L SKU: 8 (4 USB 3.0 + 4 / USB 2.0)
+- **I/O Interface - Serial**: F SKU: 14 (12 x RS-232; / 2 x RS-232/422/485) / G2 SKU: 10 (8 x RS-232; / 2 x RS-232/422/485) / L SKU: 2 (2 x RS-232)
+- **I/O Interface - SIM Card Holder**: 1 (L SKU:0)
+- **I/O Interface - PS/2**: 1 (on board)
+- **I/O Interface - Ethernet (GbE)**: 2
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 16-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 4-pin
 - **Certification**: CE/FCC Class B
 
 ### AIMB-505 A3
-- **Mini-ITX**: EOL
+- **Micro-ATX**: EOL
 - **Form Factor**: Micro-ATX
 - **Dimension (mm)**: 244 x 244
 - **Processor System - CPU**: 6th/7th Gen Intel® Xeon®/ Core™ Desktop
 - **Processor System - Socket**: LGA1151
-- **Processor System - Max. Speed**: up to 3.9 Ghz
+- **Processor System - Max speed**: up to 3.9 Ghz
 - **Processor System - TDP**: 65W/ 51W/ 35W
-- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - L3 cache**: Up to 8MB
 - **Processor System - Chipset**: Intel® H110
 - **Processor System - BIOS**: AMI EFI 128Mbit, SPI
-- **Expansion Slot - M.2**: 1
-- **Expansion Slot - Mini PCIe**: 1
-- **Memory - Max. Capacity**: 2
-- **Memory - Socket**: 1/-
-- **Graphics - Controller**: Dual Channel DDR4 2133 MHz SDRAM
-- **Graphics - VGA/DVI-D/HDMI/DP++**: 32GB/ up to 16 GB per DIMM
-- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
-- **Graphics - Type-C Alt.**: Intel® HD Graphics
-- **Graphics - Multiple Display**: Shared system memory up to 1GB
-- **Ethernet - Interface**: 1
-- **Ethernet - Controller**: Dual Channel 48-bit LVDS (optional)
-- **Ethernet - Connector**: 1
-- **SATA - Max Data Transfer Rate**: 1 / 1
-- **SATA - Channel**: VGA + DVI, VGA + DP, VGA + eDP, DVI / + DP, DVI + eDP, DP + eDP
-- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
-- **Rear I/O - Ethernet**: LAN1: RTL8111K / LAN2:  RTL8111K
-- **Rear I/O - USB**: RJ-45 x2
-- **Rear I/O - Audio**: Optional
-- **Rear I/O - Serial**: 600 MB/s
-- **Rear I/O - PS/2**: 3
-- **Rear I/O - DC Jack**: 1 / -
-- **Internal Connector - LVDS/eDP**: 1
-- **Internal Connector - VGA**: 8 x USB 3.0 / 6 x USB 2.0
-- **Internal Connector - USB**: 9 (7 x RS-232, 2 x RS-232/422/485)
-- **Internal Connector - SATA**: 1 (on board)
-- **Internal Connector - eMMC/UFS**: 2
-- **Power Input**: Mic-in, Line-out
-- **Certification**: 8-bit
-- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Expansion Slot - PCI**: 1
+- **Expansion Slot - PCIe x16**: 1
+- **Expansion Slot - PCIe x1**: 2
+- **Expansion Slot - mini-PCIe/ M.2**: 1/-
+- **Memory - Technology**: Dual Channel DDR4 2133 MHz SDRAM
+- **Memory - Max. Capacity**: 32GB/ up to 16 GB per DIMM
+- **Memory - Socket**: 2 x 288-pin DIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VRAM**: Shared system memory up to 1GB
+- **Graphics - VGA**: 1
+- **Graphics - LCD**: Dual Channel 48-bit LVDS (optional)
+- **Graphics - DVI-D**: 1
+- **Graphics - DP/eDP**: 1 / 1
+- **Graphics - Dual Display**: VGA + DVI, VGA + DP, VGA + eDP, DVI / + DP, DVI + eDP, DP + eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: RTL8111K / LAN2:  RTL8111K
+- **Ethernet - Connector**: RJ-45 x2
+- **TPM**: Optional
+- **SATA - Max Data Transfer**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - mSATA/M.2**: 1 / -
+- **I/O Interface - VGA**: 1
+- **I/O Interface - USB**: 8 x USB 3.0 / 6 x USB 2.0
+- **I/O Interface - Serial**: 9 (7 x RS-232, 2 x RS-232/422/485)
+- **I/O Interface - PS/2**: 1 (on board)
+- **I/O Interface - Ethernet (GbE)**: 2
+- **I/O Interface - Audio**: Mic-in, Line-out
+- **I/O Interface - GPIO**: 8-bit
+- **Power Input**: ATX / Internal: ATX 24-pin + 4-pin
 - **Certification**: CE/FCC Class B
+
 
 
 ## ESBC Selection Guide (ES)
@@ -1711,19 +1712,19 @@
 - **Graphics - Chipset**: Integrated GFx
 - **Graphics - Controller**: Intel® UHD Graphics 770/730
 - **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL2.1
-- **Graphics**: eDP1.4b up to / 5120 x3200 x24bpp @60Hz
+- **Graphics - LFP - eDP**: eDP1.4b up to / 5120 x3200 x24bpp @60Hz
 - **Graphics - HDMI1**: HDMI1.2, 1920 x 1200 x24bpp @60Hz
 - **Graphics - HDMI2**: HDMI1.2, 1920 x 1200 x24bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i226
-- **I/O**: i226
-- **I/O**: 4 (10 Gbps) with PCH R680E
-- **I/O**: 2 (Internal)
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O**: 1x CANBus 2.0
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: i226
+- **I/O - Ethernet - LAN2**: i226
+- **I/O - USB - USB3.1**: 4 (10 Gbps) with PCH R680E
+- **I/O - USB - USB2.0**: 2 (Internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Serial Bus - CANBus**: 1x CANBus 2.0
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIex1, USB2.0)
 - **Expansion - M.2 B-Key 3042**: *Opt. to M.2 B-Key 3042 (USB2.0) with Nano SIM
@@ -1762,23 +1763,23 @@
 - **Graphics - Chipset**: Integrated GFx
 - **Graphics - Controller**: Intel® Iris® Xe Graphics/ Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
 - **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
 - **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 4
-- **I/O - Ethernet**: i219
-- **I/O**: i226
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O - USB**: 1x USB 4 (20 ~ 40 Gbps, USB 3.2, w/Display & PCIe) + 1x USB 3.2 (10 Gbps w/DP Alt. Mode)
-- **I/O**: 4 (external, 10 Gbps)
-- **I/O**: 2 (Internal)
-- **I/O - UART**: 2
-- **I/O**: 2 (4-wire)
-- **I/O - Serial Bus**: 3
-- **I/O**: Opt. to SMbus
-- **I/O**: 2x CANBus 2.0
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: i219
+- **I/O - Ethernet - LAN2**: i226
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - Type-C**: 1x USB 4 (20 ~ 40 Gbps, USB 3.2, w/Display & PCIe) + 1x USB 3.2 (10 Gbps w/DP Alt. Mode)
+- **I/O - USB - USB3.1**: 4 (external, 10 Gbps)
+- **I/O - USB - USB2.0**: 2 (Internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2 (4-wire)
+- **I/O - Serial Bus - I2C Bus**: 3
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Serial Bus - CANBus**: 2x CANBus 2.0
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: 1 (PCIe x1, SATA, USB 2.0) w/Nano SIM
@@ -1815,25 +1816,25 @@
 - **Memory - # of Sockets**: 2
 - **Graphics - Chipset**: AMD Radeon Graphics
 - **Graphics - Controller**: AMD Radeon Graphics
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
 - **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
 - **Graphics - DisplayPort1**: DP1.4a/ DP++,  / up to 4096 x2304 x36bpp @60Hz or 4150 x3200 x24bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i226
-- **I/O**: i226
-- **I/O**: i226
-- **I/O**: *2x LAN optional support PSE with MIOe-PSE
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2(external, 10Gbps)
-- **I/O**: 2 (internal, 5Gbps)
-- **I/O**: 2 (internal)
-- **I/O - UART**: 2
-- **I/O**: 2 (4-wire)
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O**: 1x CANBus 2.0
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: i226
+- **I/O - Ethernet - LAN2**: i226
+- **I/O - Ethernet - LAN3**: i226
+- **I/O - Ethernet - PoE support**: *2x LAN optional support PSE with MIOe-PSE
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 2(external, 10Gbps)
+- **I/O - USB - USB3.0**: 2 (internal, 5Gbps)
+- **I/O - USB - USB2.0**: 2 (internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2 (4-wire)
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Serial Bus - CANBus**: 1x CANBus 2.0
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: 1 (USB3.2/2.0, PCIe) w/Nano SIM
@@ -1872,29 +1873,29 @@
 - **Graphics - Chipset**: Integrated GFx
 - **Graphics - Controller**: Intel® Iris® Xe Graphics/ Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
-- **Graphics**: Opt. eDP1.4, / up to 4096 x2304 x36bpp @60Hz or 5120 x3200 x24bpp @24Hz
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.4, / up to 4096 x2304 x36bpp @60Hz or 5120 x3200 x24bpp @24Hz
 - **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
 - **Graphics - DisplayPort1**: HDMI2.0,  / 4096 x 2304@60Hz, 24bpp
 - **Graphics - # of Display Pipe (Multi-Display)**: 4
-- **I/O - Ethernet**: i219LM
-- **I/O**: i210
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O - USB**: 1 x USB3.2 Gen. 2x2 20Gbps, support DP1.4a via Alt. Mode
-- **I/O**: 4 (external, 10Gbps)
-- **I/O**: 2 (Internal)
-- **I/O - UART**: 2
-- **I/O**: 2 (4-wire)
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O**: 1x CANBus 2.0
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: i219LM
+- **I/O - Ethernet - LAN2**: i210
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - Type-C**: 1 x USB3.2 Gen. 2x2 20Gbps, support DP1.4a via Alt. Mode
+- **I/O - USB - USB3.1**: 4 (external, 10Gbps)
+- **I/O - USB - USB2.0**: 2 (Internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2 (4-wire)
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Serial Bus - CANBus**: 1x CANBus 2.0
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: 1 (USB 2.0)  / w/Nano SIM
 - **Expansion - M.2 M-Key 2280**: 1 (PCIe Gen.4x4 ; *optional SATA)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: TPM2.0
 - **Others - Fan**: 1 x SMART Fan, 4-wire
 - **Others - WatchDog Timer**: Support
@@ -1929,23 +1930,23 @@
 - **Graphics - Chipset**: Integrated GFx
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
 - **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
 - **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i226
-- **I/O**: i210
-- **I/O**: *LAN1 optional support PSE with MIOe-PSE
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2(external, 10Gbps)
-- **I/O**: 2 (internal, 5Gbps)
-- **I/O**: 2 (external)
-- **I/O - UART**: 2
-- **I/O**: 4
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: i226
+- **I/O - Ethernet - LAN2**: i210
+- **I/O - Ethernet - PoE support**: *LAN1 optional support PSE with MIOe-PSE
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 2(external, 10Gbps)
+- **I/O - USB - USB3.0**: 2 (internal, 5Gbps)
+- **I/O - USB - USB2.0**: 2 (external)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 4
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: *Opt. to 3042
@@ -1984,22 +1985,22 @@
 - **Graphics - Chipset**: Integrated GFx
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
 - **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
 - **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: Realtek RTL8111K
-- **I/O**: Realtek RTL8111K
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2(external, 10Gbps)
-- **I/O**: 2 (internal, 5Gbps)
-- **I/O**: 2 (external)
-- **I/O - UART**: 2
-- **I/O**: 2 (4-wire)
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: Realtek RTL8111K
+- **I/O - Ethernet - LAN2**: Realtek RTL8111K
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 2(external, 10Gbps)
+- **I/O - USB - USB3.0**: 2 (internal, 5Gbps)
+- **I/O - USB - USB2.0**: 2 (external)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2 (4-wire)
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: *Opt. to 3042
@@ -2038,21 +2039,21 @@
 - **Graphics - Chipset**: Intel Gen11 Graphics Engines
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL1.2
-- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - LFP - LVDS**: Dual Channel 18/24-bit, up to 1920 x 1200
 - **Graphics - HDMI1**: HDMI 2.0, 4096 x 2160 x 24bpp @60Hz
 - **Graphics - DisplayPort1**: DP1.4a,  / 4096 x 2160 x 36bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: RTL8111H
-- **I/O**: RTL8111H
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 4 (external, 10 Gbps)
-- **I/O**: 2 (Internal)
-- **I/O - UART**: 2
-- **I/O**: 4
-- **I/O - Serial Bus**: 1
-- **I/O**: Opt. to SMbus
-- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - Ethernet - LAN1**: RTL8111H
+- **I/O - Ethernet - LAN2**: RTL8111H
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 4 (external, 10 Gbps)
+- **I/O - USB - USB2.0**: 2 (Internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 4
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Opt. to SMbus
+- **I/O - Audio - CODEC**: Realtek ALC888S, Line-in/Line-out/MIC
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
 - **Expansion - M.2 B-Key 3042**: *Opt. to M.2 E-Key 3042 (PCIe x1, USB2.0) with Nano SIM
@@ -2091,27 +2092,27 @@
 - **Graphics - Chipset**: Intel Gen.9LP
 - **Graphics - Controller**: Intel® UHD Graphics P630/630
 - **Graphics - 3D Accelerator**: DX3D 2015/11.2, OGL5.0, OCL2.1/2.0/1.2
-- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
-- **Graphics**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics - LFP - eDP**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
 - **Graphics - HDMI1**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
 - **Graphics - DisplayPort1**: DP1.2 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
 - **Graphics - # of Display Pipe (Multi-Display)**: 3 (w/ MIOe)
-- **I/O - Ethernet**: Intel i219
-- **I/O**: Intel i210
-- **I/O - SATA**: 2
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 4 (10 Gbps)
-- **I/O**: 2 (Internal)
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: 1
-- **I/O**: 1
-- **I/O**: 1
-- **I/O - Audio**: Realtek ALC888S
+- **I/O - Ethernet - LAN1**: Intel i219
+- **I/O - Ethernet - LAN2**: Intel i210
+- **I/O - SATA - # of Ports**: 2
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 4 (10 Gbps)
+- **I/O - USB - USB2.0**: 2 (Internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Serial Bus - CANBus**: 1
+- **I/O - Audio - CODEC**: Realtek ALC888S
 - **I/O - GPIO (DIO)**: 16-bit
 - **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
 - **Expansion - M.2 B-Key 2280**: PCIe x2, SATA, USB2.0
 - **Expansion - M.2 M-Key 2280**: *Opt. to M.2 M-Key 2280 (PCIex4, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: TPM2.0 (SLB9670XQ2.0 FW7.63/SPI)
 - **Others - Fan**: 4-Wire Smart Fan
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
@@ -2147,26 +2148,26 @@
 - **Graphics - Controller**: Intel® HD Graphics P630
 - **Graphics - 3D Accelerator**: DX3D 2015/11.2, OGL5.0, OCL2.1/2.0/1.2
 - **Graphics - VGA**: 1920 x 1200 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200 @ 60Hz
 - **Graphics - HDMI1**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
 - **Graphics - HDMI2**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: Intel i219LM
-- **I/O**: Intel i210IT
-- **I/O - SATA**: 2
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 4 (5.0 Gb/s)
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O**: Optional 2 Ports to GPIO
-- **I/O - Serial Bus**: Option to SMBus, 100K/400K
-- **I/O**: 1
-- **I/O - Audio**: Realtek ALC888S
+- **I/O - Ethernet - LAN1**: Intel i219LM
+- **I/O - Ethernet - LAN2**: Intel i210IT
+- **I/O - SATA - # of Ports**: 2
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 4 (5.0 Gb/s)
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: Optional 2 Ports to GPIO
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus, 100K/400K
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: Realtek ALC888S
 - **I/O - GPIO (DIO)**: 16-bit
 - **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
 - **Expansion - M.2 E-Key 2230**: PCIe (x1/x2), USB2.0
 - **Expansion - mini-PCIe**: Option to mSATA (PCIex1, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: TPM2.0 (SLB9665XQ2.0 FW5.62)
 - **Others - Fan**: 4-Wire Smart Fan
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
@@ -2198,29 +2199,29 @@
 - **Graphics - Chipset**: Intel Gen.9
 - **Graphics - Controller**: Intel® UHD Graphics 620
 - **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
-- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
-- **Graphics**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics - LFP - eDP**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
 - **Graphics - HDMI1**: HDMI1.4 / 4096 x 2160@24Hz, 24bpp
 - **Graphics - DisplayPort1**: DP1.2 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i219
-- **I/O**: i210IT
-- **I/O - SATA**: 1, option 2 to NVMe
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 4 (10GT/s)
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O**: Optional 2 Ports to GPIO
-- **I/O - Serial Bus**: 1
-- **I/O**: 1
-- **I/O**: 1
-- **I/O - Audio**: Realtek ALC888S
+- **I/O - Ethernet - LAN1**: i219
+- **I/O - Ethernet - LAN2**: i210IT
+- **I/O - SATA - # of Ports**: 1, option 2 to NVMe
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 4 (10GT/s)
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: Optional 2 Ports to GPIO
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Serial Bus - CANBus**: 1
+- **I/O - Audio - CODEC**: Realtek ALC888S
 - **I/O - GPIO (DIO)**: 16-bit
 - **Storage - eMMC**: 32GB
 - **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
 - **Expansion - M.2 B-Key 2280**: PCIe x2, SATA, USB2.0
 - **Expansion - M.2 M-Key 2280**: *Opt. to M.2 M-Key 2280 (PCIex4, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: TPM2.0 (SLB9670XQ2.0FW7.63)
 - **Others - Fan**: 4-Wire Smart Fan
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
@@ -2252,23 +2253,23 @@
 - **Graphics - Controller**: Intel® HD Graphics 620
 - **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
 - **Graphics - VGA**: 1920 x 1200 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
 - **Graphics - HDMI1**: HDMI1.4 / 4096 x 2160@24Hz, 24bpp
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i219
-- **I/O**: i210IT
-- **I/O - SATA**: 2
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2 (5.0 Gb/s)
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: Option to SMBus
-- **I/O**: 1
-- **I/O - Audio**: Realtek ALC888S
+- **I/O - Ethernet - LAN1**: i219
+- **I/O - Ethernet - LAN2**: i210IT
+- **I/O - SATA - # of Ports**: 2
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 2 (5.0 Gb/s)
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: Realtek ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
 - **Expansion - mini-PCIe**: 1 x F/S (PCIex1, USB2.0), Opt. 2nd to mSATA
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: Option SLB9665XQ2.0 FW 5.00
 - **Others - Fan**: 3-wire Smart Fan
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
@@ -2303,26 +2304,26 @@
 - **Graphics - Controller**: Intel Gen9 graphic engine
 - **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
 - **Graphics - VGA**: 1920 x 1200 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. eDP1.4, 4096 x 2160@30Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.4, 4096 x 2160@30Hz
 - **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
 - **Graphics - DisplayPort1**: Opt. DP1.2a 4096x2260@60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 3
-- **I/O - Ethernet**: i210AT
-- **I/O**: i210AT
-- **I/O - SATA**: 1, opt. 2
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2 (5.0 Gb/s)
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O**: 2
-- **I/O - Serial Bus**: Opt. with SMBus, 100K/400K
-- **I/O**: Support
-- **I/O - Audio**: Realtek ALC888S
+- **I/O - Ethernet - LAN1**: i210AT
+- **I/O - Ethernet - LAN2**: i210AT
+- **I/O - SATA - # of Ports**: 1, opt. 2
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 2 (5.0 Gb/s)
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Opt. with SMBus, 100K/400K
+- **I/O - Serial Bus - SMBus**: Support
+- **I/O - Audio - CODEC**: Realtek ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
 - **Expansion - M.2 E-Key 2230**: PCIe, USB2.0
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - TPM**: Opt. TPM2.0 (SLB9665TT2.0)
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
 - **Power - Power Type**: AT, ATX
@@ -2356,26 +2357,26 @@
 - **Graphics - Controller**: Intel® HD Graphics for Z3700 Series
 - **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.2
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. 2560 x 1600 @ 60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. 2560 x 1600 @ 60Hz
 - **Graphics - HDMI1**: HDMI1.4a 1920 x 1080 @ 60Hz
 - **Graphics - DisplayPort1**: Opt. to HDMI, up to 2560 x 1600 @ 60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210AT
-- **I/O**: i210AT
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 1
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O**: 2
-- **I/O - Serial Bus**: Opt. to SMBus
-- **I/O**: 1
-- **I/O - Audio**: ALC888
+- **I/O - Ethernet - LAN1**: i210AT
+- **I/O - Ethernet - LAN2**: i210AT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB3.0**: 1
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Opt. to SMBus
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
 - **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0, SMBus)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - Fan**: Fan (12V)
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
 - **Power - Power Type**: AT, ATX
@@ -2409,21 +2410,21 @@
 - **Graphics - Controller**: Intel® HD Graphics for Z3700 Series
 - **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. 2560 x 1600 @ 60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. 2560 x 1600 @ 60Hz
 - **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210AT
-- **I/O**: i210AT
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 1
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O**: 2
-- **I/O - Serial Bus**: Opt. to SMBus
-- **I/O**: 1
-- **I/O - Audio**: ALC888
+- **I/O - Ethernet - LAN1**: i210AT
+- **I/O - Ethernet - LAN2**: i210AT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB3.0**: 1
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Opt. to SMBus
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888
 - **I/O - GPIO (DIO)**: 16-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
 - **Storage - eMMC**: On board 32GB / Opt. up to 64GB
@@ -2462,22 +2463,22 @@
 - **Graphics - Controller**: Intel® HD Graphics 505
 - **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. eDP1.3, 3840 x 2160@60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.3, 3840 x 2160@60Hz
 - **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O**: i210IT
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O**: 2
-- **I/O - Serial Bus**: Option to SMBus
-- **I/O**: 1 (option with I2C)
-- **I/O**: 2
-- **I/O - Audio**: ALC888
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - Ethernet - LAN2**: i210IT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 2
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus
+- **I/O - Serial Bus - SMBus**: 1 (option with I2C)
+- **I/O - Serial Bus - CANBus**: 2
+- **I/O - Audio - CODEC**: ALC888
 - **I/O - GPIO (DIO)**: 16-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
 - **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
@@ -2515,21 +2516,21 @@
 - **Graphics - Controller**: Intel® HD Graphics 400
 - **Graphics - 3D Accelerator**: DX11.1, OGL4.2, OCL1.2
 - **Graphics - VGA**: 1920 x 1200
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
 - **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp@30Hz or 2560x1600x24bpp @30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: RTL8111
-- **I/O**: RTL8111
-- **I/O - SATA**: 1, opt. 2 to mSATA
-- **I/O**: Gen3 (6.0GT/s), opt. port with Gen2
-- **I/O**: 2 (5 Gb/s)
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O**: 2
-- **I/O - Serial Bus**: Option to SMBus (simulated)
-- **I/O**: 1
-- **I/O - Audio**: ALC892
+- **I/O - Ethernet - LAN1**: RTL8111
+- **I/O - Ethernet - LAN2**: RTL8111
+- **I/O - SATA - # of Ports**: 1, opt. 2 to mSATA
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s), opt. port with Gen2
+- **I/O - USB - USB3.0**: 2 (5 Gb/s)
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus (simulated)
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC892
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0)
 - **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0), opt. 2nd to mSATA
@@ -2566,21 +2567,21 @@
 - **Graphics - Controller**: Intel® HD Graphics Z3700 Series
 - **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2, OGLES2.0
 - **Graphics - VGA**: 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
 - **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp@30Hz or 2560x1600x24bpp @30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: RTL8111E
-- **I/O**: RTL8111E
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 1 (5 Gb/s)
-- **I/O**: 5
-- **I/O - UART**: 1
-- **I/O**: 3
-- **I/O - Serial Bus**: Option to SMBus (simulated)
-- **I/O**: 1 (IT8528)
-- **I/O - Audio**: ALC898
+- **I/O - Ethernet - LAN1**: RTL8111E
+- **I/O - Ethernet - LAN2**: RTL8111E
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB3.0**: 1 (5 Gb/s)
+- **I/O - USB - USB2.0**: 5
+- **I/O - UART - RS-232/422/485**: 1
+- **I/O - UART - RS-232**: 3
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus (simulated)
+- **I/O - Serial Bus - SMBus**: 1 (IT8528)
+- **I/O - Audio - CODEC**: ALC898
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0)
 - **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
@@ -2616,18 +2617,18 @@
 - **Graphics - Chipset**: Integrated SoC
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
-- **Graphics - LFP**: 18/24-bit LVDS 1920 x 1080
+- **Graphics - LFP - LVDS**: 18/24-bit LVDS 1920 x 1080
 - **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i226LM
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: Share w/ SMBus
-- **I/O**: 1
-- **I/O - Audio**: ALC898
+- **I/O - Ethernet - LAN1**: i226LM
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 2
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: Share w/ SMBus
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC898
 - **I/O - GPIO (DIO)**: 8-bit
 - **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
 - **Expansion - M.2 B-Key 3042**: SATAx1 or PCIex1, USB2.0x1, USB3.0x1
@@ -2665,16 +2666,16 @@
 - **Graphics - Chipset**: Integrated SoC
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL1.2, Vulkan 1.1
-- **Graphics - LFP**: 18/24-bit LVDS
+- **Graphics - LFP - LVDS**: 18/24-bit LVDS
 - **Graphics - HDMI1**: 2160 x 3840 @ 30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O**: i210IT
-- **I/O**: 2
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: 1
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - Ethernet - LAN2**: i210IT
+- **I/O - USB - USB3.1**: 2
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - eMMC**: 64GB
 - **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
@@ -2710,20 +2711,20 @@
 - **Graphics - Chipset**: Integrated SoC
 - **Graphics - Controller**: Intel® Iris® Xe Graphics
 - **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL2.0
-- **Graphics**: eDP1.4 HBR3, up to 4096x2304x36bpp@60Hz; with DSC 7680x4320x30bpp@60 Hz
+- **Graphics - LFP - eDP**: eDP1.4 HBR3, up to 4096x2304x36bpp@60Hz; with DSC 7680x4320x30bpp@60 Hz
 - **Graphics - DisplayPort1**: x DP1.4 (DP++), up to 4096x2304x36bpp@60Hz; with DSC 7680x4320x30bpp@60 Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i219
-- **I/O**: i210
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2
-- **I/O**: 2
-- **I/O - UART**: 1
-- **I/O**: 1
-- **I/O - Serial Bus**: 1
-- **I/O**: Optional
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i219
+- **I/O - Ethernet - LAN2**: i210
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.1**: 2
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 1
+- **I/O - UART - RS-232**: 1
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: Optional
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 4-bit
 - **Expansion - M.2 E-Key 2230**: PCIe x2, USB2.0
 - **Expansion - M.2 B-Key 3042**: SATA, USB2.0
@@ -2760,19 +2761,19 @@
 - **Graphics - Chipset**: Integrated SoC
 - **Graphics - Controller**: Intel® HD Graphics 505
 - **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
-- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
 - **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp @30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O**: i210IT
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: Option to SMBus
-- **I/O**: 1
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - Ethernet - LAN2**: i210IT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 2
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: Option to mini-PCIe
 - **Storage - eMMC**: 32GB
@@ -2812,22 +2813,22 @@
 - **Graphics - Controller**: Intel® HD Graphics 505
 - **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
 - **Graphics - VGA**: 1920 x 1200 @ 60Hz
-- **Graphics - LFP**: 24-bit, 1440 x 900
+- **Graphics - LFP - LVDS**: 24-bit, 1440 x 900
 - **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2 (3 with MIOe)
-- **I/O - Ethernet**: i210AT
-- **I/O - SATA**: 1
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 2 (5.0 Gb/s)
-- **I/O**: 2
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: Option to SMBus (Intel LPSS)
-- **I/O**: 1
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210AT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 2 (5.0 Gb/s)
+- **I/O - USB - USB2.0**: 2
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus (Intel LPSS)
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: H/S (SATA, USB2.0)
 - **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - WatchDog Timer**: 1~255 sec
 - **Power - Power Type**: AT, ATX
 - **Power - Power Supply Voltage**: 12V
@@ -2860,22 +2861,22 @@
 - **Graphics - Controller**: Intel® HD Graphics Z3700 Series
 - **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2, OGLES2.0
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 24-bit, 1440 x 900
+- **Graphics - LFP - LVDS**: 24-bit, 1440 x 900
 - **Graphics - HDMI1**: Opt. to VGA
 - **Graphics - # of Display Pipe (Multi-Display)**: 3 (2 with MIOe)
-- **I/O - Ethernet**: i210AT
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 1
-- **I/O**: 3
-- **I/O - UART**: 1
-- **I/O**: 1
-- **I/O**: Support
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210AT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB3.0**: 1
+- **I/O - USB - USB2.0**: 3
+- **I/O - UART - RS-232/422/485**: 1
+- **I/O - UART - RS-232**: 1
+- **I/O - Serial Bus - SMBus**: Support
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: H/S (SATA, SMBus, no USB2.0)
 - **Expansion - mini-PCIe**: H/S (PCIex1, USB2.0, SMBus)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - Fan**: 12V Only
 - **Others - WatchDog Timer**: 1~255 sec
 - **Power - Power Type**: AT, ATX
@@ -2909,23 +2910,23 @@
 - **Graphics - Controller**: Intel® HD Graphics 505
 - **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
 - **Graphics - VGA**: 1920 x 1200 @ 60Hz
-- **Graphics - LFP**: 48-bit, 1920 x 1200
-- **Graphics**: Opt. eDP1.3, 3840 x 2160@60Hz
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200
+- **Graphics - LFP - eDP**: Opt. eDP1.3, 3840 x 2160@60Hz
 - **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp @30Hz
 - **Graphics - DisplayPort1**: Option HDMI
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O**: Gen3 (6.0GT/s)
-- **I/O**: 1
-- **I/O**: 4
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: 1
-- **I/O**: 1
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - SATA - Speed**: Gen3 (6.0GT/s)
+- **I/O - USB - USB3.0**: 1
+- **I/O - USB - USB2.0**: 4
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: H/S (SATA, USB2.0)
 - **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - WatchDog Timer**: 65536 Level, Minute or Second
 - **Power - Power Type**: AT, ATX
 - **Power - Power Supply Voltage**: 12V
@@ -2958,22 +2959,22 @@
 - **Graphics - Controller**: Intel Gen7 graphic engine
 - **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.1, OGLES2.0
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP - LVDS**: 1920 x 1200 @ 60Hz
 - **Graphics - DisplayPort1**: Option HDMI
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 1(from MIOe)
-- **I/O**: 4 (internal)
-- **I/O - UART**: 2
-- **I/O - Serial Bus**: 1
-- **I/O**: 1
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB3.0**: 1(from MIOe)
+- **I/O - USB - USB2.0**: 4 (internal)
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - Serial Bus - I2C Bus**: 1
+- **I/O - Serial Bus - SMBus**: 1
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0)
 - **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
-- **Expansion - MIOe**: Support
+- **Expansion - MIOe - (PCIe/ PCIe Bifurcation /USB2.0 /USB3.0 /LPC /eSPI /SMBus /Line-out /Power Supply)**: Support
 - **Others - WatchDog Timer**: 1~255 sec
 - **Power - Power Type**: AT, ATX
 - **Power - Power Supply Voltage**: 12V
@@ -3006,18 +3007,18 @@
 - **Graphics - Controller**: Intel Gen7 graphic engine
 - **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.1
 - **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
-- **Graphics - LFP**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP - LVDS**: 1920 x 1200 @ 60Hz
 - **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210IT
-- **I/O - SATA**: 1
-- **I/O**: Gen2 (3.0 Gb/s)
-- **I/O**: 6
-- **I/O - UART**: 1
-- **I/O**: 2
-- **I/O - Serial Bus**: Option to SMBus
-- **I/O**: Support
-- **I/O - Audio**: Intel High Definition audio interface (requires an audio extension module P/N: / PCE-SA01-00A1E
+- **I/O - Ethernet - LAN1**: i210IT
+- **I/O - SATA - # of Ports**: 1
+- **I/O - SATA - Speed**: Gen2 (3.0 Gb/s)
+- **I/O - USB - USB2.0**: 6
+- **I/O - UART - RS-232/422/485**: 1
+- **I/O - UART - RS-232**: 2
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus
+- **I/O - Serial Bus - SMBus**: Support
+- **I/O - Audio - CODEC**: Intel High Definition audio interface (requires an audio extension module P/N: / PCE-SA01-00A1E
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA signal shared with Onboard flash)
 - **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
@@ -3053,22 +3054,22 @@
 - **Graphics - Controller**: Intel Gen9 graphic engine
 - **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.1
 - **Graphics - VGA**: 1920 x 1200
-- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
-- **Graphics**: v1.4 (1920x1200@ 60Hz)
+- **Graphics - LFP - LVDS**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics - LFP - eDP**: v1.4 (1920x1200@ 60Hz)
 - **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @30Hz
 - **Graphics - DisplayPort1**: DP 1.2a(1920 x 1200 @60Hz)/ HDMI1.4a, (1920x1200x24bpp @30Hz)
 - **Graphics - # of Display Pipe (Multi-Display)**: 2
-- **I/O - Ethernet**: i210
-- **I/O**: i210, (3rd LAN support by request)
-- **I/O - SATA**: 2 (2nd support by request)
-- **I/O**: Gen3 (6.0 Gb/s)
-- **I/O**: 2
-- **I/O**: 6
-- **I/O - UART**: 2
-- **I/O**: 4
-- **I/O - Serial Bus**: Option to SMBus
-- **I/O**: Support
-- **I/O - Audio**: ALC888S
+- **I/O - Ethernet - LAN1**: i210
+- **I/O - Ethernet - LAN2**: i210, (3rd LAN support by request)
+- **I/O - SATA - # of Ports**: 2 (2nd support by request)
+- **I/O - SATA - Speed**: Gen3 (6.0 Gb/s)
+- **I/O - USB - USB3.0**: 2
+- **I/O - USB - USB2.0**: 6
+- **I/O - UART - RS-232/422/485**: 2
+- **I/O - UART - RS-232**: 4
+- **I/O - Serial Bus - I2C Bus**: Option to SMBus
+- **I/O - Serial Bus - SMBus**: Support
+- **I/O - Audio - CODEC**: ALC888S
 - **I/O - GPIO (DIO)**: 8-bit
 - **Storage - mSATA**: F/S (SATA, USB2.0)
 - **Expansion - M.2 E-Key 2230**: 1

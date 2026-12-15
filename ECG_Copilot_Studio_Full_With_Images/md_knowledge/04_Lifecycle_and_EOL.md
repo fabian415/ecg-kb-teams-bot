@@ -2,7 +2,7 @@
 
 
 ## AIMB All Models Lifecycle (AA)
-| FF/Model Name | Col_2 | Platform | CPU | Chipset | DDR design | Product Launch Date | Status | Platform Launch Date | Intel/AMD longevity | Col_11 |
+| FF/Model Name | FF/Model Name | Platform | CPU | Chipset | DDR design | Product Launch Date | Status | Platform Launch Date | Intel/AMD longevity | Col_11 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mini-ITX | AIMB-2710 | Intel Arrow lake-S | LGA | Q870/H810 | DDR5 | Feb.,2024 | MP | Q1, 2023 | 10Y |  |
 | Mini-ITX | AIMB-279 A1 | Intel ADL-S/ RPL-S/ RPL-S Re | LGA | Q670E/H610E | DDR4 | Feb.,2024 | MP | Q1, 2023 | 10Y |  |
@@ -78,10 +78,10 @@
 | 2026-07-17 | PCN-A260701 | AIMB-523 |  |  | V1.0 | AIMB-523 Platform Upgrade for AMD Ryzen™ 9000 Support |  |  |  |  |
 | 2026-08-28 | PCN-A260801 | AIMB-21x, AIMB-22x, AIMB-23x, AIMB-28x |  |  | V1.0 | Audio Jack change in AIMB-2 low profile Mini-ITX |  |  |  |  |
 
+
 ## ESBC All Models Lifecycle (EA)
-| Col_1 | Col_2 | Col_3 | MIT Option | Platform | CPU | I/O Hub | Product Status | Platform Launch Date | Est. EOL Announcement | Est. LTB Due | Est. LTS Due | Remark | Ubuntu OS<br>P/N: |
+| Col_1 | Col_2 | Col_3 | MIT Option | Platform | CPU | I/O Hub | Product Status | Platform Launch Date | Est. EOL Announcement - (LTS Due-12 month) | Est. LTB Due - (LTS Due-6 month) | Est. LTS Due - (Launch+7/15y) | Remark | Ubuntu OS P/N: |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  | (LTS Due-12 month) | (LTS Due-6 month) | (Launch+7/15y) |  |  |
 | PICO-ITX<br>2.5" | Coastline | MIO-2375 |  | Intel Tiger Lake-U | I7/i5/i3-11xxxxE/Celeron 6305E | - | MP | Q3, 2020 | Q1, 2029 | Q1, 2030 | Q3, 2030 | 10y + 5y SPS | 20706U20DS0013 |
 | PICO-ITX<br>2.5" | Coastline | MIO-2364 | Ready Now | Intel Alder Lake-N | i3-N305/N97/x7211E | - | MP | Q1, 2023 | Q3, 2031 | Q3, 2032 | Q1, 2033 | 10y + 5y SPS | 20706U22DS0033 |
 | PICO-ITX<br>2.5" | Coastline | MIO-2363 | Ready Now | Intel Elkart Lake | x6425/x6213E/x6211E | - | MP | Q1, 2021 | Q3, 2029 | Q3, 2030 | Q1, 2031 | 10y + 5y SPS | 20706U20DS0026 |
@@ -115,13 +115,13 @@
 | 3.5" | PCM | PCM-9366 |  | Intel Apollo Lake F1 | E39xx/N4200/N3350 | - | MP | Q3, 2016 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA |  |
 | 3.5" | PCM | PCM-9310 |  | Intel Braswell | N3xxx/X5-E8000 | - | Phase out | Q1, 2016 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
 | 3.5" | PCM | PCM-9365 | Ready Now | Intel Bay Trail D1 | E38xx/J1900/N2930 | - | Phase out | Q4, 2013 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
-| PC/104 | PCM | PCM-3365 A2 | Ready Now | Intel Bay Trail D1 | E38xx/J1900/N2930 | - | Phase out | Q4, 2013 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
-| 4" EPIC | PCM | MIO-4370 | Ready Now | Intel ADL-S/RPL-S/RPL-S Refresh | i9/i7/i5/i3-14xT/13xTE/12xTE | R680E/H610E | MP | Q1, 2023 | Q3, 2031 | Q3, 2032 | Q1, 2033 | 10y + 5y SPS | 20706U22DS0003 |
-| 5.25" | PCM | PCM-9563 |  | Intel Apollo Lake F1 | E39xx/N4200/N3350 | - | Phase out | Q3, 2016 | Q1, 2026 | Q2, 2026 | Q2, 2027 | EOL due to Supoer I/O EOL |  |
-| EPC | PCM | EPC-C301 | Ready Now | Intel Whiskey Lake-U | i7-8665UE/i5-8365UE | - | MP | Q3, 2019 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA | 20706U20DS0002 |
-| EPC | PCM | EPC-S202 |  | Intel Apollo Lake F1 | E3950/E3930 | - | MP | Q3, 2016 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA | 20706U20DS0001 |
-| EPC | PCM | EPC-S201 |  | Intel Apollo Lake F1 | N3350 | - | MP | Q3, 2016 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA |  |
-| EPC | PCM | EPC-S101 |  | Intel Braswell | N3160/N3060/X5-E8000 | - | Phase out | Q1, 2016 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
+| PC/104 |  | PCM-3365 A2 | Ready Now | Intel Bay Trail D1 | E38xx/J1900/N2930 | - | Phase out | Q4, 2013 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
+| 4" EPIC |  | MIO-4370 | Ready Now | Intel ADL-S/RPL-S/RPL-S Refresh | i9/i7/i5/i3-14xT/13xTE/12xTE | R680E/H610E | MP | Q1, 2023 | Q3, 2031 | Q3, 2032 | Q1, 2033 | 10y + 5y SPS | 20706U22DS0003 |
+| 5.25" |  | PCM-9563 |  | Intel Apollo Lake F1 | E39xx/N4200/N3350 | - | Phase out | Q3, 2016 | Q1, 2026 | Q2, 2026 | Q2, 2027 | EOL due to Supoer I/O EOL |  |
+| EPC |  | EPC-C301 | Ready Now | Intel Whiskey Lake-U | i7-8665UE/i5-8365UE | - | MP | Q3, 2019 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA | 20706U20DS0002 |
+| EPC |  | EPC-S202 |  | Intel Apollo Lake F1 | E3950/E3930 | - | MP | Q3, 2016 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA | 20706U20DS0001 |
+| EPC |  | EPC-S201 |  | Intel Apollo Lake F1 | N3350 | - | MP | Q3, 2016 | Q2, 2029 | Q2, 2030 | Q4, 2030 | Update EOL plan due to EU CRA |  |
+| EPC |  | EPC-S101 |  | Intel Braswell | N3160/N3060/X5-E8000 | - | Phase out | Q1, 2016 | Q2, 2026 | Q4, 2026 | Q4, 2027 | EOL due to Intel CPU EOL |  |
 | ESBC PCN |  | [https://advantecho365.sharepoint.com/:f:/s/PCNEOLManagementPlatform/Eg-kCiwB0Q1HvZrlepeyRrEBmLB6Q0HYuj2MyL4amvMH2w?e=kqb9if](../../../../:f:/s/PCNEOLManagementPlatform/Eg-kCiwB0Q1HvZrlepeyRrEBmLB6Q0HYuj2MyL4amvMH2w?e=kqb9if) |  |  |  |  |  |  |  |  |  |  |  |
 | Date | PCN NO. | Model | Description |  |  |  |  |  |  |  |  |  |  |
 | 2024-01-16 | E240101 | MIO-2363 | Implement BIOS V200 on STD SKUs due to code base change.For T-P/Ns, pls get customers' approval to issue TPS. |  |  |  |  |  |  |  |  |  |  |
@@ -134,8 +134,9 @@
 | 2024-11-13 | E241101 | MIO-2361 | MIO-2361 N Series Product Change notice: LPDDR4 4GB EOL |  |  |  |  |  |  | [MIO-2361](../../../../:f:/s/PCNEOLManagementPlatform/Er6AH6m4FV9Dq7IRNln5eW0BhSznWuy5v_zUuojyTzUE4g?e=CGPmuN) |  |  |  |
 | 2024-11-13 | E240701 | MIO-2363 | MIO-2363 Product Change Notice - NXP PTN3363B EOL & LPDDR4 EOL (Update) |  |  |  |  |  |  | [MIO-2363](../../../../:f:/s/PCNEOLManagementPlatform/EssIEskJ0gJBhwGhQOa5fVYBKat1anWIf-FCuKFHxTKdVQ?e=yAjrLV) |  |  |  |
 
+
 ## SOM All Models Lifecycle (SA)
-| Form Factor | Model | COO | Platform | Product Launch | Platform Launch | Silicon Availability | Platform Est. EOL | RAM | TPM IC in BOM | Phase | Supply issue | CPU Info. | PCB Material<br>Status | PCB CCL EOL & Shortage | PCB Material Vendor Change | OB RAM<br>detail | OB RAM<br>EOL & shortage | OB eMMC/SSD<br>detail | OB eMMC/SSD<br>EOL Issue | 2nd source ready<br>Schedule | Status | Winbond ROM EOL | Memory Burn Issue | TPM <br>New FW | NEXPERIA Replacement |
+| Form Factor | Model | COO | Platform | Product Launch | Platform Launch | Silicon Availability | Platform Est. EOL | RAM | TPM IC in BOM | Phase | Supply issue | CPU Info. | PCB Material Status | PCB CCL EOL & Shortage | PCB Material Vendor Change | OB RAM detail | OB RAM EOL & shortage | OB eMMC/SSD detail | OB eMMC/SSD EOL Issue | 2nd source ready Schedule | Status | Winbond ROM EOL | Memory Burn Issue | TPM  New FW | NEXPERIA Replacement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HPC Server | SOM-E782 | Taiwan | AMD Epyc Venice |  |  |  |  | DDR5 RDIMM |  | Kick off: Dec.; ES: May, 2027 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | PCN-S260101 |
 | HPC Server | SOM-E781 | Taiwan | AMD Epyc 8004 | April, 2025 | Q2, 2024 | 7 | Q2, 2031 | DDR5 RDIMM | Yes | MP |  |  |  |  |  |  |  |  |  |  |  | Yes |  |  | PCN-S260101 |
@@ -284,6 +285,7 @@
 | 2026-08-31 | S260802 | Revise PCB: SOM-5886, SOM-5993, SOM-2533, SOM-6833, SOM-6873, SOM-7583, SOM-5885, & SOM-C350<br>Phase Out: SOM-6832, SOM-7532, SOM-2532, & SOM-E780 | PCB Change & Product Phase Out Notice |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2026-09-14 | S260901 | SOM-7532 | Onboard eMMC Change Notice |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2026-11-09 | S261101 | SOM-7533 | Onboard Memory & SPD FW  Change Notice_V1.0_2026.11.08 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
 
 ## RISC/ARM All Models Lifecycle (RA)
 | Form Factor | Model Name | COO | Silicon Partner | PLatform | CPU | Note/SP | SW | Phase | Phase in | Est. EOL | PD Priority | CPU | RAM | eMMC | PCB | Others | PM/PIC | Samples | MP | PCN # | Status |

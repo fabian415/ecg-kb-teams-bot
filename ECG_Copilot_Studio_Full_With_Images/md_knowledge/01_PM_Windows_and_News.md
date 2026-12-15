@@ -81,9 +81,8 @@
 
 
 ## Component Supply Trend & Lead Time Status (LT)
-| 1. On-board RAM & eMMC/SSD Supply Trend & Price Issue | Col_2 | Col_3 | Col_4 | Col_5 |
-| --- | --- | --- | --- | --- |
 | Aspect | On-Board DDR4 RAM IC | On-Board LP DDR4 RAM IC | On-Board LP DDR5 RAM IC | On-Board DDR3 RAM IC |
+| --- | --- | --- | --- | --- |
 | Supply | Supply rate: 50-80% | Supply rate: 20-30% | Supply rate: 10-20% | Supply rate: 70% |
 | Supply | Micron L/T: 52 wks~allocation | Micron L/T: 52 wks~allocation | Micron L/T: 52 wks~allocation | Micron L/T: 52 wks~allocation |
 | Supply | Nanya L/T: 40wks~allocation | Nanya L/T: 52 wks~allocation | Samsung L/T: 40wks~allocation | Nanya L/T: 104 wks, no output in 2027 |

@@ -8,26 +8,86 @@ ECG 專案助理是 OpenClaw 上的 agent（id：`ecg-kb`），根據一份唯�
 
 ```
 PM 維護的「ECG Project Status Update」Excel
-        │  （轉檔，沿用原本的做法，不在本工具範圍內）
+        │  放進 ~/ecg-kb-pipeline/inbox/
         ▼
-ECG_Copilot_Studio_Full_With_Images/md_knowledge/*.md     ← 來源
-        │  ecg-kb-tools/update_kb.sh
+auto_update.sh（systemd timer 每 30 分鐘檢查一次；Excel 沒變就跳過）
+  ① ecg_kb_builder.py   Excel → 8 份 md + 圖片（純 Python）
+  ② 本地 vLLM            只解析新的或改過的簡報/圖表（以圖片 md5 快取）
+  ③ upload_images.py    只上傳新的或改過的圖片到 Azure Blob
+  ④ validate_kb.py      檢查關卡 + 和線上版本的差異摘要
+  ⑤ update_kb.sh        備份 → 整批替換 → 重建 INDEX.md（可 --rollback）
         ▼
 ~/.openclaw/workspace-ecg-kb/knowledge/*.md + INDEX.md     ← agent 實際讀取的資料
 ```
 
-`INDEX.md` 是腳本自動產生的索引，記錄每個型號和章節在哪個檔案的哪一行，讓 agent 只讀需要的段落。**不要手動編輯。**
+`INDEX.md` 和 `knowledge/*.md` 都是腳本產生的，**不要手動編輯**；要改內容請改 Excel。
 
 ## 相關路徑
 
 | 項目 | 路徑 |
 |---|---|
-| 來源資料夾 | `~/workspace/advantech-project-update-3/ECG_Copilot_Studio_Full_With_Images/md_knowledge/` |
 | 更新工具 | `~/workspace/advantech-project-update-3/ecg-kb-tools/` |
+| 自動更新工作區 | `~/ecg-kb-pipeline/`（`inbox/`、`state/`、`runs/`、`config.env`、`venv/`） |
+| 每次建置的結果 | `~/ecg-kb-pipeline/runs/<時間>/`（`source.xlsx`、`out/`、各步驟 log、`validate.txt`） |
+| VLM 快取 | `~/ecg-kb-pipeline/state/vlm_cache.json`（key = 圖片 md5） |
 | agent workspace | `~/.openclaw/workspace-ecg-kb/` |
 | 備份 | `~/.openclaw/ecg-kb-backups/<時間>/`（保留最近 5 份） |
+| 舊版手動來源 | `~/workspace/advantech-project-update-3/ECG_Copilot_Studio_Full_With_Images/md_knowledge/` |
 
-## 更新步驟
+## 自動更新（建議）
+
+### 第一次設定
+
+```bash
+T=~/workspace/advantech-project-update-3/ecg-kb-tools
+P=~/ecg-kb-pipeline
+mkdir -p $P/inbox $P/state
+python3 -m venv $P/venv && $P/venv/bin/pip install -r $T/requirements.txt
+cp $T/config.env.example $P/config.env      # 依需要修改（vLLM、SAS、APPLY_MODE）
+
+# 沿用舊版的 VLM 結果（106 張圖都不必重跑）
+$P/venv/bin/python -I $T/ecg_kb_builder.py --import-cache $T/../ECG_Copilot_Studio_Full_With_Images \
+  --vlm-cache $P/state/vlm_cache.json
+
+# 標記 Blob 上已經有的圖片（需要一次建置結果，用最新 Excel 跑一次即可）
+$P/venv/bin/python -I $T/ecg_kb_builder.py --excel <Excel> --out-dir /tmp/ecg-seed --base-url https://eiot.blob.core.windows.net/product/images
+$P/venv/bin/python -I $T/upload_images.py /tmp/ecg-seed --state $P/state/uploaded.json \
+  --seed-from $T/../ECG_Copilot_Studio_Full_With_Images/images
+
+# 啟用排程（systemd user timer）
+mkdir -p ~/.config/systemd/user && cp $T/systemd/ecg-kb-update.* ~/.config/systemd/user/
+systemctl --user daemon-reload && systemctl --user enable --now ecg-kb-update.timer
+loginctl enable-linger $USER    # 沒登入時 timer 也會跑
+```
+
+### 平常的操作
+
+1. 把新版 Excel 放進 `~/ecg-kb-pipeline/inbox/`（檔名不限，取最新修改的那份）。
+2. 最多 30 分鐘內會自動處理；想立刻跑：`./auto_update.sh`。
+3. `APPLY_MODE="review"`（預設）時，建好後會停在「待確認」：
+
+   ```bash
+   ./auto_update.sh --status                 # 看差異摘要
+   cat ~/ecg-kb-pipeline/runs/<時間>/diff.txt  # 哪些檔案有變
+   ./auto_update.sh --approve                # 確認後上線
+   ```
+
+   前幾次建議都用 review；穩定後可改成 `APPLY_MODE="auto"`，檢查全數通過就直接上線，有疑慮的仍會停下來等確認。
+4. 通知記錄在 `~/ecg-kb-pipeline/notify.log`；設定 `NOTIFY_CMD` 可轉寄到信箱或 Teams。
+
+### 檢查關卡會擋下什麼
+
+| 結果 | 情況 | 處理 |
+|---|---|---|
+| ❌ 不通過，不更新 | 轉檔失敗（找不到 `Model`、`Model Name` 或表頭文字、缺分頁）、缺檔、非 UTF-8、還有 `{{IMAGE_BASE_URL}}` | 看 `runs/<時間>/build.log`；多半是 Excel 版面改了，要調整 `ecg_kb_builder.py` 的 `LAYOUT` |
+| ⚠️ 需要人工確認 | 型號數減少超過 5%、某檔案縮小超過 30%、出現沒設定過的新分頁、有新圖片但沒設定 SAS 無法上傳 | 確認是預期的變動就 `--approve` |
+| ℹ️ 提示 | 有圖表還沒 VLM 解析、Excel 內有壞圖 | 不影響上線 |
+
+### Excel 版面改了怎麼辦
+
+轉換規則集中在 `ecg_kb_builder.py` 開頭的 `LAYOUT`：每個分頁對應哪份檔案、用哪種轉換（`table` 一般表格／`npi` 型號時程卡片／`spec` 規格選型卡片），以及用來定位表頭的文字。新增分頁：在 `LAYOUT` 加一行；不需要的分頁：加進 `IGNORED_SHEETS`。
+
+## 手動更新步驟（舊流程，仍可使用）
 
 ### 1. 放入新資料
 
@@ -39,11 +99,10 @@ ECG_Copilot_Studio_Full_With_Images/md_knowledge/*.md     ← 來源
 
 ### 2. 處理圖片連結（視情況）
 
-如果新的 `.md` 裡還有 `{{IMAGE_BASE_URL}}` 佔位字串，先替換成實際的圖片網址：
+如果新的 `.md` 裡還有 `{{IMAGE_BASE_URL}}` 佔位字串，代表建置時沒給圖片網址，請帶 `--base-url` 重新建置：
 
 ```bash
-cd ~/workspace/advantech-project-update-3/ECG_Copilot_Studio_Full_With_Images
-python3 sync_images_and_vlm.py --base-url "https://eiot.blob.core.windows.net/product/images"
+python3 ecg_kb_builder.py --excel <Excel> --out-dir <輸出資料夾> --base-url "https://eiot.blob.core.windows.net/product/images"
 ```
 
 新增的圖片要上傳到同一個圖片位置，連結才打得開。
@@ -131,6 +190,10 @@ openclaw agent --agent ecg-kb -m "AIMB-xxx 的 MP 時程是？"
 
 | 指令 | 用途 |
 |---|---|
+| `./auto_update.sh` | 檢查 inbox，有新 Excel 就建置（review 模式會停在待確認） |
+| `./auto_update.sh --status` | 顯示待確認的建置與差異摘要 |
+| `./auto_update.sh --approve` | 把待確認的建置上線 |
+| `./auto_update.sh --force` | Excel 沒變也重新建置 |
 | `./update_kb.sh --dry-run` | 預覽變動，不實際更新 |
 | `./update_kb.sh` | 更新知識庫 |
 | `./update_kb.sh --rollback` | 還原到上一版 |

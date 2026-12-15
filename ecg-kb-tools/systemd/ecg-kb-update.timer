@@ -1,0 +1,10 @@
+[Unit]
+Description=每 30 分鐘檢查一次 ECG 知識庫 inbox
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

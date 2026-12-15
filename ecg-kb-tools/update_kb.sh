@@ -67,7 +67,7 @@ done
 if grep -l '{{IMAGE_BASE_URL}}' "${SRC_FILES[@]}" >/dev/null 2>&1; then
   echo "⚠️  有檔案還留著 {{IMAGE_BASE_URL}}，圖片連結會失效："
   grep -l '{{IMAGE_BASE_URL}}' "${SRC_FILES[@]}" | xargs -n1 basename | sed 's/^/     /'
-  echo "    建議先執行 sync_images_and_vlm.py --base-url <圖片網址>"
+  echo "    建議用 ecg_kb_builder.py --base-url <圖片網址> 重新建置"
 fi
 
 # ---------- 比對差異 ----------

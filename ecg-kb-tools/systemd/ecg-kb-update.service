@@ -1,0 +1,7 @@
+[Unit]
+Description=ECG 知識庫自動更新（檢查 inbox 的新版 Excel）
+
+[Service]
+Type=oneshot
+ExecStart=%h/workspace/advantech-project-update-3/ecg-kb-tools/auto_update.sh
+Nice=10

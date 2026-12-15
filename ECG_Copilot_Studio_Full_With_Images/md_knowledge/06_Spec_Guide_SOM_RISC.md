@@ -308,7 +308,7 @@
 - **Pin-out Type**: COM HPC Mini
 - **Processor System - CPU**: Intel® Core  / Ultra 300 processors
 - **Processor System - Base Frequency**: P Core: TBC / E Core: TBC
-- **Processor System - Processor Core**: 16/12/8 (Note: originally formatted as date in Excel)
+- **Processor System - Processor Core**: 2016-12-08
 - **Processor System - LLC**: TBC
 - **Processor System - CPU TDP**: 25W
 - **Memory - Technology**: LPDDR5x 9600
@@ -345,7 +345,6 @@
 - **Environment - Operating Temp.**: 0 ~ 60 °C (32 ~ 140 °F)
 - **Environment - Extended Temp.(Optional)**: -40 ~ 85 °C (-40 ~ 185 °F)
 
-
 ## SOM Selection Guide - COMe, Q7 & SMARC (SS)
 
 ### SOM-5994
@@ -364,7 +363,7 @@
 - **Graphics - Max. Frequency**: N/A
 - **Graphics - VGA**: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: N/A
+- **Graphics - LCD (TTL/LVDS/eDP)**: N/A
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: N/A
 - **Graphics - Multiple Displays**: N/A
 - **Expansion - PCIe x16**: 1 (Gen4)
@@ -410,7 +409,7 @@
 - **Graphics - Max. Frequency**: N/A
 - **Graphics - VGA**: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: N/A
+- **Graphics - LCD (TTL/LVDS/eDP)**: N/A
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: N/A
 - **Graphics - Multiple Displays**: N/A
 - **Expansion - PCIe x16**: 1 (Gen4)
@@ -455,7 +454,7 @@
 - **Graphics - Max. Frequency**: N/A
 - **Graphics - VGA**: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: N/A
+- **Graphics - LCD (TTL/LVDS/eDP)**: N/A
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: N/A
 - **Graphics - Multiple Displays**: N/A
 - **Expansion - PCIe x8**: 1 (Gen3. Up to 2 by option)
@@ -498,7 +497,7 @@
 - **Graphics - Max. Frequency**: N/A
 - **Graphics - VGA**: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: N/A
+- **Graphics - LCD (TTL/LVDS/eDP)**: N/A
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: N/A
 - **Graphics - Multiple Displays**: N/A
 - **Expansion - PCIe x16**: 1
@@ -543,7 +542,7 @@
 - **Graphics - Max. Frequency**: N/A
 - **Graphics - VGA**: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: N/A
+- **Graphics - LCD (TTL/LVDS/eDP)**: N/A
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: N/A
 - **Graphics - Multiple Displays**: N/A
 - **Expansion - PCIe x16**: 1
@@ -586,7 +585,7 @@
 - **Graphics - Controller**: Intel® Xe® 3 Graphics
 - **Graphics - Max. Frequency**: 2.5-2.45Ghz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4. H484 series only)
@@ -632,7 +631,7 @@
 - **Graphics - Max. Frequency**: 2.3GH
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4. H series only)
@@ -678,7 +677,7 @@
 - **Graphics - Max. Frequency**: 1.35-1.1GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x16**: 1 (Gen4)
@@ -725,7 +724,7 @@
 - **Graphics - Max. Frequency**: 1.2-1GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2, up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x16**: 1 (Gen3)
@@ -771,7 +770,7 @@
 - **Graphics - Max. Frequency**: 1GHz-350MHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x16**: 1
@@ -815,7 +814,7 @@
 - **Graphics - Max. Frequency**: 1.05GHz-950MHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x16**: 1
@@ -858,7 +857,7 @@
 - **Graphics - Max. Frequency**: 1.3-1.0GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1
@@ -901,7 +900,7 @@
 - **Graphics - Controller**: Intel® Xe® 3 Graphics
 - **Graphics - Max. Frequency**: 2.5-2.45Ghz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4. H484 series only)
@@ -946,7 +945,7 @@
 - **Graphics - Controller**: Intel® Xe® 3 Graphics
 - **Graphics - Max. Frequency**: 2.5-2.45Ghz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4. H484 series only)
@@ -991,7 +990,7 @@
 - **Graphics - Controller**: Intel® Iris® Xe Graphics/UHD Graphics Architecture
 - **Graphics - Max. Frequency**: 1.3-1.4 GHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4. H series only)
@@ -1038,7 +1037,7 @@
 - **Graphics - Max. Frequency**: 1.35-1.25GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2, up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x4**: 1 (Gen4 if remove NVMe)
@@ -1083,7 +1082,7 @@
 - **Graphics - Controller**: RDNA3.5 graphics with up to 8 WGPs (Work Group processors)
 - **Graphics - Max. Frequency**: 2.9GHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4)
@@ -1126,7 +1125,7 @@
 - **Graphics - Controller**: RDNA3 graphics with up to 6 WGPs (Work Group processors)
 - **Graphics - Max. Frequency**: 2.7GHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen4)
@@ -1169,7 +1168,7 @@
 - **Graphics - Max. Frequency**: 1.6GHz
 - **Graphics - VGA**: A1: 1  / A2: N/A
 - **Graphics - LCD (TTL/LVDS/eDP)**: A1: LVDS 2-CH 18/24-bit  / A2: N/A
-- **Graphics**: A1: eDP (optional)  / A2: eDP (default)
+- **Graphics - LCD (TTL/LVDS/eDP)**: A1: eDP (optional)  / A2: eDP (default)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: A1: 2, up to 3 if remove VGA / A2: 3
 - **Graphics - Multiple Displays**: Quad-Display
 - **Expansion - PCIe x8**: 1 (Gen3)
@@ -1211,7 +1210,7 @@
 - **Graphics - Max. Frequency**: 1.15-1.0 GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 8
@@ -1254,7 +1253,7 @@
 - **Graphics - Max. Frequency**: 1.15-0.9 GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 8
@@ -1297,7 +1296,7 @@
 - **Graphics - Max. Frequency**: 1.15-0.9GHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2; up to 3 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 8
@@ -1339,7 +1338,7 @@
 - **Graphics - Controller**: Intel® Xe Graphics
 - **Graphics - Max. Frequency**: 2.3GHz - 2.6MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3 x DDI
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 8
@@ -1380,7 +1379,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 1.25GHz - 750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 7 (Gen3)
@@ -1423,7 +1422,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 800-750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 6 (Gen3)
@@ -1467,7 +1466,7 @@
 - **Graphics - Max. Frequency**: 750-550MHz
 - **Graphics - VGA**: 1
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1; up to 2 if remove VGA
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 5
@@ -1549,7 +1548,7 @@
 - **Graphics - Controller**: Intel® Iris® Xe Graphics
 - **Graphics - Max. Frequency**: 1.35-1.25GHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: N/A
-- **Graphics**: eDP
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4 (Gen3)
@@ -1593,7 +1592,7 @@
 - **Graphics - Controller**: Intel® Xe Graphics
 - **Graphics - Max. Frequency**: 2.3GHz - 2.6MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 3 x DDI
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4
@@ -1633,7 +1632,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 1.25GHz - 750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 1-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4 (Gen3)
@@ -1675,7 +1674,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 800-750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 1-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4 (Gen3)
@@ -1718,7 +1717,7 @@
 - **Graphics - Controller**: Intel® HD Graphics
 - **Graphics - Max. Frequency**: 750-550MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 1-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4
@@ -1760,6 +1759,7 @@
 - **Graphics - Controller**: Intel® HD Graphics
 - **Graphics - Max. Frequency**: 854-792MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 1-CH 18/24-bit
+- **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 1-CH 18/24-bit
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 3 (max. 4 if remove GbE)
@@ -1799,7 +1799,7 @@
 - **Graphics - Controller**: Intel® Xe Graphics
 - **Graphics - Max. Frequency**: 2.3GHz - 2.6MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2 x DDI
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 4
@@ -1839,7 +1839,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 1.25GHz - 750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2 (1 x DDI/1 x HDMI)
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 4 (Gen3)
@@ -1880,7 +1880,7 @@
 - **Graphics - Controller**: Intel® UHD Graphics
 - **Graphics - Max. Frequency**: 800-750MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2 (1 x DDI/1 x HDMI)
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 4 (Gen3)
@@ -1921,7 +1921,7 @@
 - **Graphics - Controller**: Intel® HD Graphics 505/500
 - **Graphics - Max. Frequency**: 750-550MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 2
 - **Graphics - Multiple Displays**: Triple-Display
 - **Expansion - PCIe x1**: 4  (max. 5 if remove GbE)
@@ -1962,7 +1962,7 @@
 - **Graphics - Controller**: Intel® HD Graphics
 - **Graphics - Max. Frequency**: 750-550MHz
 - **Graphics - LCD (TTL/LVDS/eDP)**: LVDS 2-CH 18/24-bit
-- **Graphics**: eDP (optional)
+- **Graphics - LCD (TTL/LVDS/eDP)**: eDP (optional)
 - **Graphics - DDI (HDMI/DVI/DisplayPort)**: 1
 - **Graphics - Multiple Displays**: Dual-Display
 - **Expansion - PCIe x1**: 4
@@ -2026,6 +2026,7 @@
 - **Environment - Operating Temp.**: 0 ~ 60 °C (32 ~ 140 °F)
 - **Environment - Extended Temp.(Optional)**: -40 ~ 85 °C (-40 ~ 185 °F)
 - **Mechanical - Dimensions**: 70 x 70 mm (2.75" x 2.75")
+
 
 
 ## RISC Selection Guide (RS)
@@ -2704,948 +2705,1009 @@
 
 ### RSB-3410
 - **Form Factor**: 2.5" SBC
-- **NPU**: NXP Arm i.MX6 Dual Lite Cortex-A9 1 GHz
-- **Processor System - CPU**: DDR3 800 MT/s
-- **Memory - Technology**: On-board DDR3 1 GB
-- **Memory - Capacity**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
-- **Memory - Flash**: 1 x 18/24-bit LVDS, up to 1366 x 768@60Hz
-- **Graphics - MIPI-DSI**: 1920 x 1080@60Hz
-- **Graphics - Parallel RGB**: 1 IPU. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
-- **Graphics - VGA**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP / Encoder: MPEG-4 SP, H.264 BP, H.263,MJPEG BP
-- **Graphics - DP**: 1 x NXP i.MX6 integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **WatchDog Timer**: 1 x USB 2.0 Type A, / 1 x USB OTG
-- **I/O - SATA**: 1 x SD slot
-- **I/O - USB**: 1 x 4-wire RS-232
-- **I/O - System Bus**: 1 x Power LED / 1 x Programmable LED
-- **I/O - Touch**: 2 x mini PCIe slot / (1 x half size, 1 x full size w/ USB signal only)
-- **Power - Power Supply Voltage**: 1 x SD slot
-- **Power - Power Consumption**: 1 x SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 4.4W (Max)
-- **Operating System**: 0 ~ 60 °C
-- **Certifications**: 5%~95% Relative Humidity, noncondensing
-- **Certifications**: 100 x 72 x 19 mm
-- **Certifications**: Linux Android
+- **Processor System - CPU**: NXP Arm i.MX6 Dual Lite Cortex-A9 1 GHz
+- **Memory - Technology**: DDR3 800 MT/s
+- **Memory - Capacity**: On-board DDR3 1 GB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Graphics - LVDS**: 1 x 18/24-bit LVDS, up to 1366 x 768@60Hz
+- **Graphics - HDMI**: 1920 x 1080@60Hz
+- **Graphics - Graphics Engine**: 1 IPU. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
+- **Graphics - H/W Video Codec**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP / Encoder: MPEG-4 SP, H.264 BP, H.263,MJPEG BP
+- **Ethernet - Chipset**: 1 x NXP i.MX6 integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 1 x USB 2.0 Type A, / 1 x USB OTG
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232
+- **Indicator - LED**: 1 x Power LED / 1 x Programmable LED
+- **Expansion - Mini PCIe**: 2 x mini PCIe slot / (1 x half size, 1 x full size w/ USB signal only)
+- **Expansion - SD Socket**: 1 x SD slot
+- **Expansion - SIM**: 1 x SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 4.4W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C
+- **Environment - Operating Humidity**: 5%~95% Relative Humidity, noncondensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 19 mm
+- **Operating System**: Linux Android
 - **Certifications**: CE/FCC Class B
 
 ### RSB-3430
 - **Form Factor**: 2.5” UIO40-Express SBC
-- **NPU**: NXP Arm i.MX6 Cortex-A9 1 GHz
-- **Processor System - CPU**: DDR3 1066 MT/s
-- **Memory - Technology**: On-board DDR3 1 GB
-- **Memory - Capacity**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
-- **Memory - Flash**: 2 x 18/24-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
-- **Graphics - MIPI-DSI**: 1920 x 1080@60Hz
-- **Graphics - Parallel RGB**: 2 IPUs. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
-- **Graphics - VGA**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP / Encoder: MPEG-4 SP, H.264 BP, H.263, MJPEG BP
-- **Graphics - DP**: 1 x NXP i.MX6 integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **WatchDog Timer**: 2 x USB 2.0 Type A, / 4 x USB 2.0 in UIO 40
-- **TPM**: 1 x Line-out, / 1 x Line-in by pin header
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x 4-wire RS-232/422/485 by DB9, 3 x 2-wire RS-232 in UIO 40
-- **I/O - SPDIF**: 1 x CAN bus 2.0 in UIO 40 (share w/ 1 UART)
-- **I/O - SDIO**: 12 x GPIO in UIO 40, 3.3V level
-- **I/O - Serial Port**: 1 in UIO 40
-- **I/O - System Bus**: 1 x Power LED / 1 x Programmable LED
-- **I/O - Touch**: 1 x mini PCIe slot (USB signal only)
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot
-- **Power - Power Supply Voltage**: 1 x Micro SD slot
-- **Power - Power Consumption**: 1 x Nano SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 4.05W (Max)
-- **Operating System**: 0 ~ 60 °C / -40 ~ 85 °C
-- **Certifications**: 5%~95% Relative Humidity, non-condensing
-- **Certifications**: 100 x 72 x 20 mm
-- **Certifications**: Linux Android
+- **Processor System - CPU**: NXP Arm i.MX6 Cortex-A9 1 GHz
+- **Memory - Technology**: DDR3 1066 MT/s
+- **Memory - Capacity**: On-board DDR3 1 GB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Graphics - LVDS**: 2 x 18/24-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
+- **Graphics - HDMI**: 1920 x 1080@60Hz
+- **Graphics - Graphics Engine**: 2 IPUs. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
+- **Graphics - H/W Video Codec**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP / Encoder: MPEG-4 SP, H.264 BP, H.263, MJPEG BP
+- **Ethernet - Chipset**: 1 x NXP i.MX6 integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 2 x USB 2.0 Type A, / 4 x USB 2.0 in UIO 40
+- **I/O - Audio**: 1 x Line-out, / 1 x Line-in by pin header
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/422/485 by DB9, 3 x 2-wire RS-232 in UIO 40
+- **I/O - CAN**: 1 x CAN bus 2.0 in UIO 40 (share w/ 1 UART)
+- **I/O - GPIO**: 12 x GPIO in UIO 40, 3.3V level
+- **I/O - I2C**: 1 in UIO 40
+- **Indicator - LED**: 1 x Power LED / 1 x Programmable LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB signal only)
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot
+- **Expansion - SD Socket**: 1 x Micro SD slot
+- **Expansion - SIM**: 1 x Nano SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 4.05W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5%~95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 20 mm
+- **Operating System**: Linux Android
 - **Certifications**: CE/FCC Class B
 
 ### RSB-3710
 - **Form Factor**: 2.5" UIO40-Express SBC
-- **NPU**: Rockchip Arm RK3399 Cortex-A72 / 1.8 GHz
-- **Processor System - CPU**: LPDDR4 1333 MT/s
-- **Memory - Technology**: On-board LPDDR4 2 GB
-- **Memory - Capacity**: 16 GB eMMC NAND Flash for O.S. and Advantech boot loader
-- **Memory - Flash**: 1 x 18/24-bit LVDS with 1920 x 1200 for dual channels @60Hz
-- **Graphics - MIPI-DSI**: 1 x HDMI 2.0, 1920 x 1080@60Hz
-- **Graphics - HDMI**: 1 x Max 2.7Gbps (shared with LVDS)
-- **Graphics - Parallel RGB**: OpenGL ES 1.1/2.0/3.1, OpenCL 1.1, / DirectX 11
-- **Graphics - VGA**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
-- **Graphics - DP**: 2 x Rockchip RK3399 Integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **WatchDog Timer**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A, / 3 x USB 2.0 in UIO 40, / 1 x USB OTG
-- **TPM**: 1 x Line out, 1x Mic in by pin header (By BOM option)
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x RS-232/Debug by pin header, / 2 x 2-wires RS-232 in UIO 40
-- **I/O - SDIO**: 8
-- **I/O - Serial Port**: 1 in UIO 40
-- **I/O - Camera Input**: 1 x Reset button
-- **I/O - System Bus**: 1 x Power LED
-- **I/O - Touch**: 1 x mini PCIe slot (w/ USB & PCIe signals)
-- **Power - Power Supply Voltage**: 1 x Micro SD slot
-- **Power - Power Consumption**: 1 x Nano SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: Lockable DC-in (2pin type connector by BOM option)
-- **Mechanical - Dimensions (W x D)**: 11.5W (Max)
-- **Operating System**: 0 ~ 60 °C / -20 ~ 85 °C
-- **Certifications**: 5%~95% Relative humidity, non-condensing
-- **Certifications**: 100 x 72 x 19 mm
-- **Certifications**: Android Debian Linux
+- **Processor System - CPU**: Rockchip Arm RK3399 Cortex-A72 / 1.8 GHz
+- **Memory - Technology**: LPDDR4 1333 MT/s
+- **Memory - Capacity**: On-board LPDDR4 2 GB
+- **Memory - Flash**: 16 GB eMMC NAND Flash for O.S. and Advantech boot loader
+- **Graphics - LVDS**: 1 x 18/24-bit LVDS with 1920 x 1200 for dual channels @60Hz
+- **Graphics - HDMI**: 1 x HDMI 2.0, 1920 x 1080@60Hz
+- **Graphics - eDP**: 1 x Max 2.7Gbps (shared with LVDS)
+- **Graphics - Graphics Engine**: OpenGL ES 1.1/2.0/3.1, OpenCL 1.1, / DirectX 11
+- **Graphics - H/W Video Codec**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
+- **Ethernet - Chipset**: 2 x Rockchip RK3399 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A, / 3 x USB 2.0 in UIO 40, / 1 x USB OTG
+- **I/O - Audio**: 1 x Line out, 1x Mic in by pin header (By BOM option)
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x RS-232/Debug by pin header, / 2 x 2-wires RS-232 in UIO 40
+- **I/O - GPIO**: 8
+- **I/O - I2C**: 1 in UIO 40
+- **I/O - Button**: 1 x Reset button
+- **Indicator - LED**: 1 x Power LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (w/ USB & PCIe signals)
+- **Expansion - SD Socket**: 1 x Micro SD slot
+- **Expansion - SIM**: 1 x Nano SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: Lockable DC-in (2pin type connector by BOM option)
+- **Power - Power Consumption**: 11.5W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -20 ~ 85 °C
+- **Environment - Operating Humidity**: 5%~95% Relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 19 mm
+- **Operating System**: Android Debian Linux
 - **Certifications**: CE/FCC Class B
 
 ### RSB-3720
 - **Form Factor**: 2.5" UIO40-Express SBC
-- **NPU**: NXP Arm i.MX 8M Plus Cortex-A53 / 1.8 GHz
-- **Compatible Carrier Board**: 2.3 TOPS NPU
-- **Processor System - CPU**: LPDDR4 4000 MT/s
-- **Memory - Technology**: On-board LPDDR4 4 GB / 6 GB
-- **Memory - Capacity**: 16 GB eMMC Flash for O.S.  and 8 MB QSPI NOR Flash for board / information
-- **Memory - Flash**: 2 x 24-bit Single Channel or 1 x Dual Channel LVDS
-- **Graphics - LVDS**: 1 x 4-Lane MIPI-DSI (Shared with LVDS1)
-- **Graphics - MIPI-DSI**: 1 x HDMI 2.0, up to 3840 x 2160@30Hz
-- **Graphics - Parallel RGB**: GC7000UL with 2D/3D Graphic Acceleration supporting 1G Pixel/s, OpenVG 1.1, Open GL ES3.1, Vulkan, and Open CL 1.2 FP.
-- **Graphics - VGA**: Decoder: HEVC/H.265 Main 1080@60fps, VP9 Profile 0/2, VP8, AVC/H.264 Baseline/ Main/High / Encoder: AVC/H.264 1080@60fps, HEVC/H.265
-- **Graphics - DP**: 2 x NXP i.MX8M Plus integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **Ethernet - Chipset**: TPM2.0 (ST33HTPH2E32AHC2)
-- **WatchDog Timer**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A, / 1 x USB3.2 Gen1 by 1, / 2 x USB 2.0 in UIO 40
-- **TPM**: 1 x Line-out, / 1 x Line-in by pin header
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x 4-wire RS-232/422/485 by pin header (default used as debug console), 2 x 2-wire RS-232 in UIO 40
-- **I/O - SPDIF**: 1 x CAN-FD/CAN bus* by pin header, 1 x CAN 2.0B in UIO 40
-- **I/O - SDIO**: 10 x GPIO in UIO 40, 3.3V level
-- **I/O - Serial Port**: 1 in UIO 40
-- **I/O - SPI**: 2 x 4-Lane MIPI CSI-2
-- **I/O - Camera Input**: 1 x Reset button
-- **I/O - System Bus**: 1 x Green Power LED / 1 x Blue Programmable LED
-- **I/O - Touch**: 1 x mini PCIe slot (USB signal only)
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART/I2S)
-- **Power - Power Supply Voltage**: 1 x Micro SD slot
-- **Power - Power Consumption**: 1 x Nano SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: Lockable DC-in (2pin type connector by BOM option)
-- **Mechanical - Dimensions (W x D)**: 7.13W (Max)
-- **Operating System**: 0 ~ 60 °C / -40 ~ 85 °C
-- **Certifications**: 5%~95% Relative humidity, non-condensing
-- **Certifications**: 100 x 72 x 19 mm
-- **Certifications**: Linux Android
+- **Processor System - CPU**: NXP Arm i.MX 8M Plus Cortex-A53 / 1.8 GHz
+- **AI Performance**: 2.3 TOPS NPU
+- **Memory - Technology**: LPDDR4 4000 MT/s
+- **Memory - Capacity**: On-board LPDDR4 4 GB / 6 GB
+- **Memory - Flash**: 16 GB eMMC Flash for O.S.  and 8 MB QSPI NOR Flash for board / information
+- **Graphics - LVDS**: 2 x 24-bit Single Channel or 1 x Dual Channel LVDS
+- **Graphics - MIPI-DSI**: 1 x 4-Lane MIPI-DSI (Shared with LVDS1)
+- **Graphics - HDMI**: 1 x HDMI 2.0, up to 3840 x 2160@30Hz
+- **Graphics - Graphics Engine**: GC7000UL with 2D/3D Graphic Acceleration supporting 1G Pixel/s, OpenVG 1.1, Open GL ES3.1, Vulkan, and Open CL 1.2 FP.
+- **Graphics - H/W Video Codec**: Decoder: HEVC/H.265 Main 1080@60fps, VP9 Profile 0/2, VP8, AVC/H.264 Baseline/ Main/High / Encoder: AVC/H.264 1080@60fps, HEVC/H.265
+- **Ethernet - Chipset**: 2 x NXP i.MX8M Plus integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **TPM**: TPM2.0 (ST33HTPH2E32AHC2)
+- **I/O - USB**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A, / 1 x USB3.2 Gen1 by 1, / 2 x USB 2.0 in UIO 40
+- **I/O - Audio**: 1 x Line-out, / 1 x Line-in by pin header
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/422/485 by pin header (default used as debug console), 2 x 2-wire RS-232 in UIO 40
+- **I/O - CAN**: 1 x CAN-FD/CAN bus* by pin header, 1 x CAN 2.0B in UIO 40
+- **I/O - GPIO**: 10 x GPIO in UIO 40, 3.3V level
+- **I/O - I2C**: 1 in UIO 40
+- **I/O - Camera Input**: 2 x 4-Lane MIPI CSI-2
+- **I/O - Button**: 1 x Reset button
+- **Indicator - LED**: 1 x Green Power LED / 1 x Blue Programmable LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB signal only)
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART/I2S)
+- **Expansion - SD Socket**: 1 x Micro SD slot
+- **Expansion - SIM**: 1 x Nano SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: Lockable DC-in (2pin type connector by BOM option)
+- **Power - Power Consumption**: 7.13W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5%~95% Relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 19 mm
+- **Operating System**: Linux Android
 - **Certifications**: CE/FCC Class B
 
 ### RSB-3730
 - **Form Factor**: 2.5" SBC with UIO40-Express for I/O Expansions
-- **NPU**: NXP i.MX8M Mini Cortex-A53 Quad core up to 1.8GHz
-- **Processor System - CPU**: LPDDR4 1333MHz
-- **Memory - Technology**: On-board 2/4 GB
-- **Memory - Capacity**: 16GB/32GB/64GB of eMMC NAND Flash for OS and Advantech's boot loader
-- **Memory - Flash**: 1 x Dual Channel 18/24 Bit LVDS 1920x1080@60Hz / (shared with HDMI, by bom option)
-- **Graphics - LVDS**: 1 x MIPI-DSI 1920x1200@60Hz (shared with HDMI, by bom option)
-- **Graphics - MIPI-DSI**: 1 x HDMI 1.4 1920x1080@60Hz / (By BOM option)
-- **Graphics - Parallel RGB**: Vivante GC320, GC NanoUltra 3D GPU Support OpenGL ES 2.0, VG 1.1
-- **Graphics - VGA**: Decoder: 1080@60 H265, VP9; 1080@60 H264, VP8 / Encoder: 1080@60 H.264, VP8
-- **Graphics - DP**: 1 x RTL8211FS
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: Yes
-- **Ethernet - Chipset**: (option)
-- **WatchDog Timer**: 2 x USB2.0 by typeA, 1 x USB OTG / 3 x USB2.0 by UIO-40
-- **TPM**: 1 x Mic. in / Line out by pin header (option)
-- **I/O - USB**: 1 x RS232 by pin header for debug / 1 x RS232/485 by DB9 / 2 x RS232 by UIO-40
-- **I/O - SDIO**: 12 x GPIO via UTO TypeB
-- **I/O - System Bus**: 1 x Power LED
-- **I/O - Touch**: 1 x Full Size Mini PCIe Slot (with USB only)
-- **I/O - Keypad**: 1 x E-Key 2230, w/ SDIO&PCIE&USB& / UART (option)
-- **Power - Power Supply Voltage**: 1 x Micro SD Slot
-- **Power - Power Consumption**: 1 x Nano SIM Slot
-- **Environment - Operational Temperature**: 12V
-- **Environment - Operating Humidity**: Lockable DC-Jack (2pin type connector by BOM option)
-- **Mechanical - Dimensions (W x D)**: 9.96W @burning
-- **Operating System**: 0 ~ 60 °C / -40 ~ 85 °C
-- **Certifications**: 5%~95% Relative humidity, non-condensing
-- **Certifications**: 100 x 72 x 19 mm
-- **Certifications**: Yocto
+- **Processor System - CPU**: NXP i.MX8M Mini Cortex-A53 Quad core up to 1.8GHz
+- **Memory - Technology**: LPDDR4 1333MHz
+- **Memory - Capacity**: On-board 2/4 GB
+- **Memory - Flash**: 16GB/32GB/64GB of eMMC NAND Flash for OS and Advantech's boot loader
+- **Graphics - LVDS**: 1 x Dual Channel 18/24 Bit LVDS 1920x1080@60Hz / (shared with HDMI, by bom option)
+- **Graphics - MIPI-DSI**: 1 x MIPI-DSI 1920x1200@60Hz (shared with HDMI, by bom option)
+- **Graphics - HDMI**: 1 x HDMI 1.4 1920x1080@60Hz / (By BOM option)
+- **Graphics - Graphics Engine**: Vivante GC320, GC NanoUltra 3D GPU Support OpenGL ES 2.0, VG 1.1
+- **Graphics - H/W Video Codec**: Decoder: 1080@60 H265, VP9; 1080@60 H264, VP8 / Encoder: 1080@60 H.264, VP8
+- **Ethernet - Chipset**: 1 x RTL8211FS
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: Yes
+- **TPM**: (option)
+- **I/O - USB**: 2 x USB2.0 by typeA, 1 x USB OTG / 3 x USB2.0 by UIO-40
+- **I/O - Audio**: 1 x Mic. in / Line out by pin header (option)
+- **I/O - Serial Port**: 1 x RS232 by pin header for debug / 1 x RS232/485 by DB9 / 2 x RS232 by UIO-40
+- **I/O - GPIO**: 12 x GPIO via UTO TypeB
+- **Indicator - LED**: 1 x Power LED
+- **Expansion - Mini PCIe**: 1 x Full Size Mini PCIe Slot (with USB only)
+- **Expansion - M.2**: 1 x E-Key 2230, w/ SDIO&PCIE&USB& / UART (option)
+- **Expansion - SD Socket**: 1 x Micro SD Slot
+- **Expansion - SIM**: 1 x Nano SIM Slot
+- **Power - Power Supply Voltage**: 12V
+- **Power - Power Type**: Lockable DC-Jack (2pin type connector by BOM option)
+- **Power - Power Consumption**: 9.96W @burning
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5%~95% Relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 19 mm
+- **Operating System**: Yocto
 - **Certifications**: CE/FCC Class B
 
 ### RSB-3810
 - **Form Factor**: 2.5" SBC with UIO40-Express for I/O Expansions
-- **NPU**: MediaTek Genio 1200
-- **Compatible Carrier Board**: 4.8 TOPS Neural Network performance
-- **Processor System - CPU**: LPDDR4 4000MT/s
-- **Memory - Technology**: On-board 8GB
-- **Memory - Capacity**: 32GB eMMC Flash for O.S. and 8 MB SPI NOR Flash for board information
-- **Memory - Flash**: 1 x dual channel LVDS
-- **Graphics - MIPI-DSI**: 1 x HDMI 2.0, 4K@60fps
-- **Graphics - Parallel RGB**: Arm Mali-G57 GPU
-- **Graphics - VGA**: Decoder: AV1/HEVC 4K@90fps Encoder: HEVC 4K@60fps
-- **Graphics - DP**: 2 x RTL8153
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **Ethernet - Chipset**: TPM 2.0 (ST33HTPH2E32AHB8)
-- **WatchDog Timer**: 1 x USB3.0 Host, 1 x USB2.0 Host
-- **TPM**: Mic-in, Line-Out Connectors
-- **I/O - USB**: 1 x 4 wires RS-232/422/485 by pin header + COM debug console
-- **I/O - SPI**: 3 x 4-Lane MIPI-CSI2
-- **I/O - GPIO**: 1 x FPC HDMI RX
-- **I/O - Camera Input**: 1 x Reset button 1 x Download key
-- **I/O - System Bus**: 1 x Power LED / 1 x Programmable LED
-- **I/O - Keypad**: 1 x M.2 2230 Key E Slot / 1 x M.2 3052 Key B Slot
-- **Power - Power Supply Voltage**: 1 x Micro SD Socket
-- **Power - Power Consumption**: 1 x Nano SIM Slot
-- **Environment - Operational Temperature**: 12V
-- **Environment - Operating Humidity**: 12V DC-IN by lockable DC Jack (default) or 2pin type connector
-- **Mechanical - Dimensions (W x D)**: 10.68W
-- **Operating System**: 0 ~ 60 °C / -40 ~ 80 °C
-- **Certifications**: 5%~95% Relative humidity, non- condensing
-- **Certifications**: 100 x 72 x 19 mm
-- **Certifications**: Android/Ubuntu
+- **Processor System - CPU**: MediaTek Genio 1200
+- **AI Performance**: 4.8 TOPS Neural Network performance
+- **Memory - Technology**: LPDDR4 4000MT/s
+- **Memory - Capacity**: On-board 8GB
+- **Memory - Flash**: 32GB eMMC Flash for O.S. and 8 MB SPI NOR Flash for board information
+- **Graphics - LVDS**: 1 x dual channel LVDS
+- **Graphics - HDMI**: 1 x HDMI 2.0, 4K@60fps
+- **Graphics - Graphics Engine**: Arm Mali-G57 GPU
+- **Graphics - H/W Video Codec**: Decoder: AV1/HEVC 4K@90fps Encoder: HEVC 4K@60fps
+- **Ethernet - Chipset**: 2 x RTL8153
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **TPM**: TPM 2.0 (ST33HTPH2E32AHB8)
+- **I/O - USB**: 1 x USB3.0 Host, 1 x USB2.0 Host
+- **I/O - Audio**: Mic-in, Line-Out Connectors
+- **I/O - Serial Port**: 1 x 4 wires RS-232/422/485 by pin header + COM debug console
+- **I/O - Camera Input**: 3 x 4-Lane MIPI-CSI2
+- **I/O - Touch**: 1 x FPC HDMI RX
+- **I/O - Button**: 1 x Reset button 1 x Download key
+- **Indicator - LED**: 1 x Power LED / 1 x Programmable LED
+- **Expansion - M.2**: 1 x M.2 2230 Key E Slot / 1 x M.2 3052 Key B Slot
+- **Expansion - SD Socket**: 1 x Micro SD Socket
+- **Expansion - SIM**: 1 x Nano SIM Slot
+- **Power - Power Supply Voltage**: 12V
+- **Power - Power Type**: 12V DC-IN by lockable DC Jack (default) or 2pin type connector
+- **Power - Power Consumption**: 10.68W
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 80 °C
+- **Environment - Operating Humidity**: 5%~95% Relative humidity, non- condensing
+- **Mechanical - Dimensions (W x D x H)**: 100 x 72 x 19 mm
+- **Operating System**: Android/Ubuntu
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4220
 - **Form Factor**: 3.5" SBC
-- **NPU**: TI Arm AM3352 Cortex-A8 1 GHz
-- **Processor System - CPU**: DDR3 800 MT/s
-- **Memory - Technology**: On-board DDR3 512 MB
-- **Memory - Capacity**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
-- **Memory - Flash**: 1 x 18-bit LVDS, 1366 x 768
-- **Graphics - Parallel RGB**: Direct3D Mobile, OGL-ES 1.1 and 2.0,OpenVG 1.0, and OpenMax
-- **Graphics - DP**: 2 x TI AM3352 integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **WatchDog Timer**: 1 x USB 2.0 Host/OTG (Jumper selection)
-- **I/O - SATA**: 1 x SD slot
-- **I/O - USB**: 1 x 4-wire RS-232/422/485 and 4 x 2-wire RS-232
-- **I/O - SPDIF**: 1
-- **I/O - SDIO**: 4 x GPI/ 4 x GPO w/ isolation
-- **I/O - Serial Port**: 1
-- **I/O - Camera Input**: 1 x Reset button
-- **I/O - System Bus**: 1 x Power LED / 1 x Programmable LED
-- **I/O - Touch**: 1 x mini PCIe slot (USB signal only)
-- **Power - Power Supply Voltage**: 1 x SD slot
-- **Environment - Operational Temperature**: 12 ~ 24 V
-- **Environment - Operating Humidity**: 2-pole lockable DC-in
-- **Mechanical - Dimensions (W x D)**: 4W (Max)
-- **Operating System**: 0 ~ 60 °C/ -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: 146 x 102 x 16 mm
-- **Certifications**: Linux
+- **Processor System - CPU**: TI Arm AM3352 Cortex-A8 1 GHz
+- **Memory - Technology**: DDR3 800 MT/s
+- **Memory - Capacity**: On-board DDR3 512 MB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Graphics - LVDS**: 1 x 18-bit LVDS, 1366 x 768
+- **Graphics - Graphics Engine**: Direct3D Mobile, OGL-ES 1.1 and 2.0,OpenVG 1.0, and OpenMax
+- **Ethernet - Chipset**: 2 x TI AM3352 integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 1 x USB 2.0 Host/OTG (Jumper selection)
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/422/485 and 4 x 2-wire RS-232
+- **I/O - CAN**: 1
+- **I/O - GPIO**: 4 x GPI/ 4 x GPO w/ isolation
+- **I/O - I2C**: 1
+- **I/O - Button**: 1 x Reset button
+- **Indicator - LED**: 1 x Power LED / 1 x Programmable LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB signal only)
+- **Expansion - SD Socket**: 1 x SD slot
+- **Power - Power Supply Voltage**: 12 ~ 24 V
+- **Power - Power Type**: 2-pole lockable DC-in
+- **Power - Power Consumption**: 4W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C/ -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 16 mm
+- **Operating System**: Linux
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4411
 - **Form Factor**: 3.5" SBC
-- **NPU**: NXP Arm i.MX6 Cortex-A9 1 GHz
-- **Processor System - CPU**: DDR3 1066 MT/s
-- **Memory - Technology**: On-board DDR3 1 GB
-- **Memory - Capacity**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech / boot loader
-- **Memory - Flash**: 1 x 18/24-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
-- **Graphics - MIPI-DSI**: 1 x 1920 x 1080@60Hz
-- **Graphics - eDP**: 1 x 1920 x 1080@60Hz
-- **Graphics - Parallel RGB**: 2 IPUs. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
-- **Graphics - VGA**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP Encoder: MPEG-4 SP, H.264 BP, H.263, MJPEG BP
-- **Graphics - DP**: 1 x NXP i.MX6 Integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **Ethernet - Speed**: 1
-- **RTC**: 1
-- **WatchDog Timer**: 1 x USB 2.0 OTG, 2 x USB 2.0 Type A, / 3 x USB 2.0 pin header
-- **TPM**: 1 x Line-out, / 1 x Mic-in via pin header
-- **I/O - SATA**: 1 x SD slot
-- **I/O - USB**: 2 x 2-wire RS-232 by pin header 1 x 4-wire RS-232/422/485
-- **I/O - Audio**: 1
-- **I/O - SPDIF**: 2
-- **I/O - SDIO**: 20 x GPIO w/o Isolation via pin header
-- **I/O - Serial Port**: 2
-- **I/O - SPI**: 1 x 4-Lane MIPI CSI2
-- **I/O - System Bus**: 1 x Power LED
-- **I/O - Touch**: 1 x mini PCIe slot
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot
-- **Power - Power Supply Voltage**: 1 x SD slot
-- **Power - Power Consumption**: 1 x SIM slot
-- **Environment - Operational Temperature**: 12 ~ 24 V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 5.6W (Max)
-- **Operating System**: 0 ~ 60 °C / -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: 146 x 102 x 20 mm
-- **Certifications**: Linux Android
+- **Processor System - CPU**: NXP Arm i.MX6 Cortex-A9 1 GHz
+- **Memory - Technology**: DDR3 1066 MT/s
+- **Memory - Capacity**: On-board DDR3 1 GB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech / boot loader
+- **Graphics - LVDS**: 1 x 18/24-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
+- **Graphics - HDMI**: 1 x 1920 x 1080@60Hz
+- **Graphics - VGA**: 1 x 1920 x 1080@60Hz
+- **Graphics - Graphics Engine**: 2 IPUs. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
+- **Graphics - H/W Video Codec**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP Encoder: MPEG-4 SP, H.264 BP, H.263, MJPEG BP
+- **Ethernet - Chipset**: 1 x NXP i.MX6 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - SATA**: 1
+- **I/O - SATA Power**: 1
+- **I/O - USB**: 1 x USB 2.0 OTG, 2 x USB 2.0 Type A, / 3 x USB 2.0 pin header
+- **I/O - Audio**: 1 x Line-out, / 1 x Mic-in via pin header
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 2 x 2-wire RS-232 by pin header 1 x 4-wire RS-232/422/485
+- **I/O - SPI**: 1
+- **I/O - CAN**: 2
+- **I/O - GPIO**: 20 x GPIO w/o Isolation via pin header
+- **I/O - I2C**: 2
+- **I/O - Camera Input**: 1 x 4-Lane MIPI CSI2
+- **Indicator - LED**: 1 x Power LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot
+- **Expansion - SD Socket**: 1 x SD slot
+- **Expansion - SIM**: 1 x SIM slot
+- **Power - Power Supply Voltage**: 12 ~ 24 V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 5.6W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 20 mm
+- **Operating System**: Linux Android
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4680
 - **Form Factor**: 3.5" SBC
-- **NPU**: Rockchip Arm RK3288 Cortex-A17 / 1.6 GHz
-- **Processor System - CPU**: DDR3L 1333 MT/s
-- **Memory - Technology**: On-board DDR3L 2 GB
-- **Memory - Capacity**: 8 GB eMMC NAND Flash for O.S. and Advantech boot loader
-- **Memory - Flash**: 1 x 18/24/30-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
-- **Graphics - MIPI-DSI**: 1 x 3840 x 2160@60Hz
-- **Graphics - eDP**: 1 x 1920 x 1200@60Hz
-- **Graphics - Parallel RGB**: OpenGL,ES1.1/2.0/3.0, / OpenCL1.1,DirectX11
-- **Graphics - VGA**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@ level4.0), MVC and VP8](mailto:(BP@level4.0)
-- **Graphics - DP**: 1 x Rockchip RK3288 Integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 0~22s, default 22s
-- **WatchDog Timer**: 1 x USB 2.0 OTG, / 2 x USB 2.0 Type A, / 3 x USB 2.0 pin header
-- **TPM**: 1 x Line-out, / 1 x Mic-in by pin header
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x 4-wire RS-232/485, DB9 / 1 x 2-wire RS-232/Debug port, pin header selected by jumper 4 x 4-wire RS-232, pin header
-- **I/O - Audio**: 1
-- **I/O - SDIO**: 8 x GPIO via pin header (3.3V TTL level)
-- **I/O - Serial Port**: 1
-- **I/O - Camera Input**: 1 x Reset button / 1 x Power button by pin header
-- **I/O - System Bus**: 1 x Power LED
-- **I/O - Touch**: 1 x mini PCIe slot
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot (SDIO 3.0 & UART signal only)
-- **Power - Power Supply Voltage**: 1 x Micro SD Slot
-- **Power - Power Consumption**: 1 x SIM slot
-- **Environment - Operational Temperature**: 12V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 11.6W (Max)
-- **Operating System**: 0 ~ 60°C / -20 ~ 85°C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: 146 x 102 x 20 mm
-- **Certifications**: Android Debian
+- **Processor System - CPU**: Rockchip Arm RK3288 Cortex-A17 / 1.6 GHz
+- **Memory - Technology**: DDR3L 1333 MT/s
+- **Memory - Capacity**: On-board DDR3L 2 GB
+- **Memory - Flash**: 8 GB eMMC NAND Flash for O.S. and Advantech boot loader
+- **Graphics - LVDS**: 1 x 18/24/30-bit LVDS, 1366 x 768 for 1ch; / 1920 x 1080 for 2ch at 60Hz
+- **Graphics - HDMI**: 1 x 3840 x 2160@60Hz
+- **Graphics - VGA**: 1 x 1920 x 1200@60Hz
+- **Graphics - Graphics Engine**: OpenGL,ES1.1/2.0/3.0, / OpenCL1.1,DirectX11
+- **Graphics - H/W Video Codec**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@ level4.0), MVC and VP8](mailto:(BP@level4.0)
+- **Ethernet - Chipset**: 1 x Rockchip RK3288 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 0~22s, default 22s
+- **I/O - USB**: 1 x USB 2.0 OTG, / 2 x USB 2.0 Type A, / 3 x USB 2.0 pin header
+- **I/O - Audio**: 1 x Line-out, / 1 x Mic-in by pin header
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/485, DB9 / 1 x 2-wire RS-232/Debug port, pin header selected by jumper 4 x 4-wire RS-232, pin header
+- **I/O - SPI**: 1
+- **I/O - GPIO**: 8 x GPIO via pin header (3.3V TTL level)
+- **I/O - I2C**: 1
+- **I/O - Button**: 1 x Reset button / 1 x Power button by pin header
+- **Indicator - LED**: 1 x Power LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot (SDIO 3.0 & UART signal only)
+- **Expansion - SD Socket**: 1 x Micro SD Slot
+- **Expansion - SIM**: 1 x SIM slot
+- **Power - Power Supply Voltage**: 12V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 11.6W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60°C / -20 ~ 85°C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 20 mm
+- **Operating System**: Android Debian
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4710
 - **Form Factor**: 3.5" SBC
-- **NPU**: Rockchip Arm RK3399 Cortex-A72 / 1.8 GHz
-- **Processor System - CPU**: LPDDR4 1333 MT/s
-- **Memory - Technology**: On-board LPDDR4 2 GB
-- **Memory - Capacity**: 16 GB eMMC NAND Flash for O.S.
-- **Memory - Flash**: 1 x 18/24-bit LVDS with 1920 x 1200 for dual channel at 60Hz
-- **Graphics - MIPI-DSI**: 1 x 3840 x 2160@60Hz / 1 x 1920 x 1080@60Hz
-- **Graphics - HDMI**: 1, Max 2.7Gbps
-- **Graphics - Parallel RGB**: OpenGL ES 1.1/2.0/3.1, OpenCL 1.1, / DirectX 11
-- **Graphics - VGA**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@ level4.0), MVC and VP8](mailto:(BP@level4.0)
-- **Graphics - DP**: 2 x Rockchip RK3399 Integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 0~21s, default 21s
-- **WatchDog Timer**: 1 x USB 3.2 Gen1 by 1, / 1 x USB 2.0 Type A, / 3 x USB 2.0 pin header / 1 x USB 2.0 OTG
-- **TPM**: 1 x Line-out/Mic-in/Line-in/Speaker by pin header
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x 2-wire RS-232/Debug 3 x 2-wire RS-232 / 2 x 4-wire RS-232/485
-- **I/O - Audio**: 1
-- **I/O - SDIO**: 5 x GPIO
-- **I/O - Serial Port**: 1
-- **I/O - SPI**: 1x MIPI CSI
-- **I/O - Camera Input**: 1 x Reset button / 1 x Power button by pin header
-- **I/O - System Bus**: 1 x Power LED
-- **I/O - Touch**: 1 x mini PCIe slot (USB signal only)
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot (USB2.0/PCIe/SDIO/UART)
-- **Power - Power Supply Voltage**: 1 x Micro SD slot
-- **Power - Power Consumption**: 1 x Nano SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 15W (Max)
-- **Operating System**: 0 ~ 60°C / -20 ~ 85°C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: 146 x 102 x 20 mm
-- **Certifications**: Android Debian
+- **Processor System - CPU**: Rockchip Arm RK3399 Cortex-A72 / 1.8 GHz
+- **Memory - Technology**: LPDDR4 1333 MT/s
+- **Memory - Capacity**: On-board LPDDR4 2 GB
+- **Memory - Flash**: 16 GB eMMC NAND Flash for O.S.
+- **Graphics - LVDS**: 1 x 18/24-bit LVDS with 1920 x 1200 for dual channel at 60Hz
+- **Graphics - HDMI**: 1 x 3840 x 2160@60Hz / 1 x 1920 x 1080@60Hz
+- **Graphics - eDP**: 1, Max 2.7Gbps
+- **Graphics - Graphics Engine**: OpenGL ES 1.1/2.0/3.1, OpenCL 1.1, / DirectX 11
+- **Graphics - H/W Video Codec**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@ level4.0), MVC and VP8](mailto:(BP@level4.0)
+- **Ethernet - Chipset**: 2 x Rockchip RK3399 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 0~21s, default 21s
+- **I/O - USB**: 1 x USB 3.2 Gen1 by 1, / 1 x USB 2.0 Type A, / 3 x USB 2.0 pin header / 1 x USB 2.0 OTG
+- **I/O - Audio**: 1 x Line-out/Mic-in/Line-in/Speaker by pin header
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x 2-wire RS-232/Debug 3 x 2-wire RS-232 / 2 x 4-wire RS-232/485
+- **I/O - SPI**: 1
+- **I/O - GPIO**: 5 x GPIO
+- **I/O - I2C**: 1
+- **I/O - Camera Input**: 1x MIPI CSI
+- **I/O - Button**: 1 x Reset button / 1 x Power button by pin header
+- **Indicator - LED**: 1 x Power LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB signal only)
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot (USB2.0/PCIe/SDIO/UART)
+- **Expansion - SD Socket**: 1 x Micro SD slot
+- **Expansion - SIM**: 1 x Nano SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 15W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60°C / -20 ~ 85°C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 20 mm
+- **Operating System**: Android Debian
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4760
 - **Form Factor**: 3.5" SBC
-- **NPU**: Qualcomm Arm APQ8016 Cortex-A53 / 1.2 GHz
-- **Processor System - CPU**: LPDDR3 1066 MT/s
-- **Memory - Technology**: On-board LPDDR3 1 GB/2 GB
-- **Memory - Capacity**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech / boot loader
-- **Graphics - MIPI-DSI**: 1 x 1920 x 1080@60Hz
-- **Graphics - Parallel RGB**: Adreno™ A306 3D graphics core
-- **Graphics - VGA**: Decoder: 1080@30fps / (MPEG-4/H.264/H.263/DivX/MPEG2/VC1/ / Soreson/VP8) / Encoder: 720@30fps (H.264 Baseline/ MPEG-4); 1080@30fps (MPEG-4/H.264/ VP8/H.263)
-- **Graphics - DP**: 1 x Microchip LAN7500
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 1~6553s, default 60s, power on/off 1s
-- **WatchDog Timer**: 2 x USB 2.0 Host / 1 x USB 2.0 OTG
-- **TPM**: 1 x Line-out, / 1 x Mic-in by pin header
-- **I/O - SATA**: 1 x SD slot
-- **I/O - USB**: 1 x 4-wire RS-232/422/485
-- **I/O - Audio**: 1
-- **I/O - SDIO**: 8 x GPIO via D-SUB 9, / 8 x GPIO via pin header (3.3V TTL level)
-- **I/O - Serial Port**: 1
-- **I/O - System Bus**: 1 x Power LED, 1 x RF status LED
-- **I/O - Touch**: 1 x mini PCIe slot
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot
-- **Power - Power Supply Voltage**: 1 x SD slot
-- **Power - Power Consumption**: 1 x SIM slot
-- **Environment - Operational Temperature**: 9~36V
-- **Environment - Operating Humidity**: DC-in
-- **Mechanical - Dimensions (W x D)**: 6W (Max)
-- **Operating System**: 0 ~ 60 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: 146 x 102 x 20 mm
-- **Certifications**: Yocto Linux Android Debian Linux
+- **Processor System - CPU**: Qualcomm Arm APQ8016 Cortex-A53 / 1.2 GHz
+- **Memory - Technology**: LPDDR3 1066 MT/s
+- **Memory - Capacity**: On-board LPDDR3 1 GB/2 GB
+- **Memory - Flash**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech / boot loader
+- **Graphics - HDMI**: 1 x 1920 x 1080@60Hz
+- **Graphics - Graphics Engine**: Adreno™ A306 3D graphics core
+- **Graphics - H/W Video Codec**: Decoder: 1080@30fps / (MPEG-4/H.264/H.263/DivX/MPEG2/VC1/ / Soreson/VP8) / Encoder: 720@30fps (H.264 Baseline/ MPEG-4); 1080@30fps (MPEG-4/H.264/ VP8/H.263)
+- **Ethernet - Chipset**: 1 x Microchip LAN7500
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 2 x USB 2.0 Host / 1 x USB 2.0 OTG
+- **I/O - Audio**: 1 x Line-out, / 1 x Mic-in by pin header
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/422/485
+- **I/O - SPI**: 1
+- **I/O - GPIO**: 8 x GPIO via D-SUB 9, / 8 x GPIO via pin header (3.3V TTL level)
+- **I/O - I2C**: 1
+- **Indicator - LED**: 1 x Power LED, 1 x RF status LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot
+- **Expansion - SD Socket**: 1 x SD slot
+- **Expansion - SIM**: 1 x SIM slot
+- **Power - Power Supply Voltage**: 9~36V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 6W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 20 mm
+- **Operating System**: Yocto Linux Android Debian Linux
 - **Certifications**: CE/FCC Class B
 
 ### RSB-4810
 - **Form Factor**: 3.5'' SBC
-- **NPU**: Rockchip Arm RK3568 Cortex-A55 2 GHz
-- **Compatible Carrier Board**: 1.0 TOPS NPU
-- **Processor System - CPU**: LPDDR4 3200 MT/s
-- **Memory - Technology**: On-board LPDDR4 2 GB/4 GB
-- **Memory - Capacity**: 16 GB/32 GB eMMC NAND Flash for O.S. and Advantech boot loader
-- **Memory - Flash**: 1 x single channel LVDS
-- **Graphics - LVDS**: 1 x 4-Lane MIPI-DSI (shared with LVDS connector by BOM option)
-- **Graphics - MIPI-DSI**: 1 x 4096 x 2160@60Hz
-- **Graphics - HDMI**: 1
-- **Graphics - Parallel RGB**: 3D Graphics Engine: Mali-G52 Support OpenGL ES 1.1/2.0/3.2, Vulkan / 1.0/1.1, OpenCL 2.0
-- **Graphics - VGA**: Decoder:H.265/H.264/PV9 up to 4Kx2K@60fps, VP8/VC1/ / MPEG-4/2/1,up to 1920x1080@60fps Encoder: H.265/H.264 up to 1920x1080@100fps. Support YUV/RGB video source with rotation and mirror
-- **Graphics - DP**: 2 x Rockchip RK3568 Integrated RGMII
-- **Graphics - Graphics Engine**: 10/100/1000 Mbps
-- **Graphics - H/W Video Codec**: 0~21s, default 21s
-- **Ethernet - Speed**: 1 x SATA III
-- **RTC**: 1
-- **WatchDog Timer**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 3.2 Gen1 by 1 Type A/OTG* / 2 x USB2.0 Pin header
-- **TPM**: 1 x HP, 1 x Mic, 1 x speaker by pin header
-- **I/O - SATA**: 1 x Micro SD slot
-- **I/O - USB**: 1 x 2-wire RS-232 by DB9 / 1 x 2-wire RS-232 by pin header / 2 x 4-wire RS-232, / 2 x RS-232/485 by pin header 1 x Debug by pin header
-- **I/O - Audio**: 1
-- **I/O - SPDIF**: 2 CAN-FD by pin header
-- **I/O - SDIO**: 6 x GPIO via pin header (3.3V TTL level)
-- **I/O - Serial Port**: 1
-- **I/O - Camera Input**: 1 x Reset button / 1 x Power button by pin header
-- **I/O - System Bus**: 1 x Power LED, 1 x SATA LED
-- **I/O - Touch**: 1 x mini PCIe slot (USB2.0/PCIE3.0)
-- **I/O - Keypad**: 1 x M.2 2230 Key E slot (USB2.0/PCIe3.0/SDIO/UART)
-- **Power - Power Supply Voltage**: 1 x Micro SD slot
-- **Power - Power Consumption**: 1 x Nano SIM slot
-- **Environment - Operational Temperature**: 12 V
-- **Environment - Operating Humidity**: Lockable DC-in / (2pin type connector by BOM option)
-- **Mechanical - Dimensions (W x D)**: 13W (Max)
-- **Operating System**: 0 ~ 60 °C / -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative humidity, non-condensing
-- **Certifications**: 146 x 102 x 20 mm
-- **Certifications**: Android Debian
+- **Processor System - CPU**: Rockchip Arm RK3568 Cortex-A55 2 GHz
+- **AI Performance**: 1.0 TOPS NPU
+- **Memory - Technology**: LPDDR4 3200 MT/s
+- **Memory - Capacity**: On-board LPDDR4 2 GB/4 GB
+- **Memory - Flash**: 16 GB/32 GB eMMC NAND Flash for O.S. and Advantech boot loader
+- **Graphics - LVDS**: 1 x single channel LVDS
+- **Graphics - MIPI-DSI**: 1 x 4-Lane MIPI-DSI (shared with LVDS connector by BOM option)
+- **Graphics - HDMI**: 1 x 4096 x 2160@60Hz
+- **Graphics - eDP**: 1
+- **Graphics - Graphics Engine**: 3D Graphics Engine: Mali-G52 Support OpenGL ES 1.1/2.0/3.2, Vulkan / 1.0/1.1, OpenCL 2.0
+- **Graphics - H/W Video Codec**: Decoder:H.265/H.264/PV9 up to 4Kx2K@60fps, VP8/VC1/ / MPEG-4/2/1,up to 1920x1080@60fps Encoder: H.265/H.264 up to 1920x1080@100fps. Support YUV/RGB video source with rotation and mirror
+- **Ethernet - Chipset**: 2 x Rockchip RK3568 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 0~21s, default 21s
+- **I/O - SATA**: 1 x SATA III
+- **I/O - SATA Power**: 1
+- **I/O - USB**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 3.2 Gen1 by 1 Type A/OTG* / 2 x USB2.0 Pin header
+- **I/O - Audio**: 1 x HP, 1 x Mic, 1 x speaker by pin header
+- **I/O - SDIO**: 1 x Micro SD slot
+- **I/O - Serial Port**: 1 x 2-wire RS-232 by DB9 / 1 x 2-wire RS-232 by pin header / 2 x 4-wire RS-232, / 2 x RS-232/485 by pin header 1 x Debug by pin header
+- **I/O - SPI**: 1
+- **I/O - CAN**: 2 CAN-FD by pin header
+- **I/O - GPIO**: 6 x GPIO via pin header (3.3V TTL level)
+- **I/O - I2C**: 1
+- **I/O - Button**: 1 x Reset button / 1 x Power button by pin header
+- **Indicator - LED**: 1 x Power LED, 1 x SATA LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB2.0/PCIE3.0)
+- **Expansion - M.2**: 1 x M.2 2230 Key E slot (USB2.0/PCIe3.0/SDIO/UART)
+- **Expansion - SD Socket**: 1 x Micro SD slot
+- **Expansion - SIM**: 1 x Nano SIM slot
+- **Power - Power Supply Voltage**: 12 V
+- **Power - Power Type**: Lockable DC-in / (2pin type connector by BOM option)
+- **Power - Power Consumption**: 13W (Max)
+- **Environment - Operating Temperature**: 0 ~ 60 °C / -40 ~ 85 °C
+- **Environment - Operating Humidity**: 5% ~ 95% Relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 146 x 102 x 20 mm
+- **Operating System**: Android Debian
 - **Certifications**: CE/FCC Class B
 
 ### EPC-R3720
-- **Form Factor**: Arm-based Fanless UIO40-Express System
-- **NPU**: RSB-3720
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless UIO40-Express System
+- **Processor System - Compatible Single Board Computer**: RSB-3720
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: NXP Arm i.MX 8M Plus Cortex-A53 1.8 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Capacity**: 2.3 TOPS NPU
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 4000 MT/s
-- **Graphics - MIPI-DSI**: 6 GB
-- **Graphics - eDP**: Decoder: 1080@60 HEVC/H.265 Main, VP9 Profile / 0/2, VP8, AVC/H.264 Baseline/Main/High Encoder: 1080@60 AVC/H.264, HEVC/H.265
-- **Graphics - HDMI**: 16 GB eMMC Flash for O.S. and 8 MB QSPI NOR Flash for board information
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: NXP i.MX8M Plus integrated RGMII
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Graphics - H/W Video Codec**: SGTL5000
-- **Ethernet - Chipset**: 1 x Full-size (USB signal only)
-- **Ethernet - Speed**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART/I2S)
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1 x HDMI 2.0, up to 3840 x 2160@30Hz
-- **I/O - SDIO**: 2
-- **I/O - Serial Port**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A
-- **I/O - Touch**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
-- **I/O - Keypad**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
-- **Power - Power Supply Voltage**: 2 x USB 2.0 w/ UIO-4032
-- **Power - Power Consumption**: 1 x CAN bus 2.0 A/B w/ UIO-4034
-- **Environment - Operating Humidity**: 4 x DI, 4 x DO w/ UIO-4030
-- **Mechanical - Dimensions (W x D)**: 4 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Blue Programmable LED
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount/Din Rail (optional)
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 9.2W
-- **Certifications**: -40 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CCC/BSMI
-- **Certifications**: 152 x 108 x 38 mm
-- **Certifications**: 0.75KG
+- **Processor System - BIOS**: Advantech boot loader
+- **AI Performance**: 2.3 TOPS NPU
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 4000 MT/s
+- **Memory - Max. Capacity**: 6 GB
+- **Graphics - Chipset Integrated**: Decoder: 1080@60 HEVC/H.265 Main, VP9 Profile / 0/2, VP8, AVC/H.264 Baseline/Main/High Encoder: 1080@60 AVC/H.264, HEVC/H.265
+- **Storage - On-board Storage**: 16 GB eMMC Flash for O.S. and 8 MB QSPI NOR Flash for board information
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: NXP i.MX8M Plus integrated RGMII
+- **Ethernet - Connector**: 2 x RJ45
+- **Audio - Codec**: SGTL5000
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size (USB signal only)
+- **Internal Expansion Slot - M.2**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART/I2S)
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1 x HDMI 2.0, up to 3840 x 2160@30Hz
+- **Front Panel - LAN**: 2
+- **Front Panel - USB**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 w/ UIO-4032
+- **Rear Panel/ Side Panel - CAN bus**: 1 x CAN bus 2.0 A/B w/ UIO-4034
+- **Rear Panel/ Side Panel - GPIO**: 4 x DI, 4 x DO w/ UIO-4030
+- **Rear Panel/ Side Panel - Antenna (optional)**: 4 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Blue Programmable LED
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount/Din Rail (optional)
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 9.2W
+- **Environment - Operating Temperature**: -40 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CCC/BSMI
+- **Physical Characteristics - Dimensions (W x H x D)**: 152 x 108 x 38 mm
+- **Physical Characteristics - Weight**: 0.75KG
 
 ### EPC-R3810
-- **Form Factor**: Edge AI RISC-based Box Computer
-- **NPU**: RSB-3810
-- **Compatible Carrier Board**: Fanless
+- **Description**: Edge AI RISC-based Box Computer
+- **Processor System - Compatible Single Board Computer**: RSB-3810
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: MediaTek Genio 1200
-- **Memory - Capacity**: 4.8 TOPS Neural Network performance
-- **Graphics - LVDS**: LPDDR4 4000MT/s
-- **Graphics - MIPI-DSI**: On-board 8GB
-- **Graphics - eDP**: Arm Mali-G57 GPU
-- **Graphics - HDMI**: 32GB eMMC Flash for O.S. and 8 MB SPI NOR Flash for board information
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: RTL8153
-- **Graphics - Graphics Engine**: 2 x RJ45 for GbE
-- **Graphics - H/W Video Codec**: Up to 4K60 codec
-- **Ethernet - Speed**: 1 x M.2 2230 Key E Slot 1 x M.2 3052 Key B Slot
-- **RTC**: 1 x Nano SIM Slot
-- **WatchDog Timer**: 1 x 1 Micro SD Socket
-- **I/O - PCIe**: 1 x HDMI 2.0, 4K@60fps
-- **I/O - SDIO**: 2 x RJ45 for GbE
-- **I/O - Serial Port**: 1 x USB Type A 1 x USB2.0 Type A
-- **I/O - Touch**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
-- **I/O - Keypad**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
-- **Power - Power Supply Voltage**: 2 x USB 2.0 w/ UIO-4032
-- **Power - Power Consumption**: 1 x CAN bus 2.0 A/B w/ UIO-4034
-- **Environment - Operating Humidity**: 4 x DI, 4 x DO w/ UIO-4030
-- **Mechanical - Dimensions (W x D)**: 4 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Green Programmable LED
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount, Optional DIN-Rail
-- **Certifications**: 12V
-- **Certifications**: 12V DC-IN by lockable DC Jack
-- **Certifications**: 10.68W
-- **Certifications**: -40 ~ 60°C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: 0.028G²/ Hz, 3.5 Grms
-- **Certifications**: 174 x 108 x 25 mm
-- **Certifications**: 0.75KG
+- **AI Performance**: 4.8 TOPS Neural Network performance
+- **Memory - Technology**: LPDDR4 4000MT/s
+- **Memory - Max. Capacity**: On-board 8GB
+- **Graphics - Chipset Integrated**: Arm Mali-G57 GPU
+- **Storage - On-board Storage**: 32GB eMMC Flash for O.S. and 8 MB SPI NOR Flash for board information
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: RTL8153
+- **Ethernet - Connector**: 2 x RJ45 for GbE
+- **Audio - Codec**: Up to 4K60 codec
+- **Internal Expansion Slot - M.2**: 1 x M.2 2230 Key E Slot 1 x M.2 3052 Key B Slot
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM Slot
+- **Internal Expansion Slot - SD Slot**: 1 x 1 Micro SD Socket
+- **Front Panel - DP/HDMI**: 1 x HDMI 2.0, 4K@60fps
+- **Front Panel - LAN**: 2 x RJ45 for GbE
+- **Front Panel - USB**: 1 x USB Type A 1 x USB2.0 Type A
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 w/ UIO-4032
+- **Rear Panel/ Side Panel - CAN bus**: 1 x CAN bus 2.0 A/B w/ UIO-4034
+- **Rear Panel/ Side Panel - GPIO**: 4 x DI, 4 x DO w/ UIO-4030
+- **Rear Panel/ Side Panel - Antenna (optional)**: 4 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Green Programmable LED
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount, Optional DIN-Rail
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: 12V DC-IN by lockable DC Jack
+- **Power Requirements - Consumption**: 10.68W
+- **Environment - Operating Temperature**: -40 ~ 60°C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: 0.028G²/ Hz, 3.5 Grms
+- **Physical Characteristics - Dimensions (W x H x D)**: 174 x 108 x 25 mm
+- **Physical Characteristics - Weight**: 0.75KG
 
 ### EPC-R5710
-- **Form Factor**: Arm-based Fanless System
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: NXP Arm i.MX 8M Plus Cortex-A53 1.8 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Capacity**: 2.3 TOPS NPU
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 4000 MT/s
-- **Graphics - MIPI-DSI**: 6 GB
-- **Graphics - eDP**: Decoder: 1080@60 HEVC/H.265 Main, VP9 Profile 0/2, VP8, AVC/H.264 Baseline/ Main/High / Encoder: 1080@60 AVC/H.264, HEVC/H.265
-- **Graphics - HDMI**: 16 GB eMMC Flash for O.S. and 8 MB QSPI NOR Flash for board information
-- **Graphics - Parallel RGB**: 2.5" SSD , Optional
-- **Graphics - VGA**: 5 x 10/100/1000 Mbps, 1 x 1000Mbps Fiber
-- **Graphics - DP**: NXP i.MX8M Plus integrated RGMII
-- **Graphics - Graphics Engine**: 5 x RJ45,1 x FSP Fiber
-- **Graphics - H/W Video Codec**: SGTL5000
-- **Ethernet - Chipset**: 1 x Full-size (USB signal only)
-- **Ethernet - Speed**: 1 x M.2 2230 Key E slot (USB 2.0/PCIe/UART/I2C) / 1 x M.2 3052 Key B slot (USB 3.2 Gen 1 by 1/ I2C)
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1 x HDMI up to 1920 x 1080
-- **I/O - SDIO**: 4 x 10/100/1000 Mbps, 1 x 1000Mbps Fiber
-- **I/O - Serial Port**: 2 x USB 3.2 Gen1 by 1 Type A, / 2 x USB 2.0 Type A
-- **I/O - CAN**: 2 x 4G/5G / 2 x WiFi5/6
-- **I/O - Touch**: 2 x 4-wire RS-232/422/485 1 x 2-wire RS-232/Debug port
-- **I/O - Keypad**: 1 x 10/100/1000Mbps, WAN, TSN
-- **Environment - Operational Temperature**: 1 x Mic , 1 x Line out, 2 x I2S/1 x I2C, support 8 channels MIC array
-- **Environment - Operating Humidity**: 6
-- **Mechanical - Dimensions (W x D)**: 2 x 4G/5G / 2 x GPS/BT
-- **Operating System**: 6 x Green/Orange LED for power, system, storage, 5G,4G,Wi-Fi and fiber status
-- **Certifications**: 1 x Reset button  1 x Recovery button
-- **Certifications**: Wall mount
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 13.9W
-- **Certifications**: 0 ~ 50° C/-40 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CCC/CE/FCC Class B
-- **Certifications**: 180 x 120 x 60 mm / 180 x 120 x 85 mm(AI Card)
-- **Certifications**: 1.3KG/1.5KG
+- **Processor System - BIOS**: Advantech boot loader
+- **AI Performance**: 2.3 TOPS NPU
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 4000 MT/s
+- **Memory - Max. Capacity**: 6 GB
+- **Graphics - Chipset Integrated**: Decoder: 1080@60 HEVC/H.265 Main, VP9 Profile 0/2, VP8, AVC/H.264 Baseline/ Main/High / Encoder: 1080@60 AVC/H.264, HEVC/H.265
+- **Storage - On-board Storage**: 16 GB eMMC Flash for O.S. and 8 MB QSPI NOR Flash for board information
+- **Storage - mSATA Slot**: 2.5" SSD , Optional
+- **Ethernet - Interface**: 5 x 10/100/1000 Mbps, 1 x 1000Mbps Fiber
+- **Ethernet - Controller**: NXP i.MX8M Plus integrated RGMII
+- **Ethernet - Connector**: 5 x RJ45,1 x FSP Fiber
+- **Audio - Codec**: SGTL5000
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size (USB signal only)
+- **Internal Expansion Slot - M.2**: 1 x M.2 2230 Key E slot (USB 2.0/PCIe/UART/I2C) / 1 x M.2 3052 Key B slot (USB 3.2 Gen 1 by 1/ I2C)
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1 x HDMI up to 1920 x 1080
+- **Front Panel - LAN**: 4 x 10/100/1000 Mbps, 1 x 1000Mbps Fiber
+- **Front Panel - USB**: 2 x USB 3.2 Gen1 by 1 Type A, / 2 x USB 2.0 Type A
+- **Front Panel - Antenna (optional)**: 2 x 4G/5G / 2 x WiFi5/6
+- **Rear Panel/ Side Panel - COM**: 2 x 4-wire RS-232/422/485 1 x 2-wire RS-232/Debug port
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000Mbps, WAN, TSN
+- **Rear Panel/ Side Panel - Audio Jack**: 1 x Mic , 1 x Line out, 2 x I2S/1 x I2C, support 8 channels MIC array
+- **Rear Panel/ Side Panel - GPIO**: 6
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x 4G/5G / 2 x GPS/BT
+- **Miscellaneous - LED Indicators**: 6 x Green/Orange LED for power, system, storage, 5G,4G,Wi-Fi and fiber status
+- **Miscellaneous - Switch**: 1 x Reset button  1 x Recovery button
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 13.9W
+- **Environment - Operating Temperature**: 0 ~ 50° C/-40 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CCC/CE/FCC Class B
+- **Physical Characteristics - Dimensions (W x H x D)**: 180 x 120 x 60 mm / 180 x 120 x 85 mm(AI Card)
+- **Physical Characteristics - Weight**: 1.3KG/1.5KG
 
 ### EPC-R7000
-- **Form Factor**: Arm-based Fanless System
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: NVIDIA Arm Jetson TX2 2 GHz
-- **Memory - Capacity**: 1.33 TFLOPs
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 3200 MT/s
-- **Graphics - MIPI-DSI**: 8 GB
-- **Graphics - eDP**: NVIDIA Pascal™ GPU Architecture with 256 NVIDIA CUDA Cores
-- **Graphics - HDMI**: 32 GB eMMC NAND Flash for O.S.
-- **Graphics - Parallel RGB**: 2.5" HDD/SSD 1TB, Optional
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: NVIDIA Jetson integrated RGMII
-- **Graphics - Graphics Engine**: 1 x RJ45
-- **Graphics - H/W Video Codec**: TI Audio Codec
-- **I/O - Audio**: 1 x 4-wire RS-232
-- **I/O - SPDIF**: 12 x GPIO (6 x DI, 6 x DO)
-- **I/O - I2C**: 1x HDMI up to 3840 x 2160
-- **I/O - Keypad**: 2 x 802.3af (PSE Power Max 15.4W Out)
-- **Power - Power Supply Voltage**: 4 x USB3.0 Host 1 x USB2.0 OTG
-- **Power - Power Consumption**: 1 x Line out
-- **Mechanical - Dimensions (W x D)**: 2 x Antenna holes
-- **Operating System**: 1 x Green LED for system power
-- **Certifications**: 1 x Reset button  1 x Recovery button
-- **Certifications**: Wall mount
-- **Certifications**: 19V
-- **Certifications**: DC-in
-- **Certifications**: 15W
-- **Certifications**: -20 ~ 60 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B
-- **Certifications**: 204 x 138 x 67 mm
-- **Certifications**: 1.52KG
+- **AI Performance**: 1.33 TFLOPs
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 3200 MT/s
+- **Memory - Max. Capacity**: 8 GB
+- **Graphics - Chipset Integrated**: NVIDIA Pascal™ GPU Architecture with 256 NVIDIA CUDA Cores
+- **Storage - On-board Storage**: 32 GB eMMC NAND Flash for O.S.
+- **Storage - mSATA Slot**: 2.5" HDD/SSD 1TB, Optional
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: NVIDIA Jetson integrated RGMII
+- **Ethernet - Connector**: 1 x RJ45
+- **Audio - Codec**: TI Audio Codec
+- **Front Panel - COM**: 1 x 4-wire RS-232
+- **Front Panel - GPIO**: 12 x GPIO (6 x DI, 6 x DO)
+- **Rear Panel/ Side Panel - DP/HDMI**: 1x HDMI up to 3840 x 2160
+- **Rear Panel/ Side Panel - LAN**: 2 x 802.3af (PSE Power Max 15.4W Out)
+- **Rear Panel/ Side Panel - USB**: 4 x USB3.0 Host 1 x USB2.0 OTG
+- **Rear Panel/ Side Panel - CAN bus**: 1 x Line out
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power
+- **Miscellaneous - Switch**: 1 x Reset button  1 x Recovery button
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 19V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 15W
+- **Environment - Operating Temperature**: -20 ~ 60 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B
+- **Physical Characteristics - Dimensions (W x H x D)**: 204 x 138 x 67 mm
+- **Physical Characteristics - Weight**: 1.52KG
 
 ### EPC-R7200
-- **Form Factor**: Arm-based Fanless / UIO40-Express Barebone System
-- **NPU**: Compatable with NVIDIA Jetson Series Module Nano/ TX2 NX / Xavier NX
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless / UIO40-Express Barebone System
+- **Processor System - Compatible Single Board Computer**: Compatable with NVIDIA Jetson Series Module Nano/ TX2 NX / Xavier NX
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Compatable with NVIDIA Jetson Series Module Nano/ TX2 NX / Xavier NX
-- **Memory - Capacity**: 472 GFLOPS for Nano / 1.33 FLOPS for TX2 NX / 21 TOPS for Xavier NX
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 3200 MT/s
-- **Graphics - MIPI-DSI**: Nano (4 GB) / TX2 NX (4 GB) / Xavier NX (8 GB)
-- **Graphics - eDP**: Nano (128-core NVIDIA Maxwell™ GPU) TX2 NX (256-core NVIDIA Pascal™ GPU) / Xavier NX (384-core NVIDIA Volta™ GPU with 48 Tensor Cores)
-- **Graphics - HDMI**: 16 GB eMMC Flash for O.S.
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: NVIDIA Jetson integrated RGMII and Intel 1GbE Controller
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Ethernet - Speed**: 1 x M.2 2230 Key E Slot (USB 2.0/PCIe/UART/I2S) / 1 x M.2 3042 Key B Slot (USB 3.2 Gen 1 by 1 / I2C)
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1 x HDMI up to 3840 x 2160
-- **I/O - SDIO**: 2
-- **I/O - Serial Port**: 2 x USB 3.2 Gen 1by2 Type A
-- **I/O - CAN**: 2 x Antenna holes
-- **I/O - Touch**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
-- **I/O - Keypad**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
-- **Power - Power Supply Voltage**: 2 x USB 2.0 w/ UIO-4032
-- **Power - Power Consumption**: 1 x CAN bus 2.0 A/B w/ UIO-4034
-- **Environment - Operating Humidity**: 4 x DI, 4 x DO w/ UIO-4030
-- **Mechanical - Dimensions (W x D)**: 2 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Green LED for programmable
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount/Din Rail (optional)
-- **Certifications**: 9-24V
-- **Certifications**: 2-poles lockable DC-in
-- **Certifications**: 8.7 Watts (Depends on Module Selection)
-- **Certifications**: -20 ~ 60 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CCC/CE/FCC Class B
-- **Certifications**: 152 x 137 x 42 mm
-- **Certifications**: 0.925KG
+- **AI Performance**: 472 GFLOPS for Nano / 1.33 FLOPS for TX2 NX / 21 TOPS for Xavier NX
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 3200 MT/s
+- **Memory - Max. Capacity**: Nano (4 GB) / TX2 NX (4 GB) / Xavier NX (8 GB)
+- **Graphics - Chipset Integrated**: Nano (128-core NVIDIA Maxwell™ GPU) TX2 NX (256-core NVIDIA Pascal™ GPU) / Xavier NX (384-core NVIDIA Volta™ GPU with 48 Tensor Cores)
+- **Storage - On-board Storage**: 16 GB eMMC Flash for O.S.
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: NVIDIA Jetson integrated RGMII and Intel 1GbE Controller
+- **Ethernet - Connector**: 2 x RJ45
+- **Internal Expansion Slot - M.2**: 1 x M.2 2230 Key E Slot (USB 2.0/PCIe/UART/I2S) / 1 x M.2 3042 Key B Slot (USB 3.2 Gen 1 by 1 / I2C)
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1 x HDMI up to 3840 x 2160
+- **Front Panel - LAN**: 2
+- **Front Panel - USB**: 2 x USB 3.2 Gen 1by2 Type A
+- **Front Panel - Antenna (optional)**: 2 x Antenna holes
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2-wire RS-232 w/ UIO-4030
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 w/ UIO-4032
+- **Rear Panel/ Side Panel - CAN bus**: 1 x CAN bus 2.0 A/B w/ UIO-4034
+- **Rear Panel/ Side Panel - GPIO**: 4 x DI, 4 x DO w/ UIO-4030
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Green LED for programmable
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount/Din Rail (optional)
+- **Power Requirements - Power Voltage**: 9-24V
+- **Power Requirements - Power Input Type (Inlet)**: 2-poles lockable DC-in
+- **Power Requirements - Consumption**: 8.7 Watts (Depends on Module Selection)
+- **Environment - Operating Temperature**: -20 ~ 60 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CCC/CE/FCC Class B
+- **Physical Characteristics - Dimensions (W x H x D)**: 152 x 137 x 42 mm
+- **Physical Characteristics - Weight**: 0.925KG
 
 ### EPC-R7300
-- **Form Factor**: Industrial-Grade NVIDIA Jetson Orin™ Nano and NX Barebone Box PC
-- **NPU**: NVIDIA Jetson Orin™ Nano and NX Module
-- **Compatible Carrier Board**: Fanless
+- **Description**: Industrial-Grade NVIDIA Jetson Orin™ Nano and NX Barebone Box PC
+- **Processor System - Compatible Single Board Computer**: NVIDIA Jetson Orin™ Nano and NX Module
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: NVIDIA Jetson Orin™ Nano and NX
-- **Memory - Capacity**: Up to 100 TOPs
-- **Graphics - LVDS**: LPDDR5
-- **Graphics - MIPI-DSI**: Up 16GB (Depend on Orin module)
-- **Graphics - eDP**: NVIDIA Ampere GPU on Jeston Modules
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: NVIDIA Jetson integrated RGMII and Intel 1GbE Controller
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Graphics - H/W Video Codec**: Up to 4K60 codec
-- **Ethernet - Speed**: 1 x M.2 3042/52 Key B Slot (PCIe/USB3.2 Gen2/I2C) / 1 x M.2 2230 Key E Slot (USB2.0/PCIe/UART/I2C) / 1 x M.2 2280 Key M Slot (x4 PCIe for NVMe)
-- **RTC**: 1 x Nano SIM Slot
-- **I/O - PCIe**: 1 x HDMI 2.0, Max. 4K@60fps
-- **I/O - SDIO**: 2 x RJ45 for GbE
-- **I/O - Serial Port**: 2 x USB3.2 Gen 2 Type A
-- **I/O - Keypad**: Up to 4 x 10/100/1000 Mbps w/ UIO-4038 (3 x LAN and 1 x WAN)
-- **Mechanical - Dimensions (W x D)**: 4 x Antenna holes
-- **Operating System**: 1 x Power LED; 1 x Programmable LED
-- **Certifications**: 1
-- **Certifications**: Wall mount, Optional DIN-Rail
-- **Certifications**: 9-36V
-- **Certifications**: 2-poles lockable DC-in
-- **Certifications**: 40 Watts (Depends on Module Selection)
-- **Certifications**: -20 ~ 60 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: 0.028G²/ Hz, 3.5 Grms
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CCC/CE/FCC Class B
-- **Certifications**: 152 x 173 x 50 mm
-- **Certifications**: 1.25KG
+- **AI Performance**: Up to 100 TOPs
+- **Memory - Technology**: LPDDR5
+- **Memory - Max. Capacity**: Up 16GB (Depend on Orin module)
+- **Graphics - Chipset Integrated**: NVIDIA Ampere GPU on Jeston Modules
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: NVIDIA Jetson integrated RGMII and Intel 1GbE Controller
+- **Ethernet - Connector**: 2 x RJ45
+- **Audio - Codec**: Up to 4K60 codec
+- **Internal Expansion Slot - M.2**: 1 x M.2 3042/52 Key B Slot (PCIe/USB3.2 Gen2/I2C) / 1 x M.2 2230 Key E Slot (USB2.0/PCIe/UART/I2C) / 1 x M.2 2280 Key M Slot (x4 PCIe for NVMe)
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM Slot
+- **Front Panel - DP/HDMI**: 1 x HDMI 2.0, Max. 4K@60fps
+- **Front Panel - LAN**: 2 x RJ45 for GbE
+- **Front Panel - USB**: 2 x USB3.2 Gen 2 Type A
+- **Rear Panel/ Side Panel - LAN**: Up to 4 x 10/100/1000 Mbps w/ UIO-4038 (3 x LAN and 1 x WAN)
+- **Rear Panel/ Side Panel - Antenna (optional)**: 4 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Power LED; 1 x Programmable LED
+- **Miscellaneous - Circular Cutouts**: 1
+- **Mounting**: Wall mount, Optional DIN-Rail
+- **Power Requirements - Power Voltage**: 9-36V
+- **Power Requirements - Power Input Type (Inlet)**: 2-poles lockable DC-in
+- **Power Requirements - Consumption**: 40 Watts (Depends on Module Selection)
+- **Environment - Operating Temperature**: -20 ~ 60 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: 0.028G²/ Hz, 3.5 Grms
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CCC/CE/FCC Class B
+- **Physical Characteristics - Dimensions (W x H x D)**: 152 x 173 x 50 mm
+- **Physical Characteristics - Weight**: 1.25KG
 
 ### KEDGE-350
-- **Form Factor**: Commercial and Industrial Storage System
-- **Compatible Carrier Board**: Fanless
+- **Description**: Commercial and Industrial Storage System
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Rockchip RK3568J,Quad-core-A55, up to 2.0 GHz , 0.8 tops NPU
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 2133MHz
-- **Graphics - MIPI-DSI**: 8GB
-- **Graphics - eDP**: Mali-G52, Embedded 2D/3D GPU
-- **Graphics - HDMI**: 16 GB /32GB eMMC or NVME SSD
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: RTL8211FSI-CG
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Ethernet - Chipset**: 1 x Full-size (USB signal only)
-- **Ethernet - Speed**: 1 x M.2 E Key slot
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1 x HDMI2.0, 4K@60fps
-- **I/O - Audio**: 1 x 2-wire Debug port
-- **I/O - SPDIF**: 6 non-isolated
-- **I/O - SDIO**: 2
-- **I/O - Serial Port**: 2 x USB 3.0 Type A
-- **I/O - Touch**: 2 x 2-wire non-isolated RS-232/485 / 4 x 2-wire non-isolated RS485 w/UIO-4031 2 x 2-wire non-isolated RS232 w/UIO-4031 or / 2 x 2-wire non-isolated RS-232/485 4 x 2-wire isolated RS485 / 2 x 2-wire isolated RS485 w/UIO-4033
-- **Power - Power Consumption**: 1 x non-isolated CAN FD / 2 x non-isolated CAN FD w/UIO-4031 or / 1 x non-isolated CAN FD / 2 x isolated CAN2.0 w/UIO-4033
-- **Environment - Operating Humidity**: 4 x non-isolated DI and 4 x non-isolated DO or 4 x isolated DI and 4 x isolated DO
-- **Mechanical - Dimensions (W x D)**: 2 x 4G/WiFi, 1 x GPS
-- **Operating System**: 3 x Green LED for power, 4G, user status
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount/Din Rail (optional)
-- **Certifications**: 9-30V
-- **Certifications**: DC-in
-- **Certifications**: 10-15W
-- **Certifications**: -40 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CCC/CE/FCC Class B
-- **Certifications**: 154 x 108 x 48.7 mm
-- **Certifications**: TBD
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 2133MHz
+- **Memory - Max. Capacity**: 8GB
+- **Graphics - Chipset Integrated**: Mali-G52, Embedded 2D/3D GPU
+- **Storage - On-board Storage**: 16 GB /32GB eMMC or NVME SSD
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: RTL8211FSI-CG
+- **Ethernet - Connector**: 2 x RJ45
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size (USB signal only)
+- **Internal Expansion Slot - M.2**: 1 x M.2 E Key slot
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1 x HDMI2.0, 4K@60fps
+- **Front Panel - COM**: 1 x 2-wire Debug port
+- **Front Panel - GPIO**: 6 non-isolated
+- **Front Panel - LAN**: 2
+- **Front Panel - USB**: 2 x USB 3.0 Type A
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire non-isolated RS-232/485 / 4 x 2-wire non-isolated RS485 w/UIO-4031 2 x 2-wire non-isolated RS232 w/UIO-4031 or / 2 x 2-wire non-isolated RS-232/485 4 x 2-wire isolated RS485 / 2 x 2-wire isolated RS485 w/UIO-4033
+- **Rear Panel/ Side Panel - CAN bus**: 1 x non-isolated CAN FD / 2 x non-isolated CAN FD w/UIO-4031 or / 1 x non-isolated CAN FD / 2 x isolated CAN2.0 w/UIO-4033
+- **Rear Panel/ Side Panel - GPIO**: 4 x non-isolated DI and 4 x non-isolated DO or 4 x isolated DI and 4 x isolated DO
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x 4G/WiFi, 1 x GPS
+- **Miscellaneous - LED Indicators**: 3 x Green LED for power, 4G, user status
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount/Din Rail (optional)
+- **Power Requirements - Power Voltage**: 9-30V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 10-15W
+- **Environment - Operating Temperature**: -40 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CCC/CE/FCC Class B
+- **Physical Characteristics - Dimensions (W x H x D)**: 154 x 108 x 48.7 mm
+- **Physical Characteristics - Weight**: TBD
 
 ### EPC-R3220
-- **Form Factor**: Arm-based Fanless System
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: TI Arm AM3352 Cortex-A8 800 MHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: DDR3 800 MT/s
-- **Graphics - MIPI-DSI**: 1 GB
-- **Graphics - HDMI**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for ADV.
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: TI AM3352 Integrated RGMII
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Ethernet - Chipset**: 1 x Full-size
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - Audio**: 2 x 4-wire RS-232/485
-- **I/O - SPDIF**: 6
-- **I/O - SDIO**: 2
-- **I/O - CAN**: 2 x Antenna holes
-- **Power - Power Supply Voltage**: 1 x USB 2.0 OTG
-- **Mechanical - Dimensions (W x D)**: 1 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 3 x Red Programmable LED
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount/DIN rail mount (optional)
-- **Certifications**: 12~24V
-- **Certifications**: 2-pole lockable DC-in
-- **Certifications**: 4.7W
-- **Certifications**: -20 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC/BSMI/CCC/VCCI/SRRC
-- **Certifications**: 139 x 85 x 30 mm
-- **Certifications**: 0.6KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: DDR3 800 MT/s
+- **Memory - Max. Capacity**: 1 GB
+- **Storage - On-board Storage**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for ADV.
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: TI AM3352 Integrated RGMII
+- **Ethernet - Connector**: 2 x RJ45
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - COM**: 2 x 4-wire RS-232/485
+- **Front Panel - GPIO**: 6
+- **Front Panel - LAN**: 2
+- **Front Panel - Antenna (optional)**: 2 x Antenna holes
+- **Rear Panel/ Side Panel - USB**: 1 x USB 2.0 OTG
+- **Rear Panel/ Side Panel - Antenna (optional)**: 1 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 3 x Red Programmable LED
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount/DIN rail mount (optional)
+- **Power Requirements - Power Voltage**: 12~24V
+- **Power Requirements - Power Input Type (Inlet)**: 2-pole lockable DC-in
+- **Power Requirements - Consumption**: 4.7W
+- **Environment - Operating Temperature**: -20 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC/BSMI/CCC/VCCI/SRRC
+- **Physical Characteristics - Dimensions (W x H x D)**: 139 x 85 x 30 mm
+- **Physical Characteristics - Weight**: 0.6KG
 
 ### EPC-R3430
-- **Form Factor**: Arm-based Fanless UIO40-Express System
-- **NPU**: RSB-3430
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless UIO40-Express System
+- **Processor System - Compatible Single Board Computer**: RSB-3430
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: NXP Arm i.MX6 Cortex-A9 1 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: DDR3L 1066 MT/s
-- **Graphics - MIPI-DSI**: 1 GB
-- **Graphics - eDP**: 2 IPUs. OpenCL ES 2.0 for 3D, Bitblt for 2D and OpenVG 1.1
-- **Graphics - HDMI**: 16 GB eMMC NAND Flash for O.S. and 4MB SPI NOR Flash for ADV.
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: NXP i.MX6 Integrated RGMII
-- **Graphics - Graphics Engine**: 1 x RJ45
-- **Graphics - H/W Video Codec**: SGTL5000
-- **Ethernet - Chipset**: 1 x Full-size
-- **Ethernet - Speed**: 1 x M.2 Key E slot
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1x HDMI up to 1920 x 1080
-- **I/O - Audio**: 1 x 4-wire RS-232/422/485
-- **I/O - SDIO**: 1
-- **I/O - Serial Port**: 2 x USB 2.0
-- **I/O - Touch**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1x RS-232 w/ UIO-4030
-- **I/O - Keypad**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
-- **Power - Power Supply Voltage**: 2 x USB 2.0 w/ UIO-4032
-- **Power - Power Consumption**: 1 x CAN bus 2.0 A/B w/ UIO-4034
-- **Environment - Operating Humidity**: 4 x DI, 4 x DO w/ UIO-4030
-- **Mechanical - Dimensions (W x D)**: 2 x Antenna holes
-- **Certifications**: Wall mount
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 4.05W
-- **Certifications**: -20~60 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CCC
-- **Certifications**: 174 x 108 x 25 mm
-- **Certifications**: 0.48KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: DDR3L 1066 MT/s
+- **Memory - Max. Capacity**: 1 GB
+- **Graphics - Chipset Integrated**: 2 IPUs. OpenCL ES 2.0 for 3D, Bitblt for 2D and OpenVG 1.1
+- **Storage - On-board Storage**: 16 GB eMMC NAND Flash for O.S. and 4MB SPI NOR Flash for ADV.
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: NXP i.MX6 Integrated RGMII
+- **Ethernet - Connector**: 1 x RJ45
+- **Audio - Codec**: SGTL5000
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size
+- **Internal Expansion Slot - M.2**: 1 x M.2 Key E slot
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1x HDMI up to 1920 x 1080
+- **Front Panel - COM**: 1 x 4-wire RS-232/422/485
+- **Front Panel - LAN**: 1
+- **Front Panel - USB**: 2 x USB 2.0
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1x RS-232 w/ UIO-4030
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 w/ UIO-4032
+- **Rear Panel/ Side Panel - CAN bus**: 1 x CAN bus 2.0 A/B w/ UIO-4034
+- **Rear Panel/ Side Panel - GPIO**: 4 x DI, 4 x DO w/ UIO-4030
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x Antenna holes
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 4.05W
+- **Environment - Operating Temperature**: -20~60 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CCC
+- **Physical Characteristics - Dimensions (W x H x D)**: 174 x 108 x 25 mm
+- **Physical Characteristics - Weight**: 0.48KG
 
 ### EPC-R3710
-- **Form Factor**: Arm-based Fanless UIO40-Express System
-- **NPU**: RSB-3710
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless UIO40-Express System
+- **Processor System - Compatible Single Board Computer**: RSB-3710
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Rockchip Arm RK3399 Cortex-A72 1.8 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 1333 MT/s
-- **Graphics - MIPI-DSI**: 2 GB
-- **Graphics - eDP**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
-- **Graphics - HDMI**: 16 GB of eMMC NAND Flash for O.S. and Advantech boot loader
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: Rockchip RK3399 Integrated RGMII
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Ethernet - Chipset**: 1 x Full-size (USB & PCIe signal)
-- **RTC**: 1 x Nano SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - PCIe**: 1
-- **I/O - SDIO**: 2
-- **I/O - Serial Port**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A
-- **I/O - Touch**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2 wires RS-232 w/ UIO-4030
-- **I/O - Keypad**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
-- **Power - Power Supply Voltage**: 2 x USB 2.0 w/ UIO-4032
-- **Environment - Operating Humidity**: 4 x DI, 4 x DO w/ UIO-4030
-- **Mechanical - Dimensions (W x D)**: 3 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Green Programmable LED
-- **Certifications**: 1 x Reset button
-- **Certifications**: Wall mount/Din Rail (optional)
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 15W
-- **Certifications**: 0 ~ 50 °C/-20 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% Relative Humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CCC/BSMI
-- **Certifications**: 152 x 108 x 38 mm
-- **Certifications**: 0.75KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 1333 MT/s
+- **Memory - Max. Capacity**: 2 GB
+- **Graphics - Chipset Integrated**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, / HEVC/H.265 decoder, 4K@60fps Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
+- **Storage - On-board Storage**: 16 GB of eMMC NAND Flash for O.S. and Advantech boot loader
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: Rockchip RK3399 Integrated RGMII
+- **Ethernet - Connector**: 2 x RJ45
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size (USB & PCIe signal)
+- **Internal Expansion Slot - SIM Slot**: 1 x Nano SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - DP/HDMI**: 1
+- **Front Panel - LAN**: 2
+- **Front Panel - USB**: 1 x USB 3.2 Gen1 by 1 Type A, / 1 x USB 2.0 Type A
+- **Rear Panel/ Side Panel - COM**: 2 x 2-wire RS-232 w/ UIO-4032/UIO-4034 / 1 x RS-485, 1 x 2 wires RS-232 w/ UIO-4030
+- **Rear Panel/ Side Panel - LAN**: 1 x 10/100/1000 Mbps w/ UIO-4032 / 4 x 10/100/1000 Mbps w/ UIO-4036
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 w/ UIO-4032
+- **Rear Panel/ Side Panel - GPIO**: 4 x DI, 4 x DO w/ UIO-4030
+- **Rear Panel/ Side Panel - Antenna (optional)**: 3 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Green Programmable LED
+- **Miscellaneous - Switch**: 1 x Reset button
+- **Mounting**: Wall mount/Din Rail (optional)
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 15W
+- **Environment - Operating Temperature**: 0 ~ 50 °C/-20 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% Relative Humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CCC/BSMI
+- **Physical Characteristics - Dimensions (W x H x D)**: 152 x 108 x 38 mm
+- **Physical Characteristics - Weight**: 0.75KG
 
 ### EPC-R4680
-- **Form Factor**: Arm-based Fanless System
-- **NPU**: RSB-4680
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Compatible Single Board Computer**: RSB-4680
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Rockchip Arm RK3288 Cortex-A17 1.6 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: DDR3L 1333 MT/s
-- **Graphics - MIPI-DSI**: 2 GB
-- **Graphics - eDP**: Mali-T764 GPU processor with OpenGL ES3.0, OpenCL1.1 and DirectX11
-- **Graphics - HDMI**: 8 GB eMMC NAND Flash for O.S. and Advantech boot loader
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: Rockchip RK3288 Integrated RGMII
-- **Graphics - Graphics Engine**: 1 x RJ45
-- **Graphics - H/W Video Codec**: Realtek ALC5660
-- **Ethernet - Chipset**: 1 x Full-size
-- **Ethernet - Speed**: 1 x M.2 Key E slot (SDIO 3.0 & UART signal only)
-- **RTC**: 1
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - Audio**: 4 x 4-wire RS-232
-- **I/O - Serial Port**: USB 2.0
-- **I/O - CAN**: 3 x antenna holes
-- **I/O - I2C**: 1x HDMI up to 3840 x 2160
-- **I/O - Camera Input**: 1
-- **I/O - Touch**: 1 x 4-wire RS-232/485 / 1 x 2-wire RS-232/Debug port
-- **I/O - Keypad**: 1
-- **Power - Power Supply Voltage**: 2 x USB 2.0 Host / 1 x USB 2.0 OTG
-- **Environment - Operational Temperature**: 1 x Line out 1 x Mic in
-- **Environment - Operating Humidity**: 8 x GPIO by DB9
-- **Mechanical - Dimensions (W x D)**: 2 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Orange LED for WLAN
-- **Certifications**: 1 x Reset button 1 x Power button
-- **Certifications**: Wall mount
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 11.6W
-- **Certifications**: 0 ~ 55 °C/-20 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CCC/BSMI
-- **Certifications**: 190 x 150 x 43 mm
-- **Certifications**: 0.95KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: DDR3L 1333 MT/s
+- **Memory - Max. Capacity**: 2 GB
+- **Graphics - Chipset Integrated**: Mali-T764 GPU processor with OpenGL ES3.0, OpenCL1.1 and DirectX11
+- **Storage - On-board Storage**: 8 GB eMMC NAND Flash for O.S. and Advantech boot loader
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: Rockchip RK3288 Integrated RGMII
+- **Ethernet - Connector**: 1 x RJ45
+- **Audio - Codec**: Realtek ALC5660
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size
+- **Internal Expansion Slot - M.2**: 1 x M.2 Key E slot (SDIO 3.0 & UART signal only)
+- **Internal Expansion Slot - SIM Slot**: 1
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - COM**: 4 x 4-wire RS-232
+- **Front Panel - USB**: USB 2.0
+- **Front Panel - Antenna (optional)**: 3 x antenna holes
+- **Rear Panel/ Side Panel - DP/HDMI**: 1x HDMI up to 3840 x 2160
+- **Rear Panel/ Side Panel - VGA**: 1
+- **Rear Panel/ Side Panel - COM**: 1 x 4-wire RS-232/485 / 1 x 2-wire RS-232/Debug port
+- **Rear Panel/ Side Panel - LAN**: 1
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 Host / 1 x USB 2.0 OTG
+- **Rear Panel/ Side Panel - Audio Jack**: 1 x Line out 1 x Mic in
+- **Rear Panel/ Side Panel - GPIO**: 8 x GPIO by DB9
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Orange LED for WLAN
+- **Miscellaneous - Switch**: 1 x Reset button 1 x Power button
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 11.6W
+- **Environment - Operating Temperature**: 0 ~ 55 °C/-20 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CCC/BSMI
+- **Physical Characteristics - Dimensions (W x H x D)**: 190 x 150 x 43 mm
+- **Physical Characteristics - Weight**: 0.95KG
 
 ### EPC-R4710
-- **Form Factor**: Arm-based Fanless System
-- **NPU**: RSB-4710
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Compatible Single Board Computer**: RSB-4710
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Rockchip Arm RK3399 Cortex-A72 1.8 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR4 1333 MT/s
-- **Graphics - MIPI-DSI**: 2 GB
-- **Graphics - eDP**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, HEVC/H.265 decoder, / 4K@60fps / Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
-- **Graphics - HDMI**: 16 GB of eMMC NAND Flash for O.S. and Advantech boot loader
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: Rockchip RK3399 Integrated RGMII
-- **Graphics - Graphics Engine**: 2 x RJ45
-- **Graphics - H/W Video Codec**: Realtek ALC5660
-- **Ethernet - Chipset**: 1 x Full-size (USB signal only)
-- **Ethernet - Speed**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART)
-- **RTC**: 1 x SIM slot
-- **WatchDog Timer**: 1 x Micro SD slot
-- **I/O - Audio**: 2 x RS232/485, 2 x RS232
-- **I/O - Serial Port**: 3
-- **I/O - CAN**: 3
-- **I/O - I2C**: 2
-- **I/O - Touch**: 1 x RS-232/Debug / 1 x RS232
-- **I/O - Keypad**: 2
-- **Power - Power Supply Voltage**: 1 x USB 3.2 Gen1 / 1 x USB 2.0
-- **Environment - Operational Temperature**: 1 x Line out 1 x Mic in
-- **Environment - Operating Humidity**: 5
-- **Mechanical - Dimensions (W x D)**: 2 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Yellow LED for WLAN
-- **Certifications**: 1 x Reset button 1 x Power button
-- **Certifications**: Wall mount
-- **Certifications**: 12V
-- **Certifications**: DC-in
-- **Certifications**: 15W
-- **Certifications**: 0 ~ 50° C/-20 ~ 70 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CCC/BSMI
-- **Certifications**: 190 x 150 x 43 mm
-- **Certifications**: 0.95KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR4 1333 MT/s
+- **Memory - Max. Capacity**: 2 GB
+- **Graphics - Chipset Integrated**: [Decoder: MPEG-1, MPEG-2, MPEG-4, H.263, H.264, AVS, VC-1, VP8, MVC, HEVC/H.265 decoder, / 4K@60fps / Encoder: H.264 (BP@level4.0, MP, HP@level4.0), MVC and VP8](mailto:(BP@level4.0)
+- **Storage - On-board Storage**: 16 GB of eMMC NAND Flash for O.S. and Advantech boot loader
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: Rockchip RK3399 Integrated RGMII
+- **Ethernet - Connector**: 2 x RJ45
+- **Audio - Codec**: Realtek ALC5660
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size (USB signal only)
+- **Internal Expansion Slot - M.2**: 1 x M.2 2230 Key E slot (USB/PCIe/SDIO/UART)
+- **Internal Expansion Slot - SIM Slot**: 1 x SIM slot
+- **Internal Expansion Slot - SD Slot**: 1 x Micro SD slot
+- **Front Panel - COM**: 2 x RS232/485, 2 x RS232
+- **Front Panel - USB**: 3
+- **Front Panel - Antenna (optional)**: 3
+- **Rear Panel/ Side Panel - DP/HDMI**: 2
+- **Rear Panel/ Side Panel - COM**: 1 x RS-232/Debug / 1 x RS232
+- **Rear Panel/ Side Panel - LAN**: 2
+- **Rear Panel/ Side Panel - USB**: 1 x USB 3.2 Gen1 / 1 x USB 2.0
+- **Rear Panel/ Side Panel - Audio Jack**: 1 x Line out 1 x Mic in
+- **Rear Panel/ Side Panel - GPIO**: 5
+- **Rear Panel/ Side Panel - Antenna (optional)**: 2 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Yellow LED for WLAN
+- **Miscellaneous - Switch**: 1 x Reset button 1 x Power button
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 12V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 15W
+- **Environment - Operating Temperature**: 0 ~ 50° C/-20 ~ 70 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CCC/BSMI
+- **Physical Characteristics - Dimensions (W x H x D)**: 190 x 150 x 43 mm
+- **Physical Characteristics - Weight**: 0.95KG
 
 ### EPC-R4760
-- **Form Factor**: Arm-based Fanless System
-- **NPU**: RSB-4760
-- **Compatible Carrier Board**: Fanless
+- **Description**: Arm-based Fanless System
+- **Processor System - Compatible Single Board Computer**: RSB-4760
+- **Processor System - Thermal Solution**: Fanless
 - **Processor System - CPU**: Qualcomm Arm APQ8016 Cortex-A53 1.2 GHz
-- **Memory - Technology**: Advantech boot loader
-- **Memory - Flash**: On-board
-- **Graphics - LVDS**: LPDDR3 1066 MT/s
-- **Graphics - MIPI-DSI**: 1 GB
-- **Graphics - eDP**: Adreno 306 GPU
-- **Graphics - HDMI**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
-- **Graphics - VGA**: 10/100/1000 Mbps
-- **Graphics - DP**: Microchip LAN7500
-- **Graphics - Graphics Engine**: 1 x RJ45
-- **Graphics - H/W Video Codec**: PM8916
-- **Ethernet - Chipset**: 1 x Full-size
-- **Ethernet - Speed**: 1 x M.2 Key E slot
-- **RTC**: 1
-- **WatchDog Timer**: 1 x SD slot
-- **I/O - PCIe**: 1 x HDMI up to 1920 x 1080
-- **I/O - Audio**: 1 x 4-wire, RS-232/422/485
-- **I/O - SDIO**: 1
-- **I/O - Serial Port**: 2 x USB 2.0
-- **I/O - CAN**: 2 x antenna holes
-- **Power - Power Supply Voltage**: 2 x USB 2.0 Host
-- **Mechanical - Dimensions (W x D)**: 3 x Antenna holes
-- **Operating System**: 1 x Green LED for system power 1 x Yellow LED for WLAN
-- **Certifications**: Wall mount
-- **Certifications**: 9~36V
-- **Certifications**: DC-in
-- **Certifications**: 7.6W
-- **Certifications**: 0 ~ 40 °C
-- **Certifications**: -40 ~ 85 °C
-- **Certifications**: 5% ~ 95% relative humidity, non-condensing
-- **Certifications**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
-- **Certifications**: IEC60068-2-27 half-sine 10G/11ms
-- **Certifications**: CE/FCC Class B CB/UL/CCC/BSMI
-- **Certifications**: 188 x 150 x 39 mm
-- **Certifications**: 1.2KG
+- **Processor System - BIOS**: Advantech boot loader
+- **Memory - Socket**: On-board
+- **Memory - Technology**: LPDDR3 1066 MT/s
+- **Memory - Max. Capacity**: 1 GB
+- **Graphics - Chipset Integrated**: Adreno 306 GPU
+- **Storage - On-board Storage**: 8 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: Microchip LAN7500
+- **Ethernet - Connector**: 1 x RJ45
+- **Audio - Codec**: PM8916
+- **Internal Expansion Slot - Mini-PCIe**: 1 x Full-size
+- **Internal Expansion Slot - M.2**: 1 x M.2 Key E slot
+- **Internal Expansion Slot - SIM Slot**: 1
+- **Internal Expansion Slot - SD Slot**: 1 x SD slot
+- **Front Panel - DP/HDMI**: 1 x HDMI up to 1920 x 1080
+- **Front Panel - COM**: 1 x 4-wire, RS-232/422/485
+- **Front Panel - LAN**: 1
+- **Front Panel - USB**: 2 x USB 2.0
+- **Front Panel - Antenna (optional)**: 2 x antenna holes
+- **Rear Panel/ Side Panel - USB**: 2 x USB 2.0 Host
+- **Rear Panel/ Side Panel - Antenna (optional)**: 3 x Antenna holes
+- **Miscellaneous - LED Indicators**: 1 x Green LED for system power 1 x Yellow LED for WLAN
+- **Mounting**: Wall mount
+- **Power Requirements - Power Voltage**: 9~36V
+- **Power Requirements - Power Input Type (Inlet)**: DC-in
+- **Power Requirements - Consumption**: 7.6W
+- **Environment - Operating Temperature**: 0 ~ 40 °C
+- **Environment - Non-operating Temperature**: -40 ~ 85 °C
+- **Environment - Humidity**: 5% ~ 95% relative humidity, non-condensing
+- **Environment - Vibration (5 ~ 500Hz)**: IEC60068-2-64 random 2.0Grms IEC60068-2-6 sinusoidal 2.0G
+- **Environment - Shock**: IEC60068-2-27 half-sine 10G/11ms
+- **Certification**: CE/FCC Class B CB/UL/CCC/BSMI
+- **Physical Characteristics - Dimensions (W x H x D)**: 188 x 150 x 39 mm
+- **Physical Characteristics - Weight**: 1.2KG
+
+### UBC-220
+- **Processor System - CPU**: NXP Arm i.MX6 Dual Lite Cortex-A9 1 GHz
+- **Memory - Technology**: DDR3 800 MT/s
+- **Memory - Capacity**: On-board DDR3 1 GB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Graphics - LVDS**: 1 x 24-bit LVDS, 1366 x 768@60Hz
+- **Graphics - HDMI**: 1920 x 1080@60Hz
+- **Graphics - Graphics Engine**: 1 x IPU. OpenGL ES 2.0 for 3D, BitBlt for 2D and OpenVG 1.1
+- **Graphics - H/W Video Codec**: Decoder: MPEG-4 ASP, H.264 HP, H.263, MPEG-2 MP, MJPEG BP Encoder: MPEG-4 SP, H.264 BP, H.263, MJPEG BP
+- **Ethernet - Chipset**: 1 x NXP i.MX6 integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 1 x USB 2.0 Host, 1 x USB 2.0 OTG
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232
+- **Indicator - LED**: 1 x Power LED / 1 x Programmable LED
+- **Expansion - Mini PCIe**: 2 x mini PCIe slots (1 x half-size, 1 x full-size USB signal only)
+- **Expansion - SD Socket**: 1 x SD slot
+- **Expansion - SIM**: 1 x SIM slot
+- **Expansion - Antenna Hole**: 1 x Antenna hole
+- **Power - Power Supply Voltage**: 12V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 4.4W (Max)
+- **Environment - Operational Temperature**: 0 ~ 60 °C
+- **Environment - Operating Humidity**: 5%~95% relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 120 x 89 x 30 mm
+- **Mechanical - Mounting**: Wall mount, DIN rail, VESA 75/100 by option
+- **Mechanical - Weight**: 215g
+- **Operating System**: Linux Android
+- **Certifications**: KC/CCC/CE/FCC/VCCI Class B
+
+### UBC-330
+- **Processor System - CPU**: TI Arm AM3352 Cortex-A8 1 GHz
+- **Memory - Technology**: DDR3 800 MT/s
+- **Memory - Capacity**: On-board DDR3 512 MB
+- **Memory - Flash**: 4 GB eMMC NAND Flash for O.S. and 4 MB SPI NOR Flash for Advantech boot loader
+- **Ethernet - Chipset**: 2 x TI AM3352 Integrated RGMII
+- **Ethernet - Speed**: 10/100/1000 Mbps
+- **WatchDog Timer**: 1~6553s, default 60s, power on/off 1s
+- **I/O - USB**: 1 x USB 2.0 Host
+- **I/O - SDIO**: 1 x SD slot
+- **I/O - Serial Port**: 1 x 4-wire RS-232/422/485 / 4 x 2-wire RS-232
+- **I/O - GPIO**: 4 x DI, 4 x DO with isolation
+- **I/O - CANBus**: 1
+- **I/O - I2C**: 1
+- **I/O - Button**: 1 x Reset button
+- **Indicator - LED**: 1 x Power LED 1 x RF status LED
+- **Expansion - Mini PCIe**: 1 x mini PCIe slot (USB signal only)
+- **Expansion - SD Socket**: 1 x SD slot
+- **Expansion - Antenna Hole**: 1 x Antenna hole
+- **Power - Power Supply Voltage**: 12~24V
+- **Power - Power Type**: DC-in
+- **Power - Power Consumption**: 4W (Max)
+- **Environment - Operational Temperature**: 0 ~ 60 °C
+- **Environment - Operating Humidity**: 5%~95% relative humidity, non-condensing
+- **Mechanical - Dimensions (W x D x H)**: 191 x 129 x 30 mm with metal plate / 166 x 117 x 30 mm without metal plate
+- **Mechanical - Mounting**: Wall mount, VESA 75/100, Flexible mount with two screw holes on the metal plate
+- **Mechanical - Weight**: 265g
+- **Operating System**: Linux
+- **Certifications**: CCC/CE/FCC/BSMI Class B

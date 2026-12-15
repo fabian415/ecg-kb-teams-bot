@@ -37,6 +37,7 @@
 | NXP |  | i.MX93 |  | i.MX937 |  | ES in Oct. | Q1'27 | AOM-2522 (Aug.)<br>AOM-5522 (Sept.) |  |  |  |  |  |  |  |
 | Mediatek | - |  |  | N1A (CUDA, WoA only) |  | ES in Q4'26 |  |  |  |  |  |  |  |  |  |
 
+
 ## ESBC NPI Models & Schedule
 
 **Overview & Reference Links:**
@@ -135,6 +136,7 @@
 - **PVT Close**: 2027-05-18
 - **MP**: 2027-06-02
 - **Status**: Samples:1/B
+
 
 
 ## AIMB NPI Models & Schedule
@@ -292,8 +294,8 @@
 - **Status**: MP / Some SKU May not MP
 - **Marketing**: New /add DDR5 solution
 - **Marketing**: wide temp SKU: MP target before end of Aug.
-- **Marketing**: 1.	AIMB-219M2L-LDB1, x7211RE, MP / 2.	AIMB-219N5L-LDB1, N50, MP / 3.	AIMB-219M8F-LDB1, x7835RE, PVT / 4.	AIMB-219NC3F-LDB1, i3-N305, PVT
-- **Marketing**: 1.	AIMB-219N9F-LDB1, N97, MP / 2.	AIMB-219W2F-LDB1, N250; MP / 3.	AIMB-219W1F-LDB1, N150; MP / 4.	AIMB-219WC3F-LDB1, N355, MP / 5.	AIMB-219N2F-LDB1, N200, MP / 7.	AIMB-219M4F-LDB1, x7213RE, MP / 8.	AIMB-219M6F-LDB1, x7433RE, MP / 9.	AIMB-219Z6F-LDB1, x7433RE, MP
+- **Marketing**: 1. AIMB-219M2L-LDB1, x7211RE, MP / 2. AIMB-219N5L-LDB1, N50, MP / 3. AIMB-219M8F-LDB1, x7835RE, PVT / 4. AIMB-219NC3F-LDB1, i3-N305, PVT
+- **Marketing**: 1. AIMB-219N9F-LDB1, N97, MP / 2. AIMB-219W2F-LDB1, N250; MP / 3. AIMB-219W1F-LDB1, N150; MP / 4. AIMB-219WC3F-LDB1, N355, MP / 5. AIMB-219N2F-LDB1, N200, MP / 7. AIMB-219M4F-LDB1, x7213RE, MP / 8. AIMB-219M6F-LDB1, x7433RE, MP / 9. AIMB-219Z6F-LDB1, x7433RE, MP
 
 ### AIMB-523E (AIMB)
 - **Platform**: AMD EPYC 4005
@@ -329,6 +331,7 @@
 - **Marketing**: [Medical eDM](https://www.dropbox.com/scl/fo/bjq7t36nh3dj8rna0h7rs/AI77fo2SxF6gqX-FeWG_cjA?rlkey=3adtcuc5ez5x90vf8akxasggc&e=1&st=u4oms97u&dl=0)
 
 ### AIMB-588 B1 (AIMB)
+- **Platform**: Intel Bartlett Lake-S / (Core Series2) & 12~14th (Hybrid)
 - **Form Factor**: Micro-ATX / 244x 244 mm
 - **Stage**: MP
 - **EVT Close**: NA
@@ -483,6 +486,7 @@
 - **Status**: MP
 
 
+
 ## SOM NPI Models & Schedule
 
 **Overview & Reference Links:**
@@ -498,8 +502,6 @@
 - **PVT Close**: 2027-07-19
 - **MP**: 2027-07-26
 - **Status**: EVT PCB Printing
-- **R**: Real Time, supporting TCC and TSN
-- **E**: Extended Temperature (-40~85C)
 
 ### SOM-2534 (SOM)
 - **Platform**: Intel Wildcat Lake
@@ -629,6 +631,16 @@
 - **MP**: 2026-12-15
 - **Status**: N355 MP Process
 
+### Panther Lake CPU SKU naming rule (SOM)
+
+- R | Real Time, supporting TCC and TSN
+- E | Extended Temperature (-40~85C)
+- For example:
+- *386H: No Real-time features. No wide temp.
+- *336HRE: Support Real-time features. Support Wide temp.
+- *358HR: Support Real-time features. No wide temp.
+
+
 
 ## EBC,DS NPI Models & Schedule
 
@@ -648,8 +660,6 @@
 - **MP**: 2026-07-31
 - **Status**: Samples: 7/E
 - **Marketing**: [Promotion Package](https://www.dropbox.com/scl/fo/1omvghdjnym4lcsg4df44/AB6fhBMuYQZ3WhuJuffhbek?UID=atZQqE6CTOzc&rlkey=blsv3pqybus13074wqwhnd50m&e=1&st=sn5e33pn&utm_medium=eDM&utm_source=MailBee&dl=0)
-- **Date**: Model
-- **2025-09-17**: ARK-1125
 
 ### ARK-3535 (EBC,DS)
 - **Product Photo**: ![ARK-3535](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_ARK-3535_r3c3.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_ARK-3535_r3c3.png))
@@ -665,8 +675,6 @@
 - **Marketing**: [eDM](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmy.advantech.com%2FIncludes%2FGetTemplate.ashx%3FRowId%3D03638d708f%26utm_source%3DMailBee%26utm_medium%3DeDM%26UID%3DMPfYQpJOgVAG%26sign%3De4bf98540180ceb06e3ec8c07c80ec4701913f2986ae21a8abd53de237f8592d&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C3f24751f5b394bd2276e08ddd6563993%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638902388134573122%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GH8OljwiS9EEVMi1CcV4qdkQjWiJrewghPhMZ6swylo%3D&reserved=0)
 - **Marketing**: [Source File](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.dropbox.com%2Fscl%2Ffo%2Fxub7su6lwbzatn6wv3g6e%2FAOumICAz5ywEyw2iO_viR0k%3Frlkey%3Dgxsnu0o4bdawz9ggp70s1e45a%26st%3D2ix9mwjw%26dl%3D0&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C3f24751f5b394bd2276e08ddd6563993%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638902388134628766%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=S8RohdmJ7OWStXoOsMUg2l5%2F3M7JekOYxEKgbZzuZZU%3D&reserved=0)
 - **Marketing**: [Social Post](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.dropbox.com%2Fscl%2Ffo%2Ft0q0vnvj6tt090o8e99cb%2FAPtHDGp4C7nnaIDmqE_YplE%3Frlkey%3Dt2smssy25cijuryuzt4t1mg5z%26st%3D0kur6zt8%26dl%3D0&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C3f24751f5b394bd2276e08ddd6563993%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638902388134665007%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0FdFAr7Af2CvRo3s00oqTmxyEyYxFLuHBL2YZ4zXnds%3D&reserved=0)
-- **Date**: Description
-- **2025-09-17**: Remove "evaluation copy" wording on AMI post scree. No any functionary change.
 
 ### ARK-1252 (EBC,DS)
 - **Product Photo 1**: ![ARK-1252](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_ARK-1252_r2c4.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_ARK-1252_r2c4.png))
@@ -702,8 +710,6 @@
 - **MP**: 2026-06-05
 - **Status**: MP
 - **Marketing**: [eBook](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_e0cc67a8e1_38.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C2e8b4d6cdd584caab26108de5f028f5d%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C639052661785275850%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D1saJkgB4vjSqJ9RzQYK1nlfVHcC2C4DR4N8OfzMCDc%3D&reserved=0)
-- **Date**: Link
-- **2025-09-17**: [ARK-1125](../../../../:f:/s/PCNEOLManagementPlatform/Ep-PEWEhaVZMiIXhget6z5EB7NPhGrbRt7lIJ0CP2JFMjg?e=gJNqKE)
 
 ### EPC-B2710H (EBC,DS)
 - **Platform**: Intel Arrow Lake-S
@@ -774,13 +780,13 @@
 - **MP**: 2027-02-26
 - **Status**: DVT-2 Layout
 - **Marketing**: New Advantech DS Landing Page + Product Launch Toolkit Now Available!
-- **PCN**: [Landing Page](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_126.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063770692%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BU%2FNICHs0xoI6zewTfkLR5aKt2Bi65y37SF1Iig1Bvw%3D&reserved=0)
-- **Date**: [New Poster](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_128.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063799586%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=let9YJCDe0UzHzquOT91VnPZhB%2B3RhxIwoWAtohaFPg%3D&reserved=0)
-- **2025-09-17**: [Brochure](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_129.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063814473%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=9zTxZ0i%2B1CRI2xE3NtMGLylFcoeU8ij8jXYRqYy6lp8%3D&reserved=0)
-- **2025-09-17**: Empower Your Region with Advantech’s Latest Digital Signage & ePaper Solutions: eDM, Banner, Social Post
-- **2025-09-17**: [eDM](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_132.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063855146%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oajeiQz4SlAtvSAM1xPMy%2Bx1FFCQjybpTDbaw6gfYwY%3D&reserved=0)
-- **2025-09-17**: [Banner](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_134.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063881807%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yuPfBs5YzN42v94bdsaqEm%2Flo5o98npSb%2F2xGN0yww8%3D&reserved=0)
-- **2025-09-17**: [Social Post](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_135.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063895716%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5D4sgA3dCbO72D09JC0DvvBeDFpYPbPwdETnTEN2PPE%3D&reserved=0)
+- **Marketing**: [Landing Page](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_126.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063770692%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BU%2FNICHs0xoI6zewTfkLR5aKt2Bi65y37SF1Iig1Bvw%3D&reserved=0)
+- **Marketing**: [New Poster](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_128.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063799586%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=let9YJCDe0UzHzquOT91VnPZhB%2B3RhxIwoWAtohaFPg%3D&reserved=0)
+- **Marketing**: [Brochure](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_129.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063814473%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=9zTxZ0i%2B1CRI2xE3NtMGLylFcoeU8ij8jXYRqYy6lp8%3D&reserved=0)
+- **Marketing**: Empower Your Region with Advantech’s Latest Digital Signage & ePaper Solutions: eDM, Banner, Social Post
+- **Marketing**: [eDM](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_132.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063855146%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oajeiQz4SlAtvSAM1xPMy%2Bx1FFCQjybpTDbaw6gfYwY%3D&reserved=0)
+- **Marketing**: [Banner](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_134.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063881807%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yuPfBs5YzN42v94bdsaqEm%2Flo5o98npSb%2F2xGN0yww8%3D&reserved=0)
+- **Marketing**: [Social Post](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_135.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063895716%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5D4sgA3dCbO72D09JC0DvvBeDFpYPbPwdETnTEN2PPE%3D&reserved=0)
 
 ### [DS-380](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_125.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063757822%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=tQ%2FtmyVwGsjbrEJdSOkxvwLigpQEaihJGL%2FZnmAgC8k%3D&reserved=0) (EBC,DS)
 - **Product Photo**: ![DS-380](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-380_r3c13.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-380_r3c13.png))
@@ -792,13 +798,13 @@
 - **PVT Close**: 2026-02-08
 - **MP**: 2026-02-26
 - **Status**: MP
-- **2025-09-17**: [Source Files](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_127.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063783453%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vpeIfFexy2liX7ztYIYqdoeV9RkdeFeDtRDhMX43OAc%3D&reserved=0)
-- **2025-09-17**: [Source file](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_131.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063840920%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=o347U3cF7eSy5NK3Y9JsQOsnQYibcZBb1uny1IA0kZo%3D&reserved=0)
-- **2025-09-17**: [Source Files](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_133.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063868148%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZkU1LQ44vFYcQh5d34AO9RgNhpKnl%2BW7PmQKgjqFTPQ%3D&reserved=0)
+- **Marketing**: [Source Files](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_127.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063783453%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vpeIfFexy2liX7ztYIYqdoeV9RkdeFeDtRDhMX43OAc%3D&reserved=0)
+- **Marketing**: [Source file](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_131.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063840920%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=o347U3cF7eSy5NK3Y9JsQOsnQYibcZBb1uny1IA0kZo%3D&reserved=0)
+- **Marketing**: [Source Files](https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fedm1.advantech.com%2FatZQqE6CTOzc_91a60d4969_133.jsp&data=05%7C02%7CAndrea.Lin%40advantech.com.tw%7C1515df71898241d5bc5d08ddb77eb76e%7Ca77d40d9dcba4ddab5715f18e6da853f%7C0%7C0%7C638868477063868148%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZkU1LQ44vFYcQh5d34AO9RgNhpKnl%2BW7PmQKgjqFTPQ%3D&reserved=0)
 
 ### DS-054 (EBC,DS)
 - **Product Photo 1**: ![DS-054](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14.png))
-- **Product Photo 2**: ![DS-054](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14.png))
+- **Product Photo 2**: ![DS-054](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14_2.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EBC_DS_DS-054_r3c14_2.png))
 - **Platform**: AMD Ryzen 8000
 - **Form Factor**: Ultra Slim System
 - **Stage**: PVT
@@ -867,6 +873,13 @@
 - **PVT Close**: 2027-05-17
 - **MP**: 2027-05-20
 - **Status**: Layout
+
+### PCN (EBC,DS)
+
+| Date | Model | Description | Link |
+| --- | --- | --- | --- |
+| 2025-09-17 | ARK-1125 | Remove "evaluation copy" wording on AMI post scree. No any functionary change. | [ARK-1125](../../../../:f:/s/PCNEOLManagementPlatform/Ep-PEWEhaVZMiIXhget6z5EB7NPhGrbRt7lIJ0CP2JFMjg?e=gJNqKE) |
+
 
 
 ## Arm NPI Models & Schedule
@@ -1008,6 +1021,7 @@
 - **DVT Close**: 2027-08-03
 - **PVT Close**: 2027-09-13
 - **MP**: 2027-09-15
+- **Status**: GO 2026/11/24
 
 ### AOM-5522 (Arm)
 - **Platform**: NXP i.MX / 952/937
@@ -1018,6 +1032,7 @@
 - **PVT Close**: 2027-11-08
 - **MP**: 2027-11-09
 - **Status**: GO 2027/1/26
+
 
 
 ## ASR NPI Models & Schedule
@@ -1110,6 +1125,7 @@
 - **DVT Finish**: 2026-06-04
 - **PVT Finish**: 2026-07-16
 - **MP Date**: 2026-07-31
+- **Status**: MP
 
 ### AFE-R761 (ASR)
 - **Platform**: Rockchip / RK3588
@@ -1161,6 +1177,7 @@
 - **PVT Finish**: 2027-05-26
 - **MP Date**: 2027-06-03
 - **Status**: -> DVT G.O
+
 
 
 ## EI NPI Models & Schedule
@@ -1225,7 +1242,7 @@
 
 ### AIR-540 (EI)
 - **Product Photo 1**: ![AIR-540](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6.png))
-- **Product Photo 2**: ![AIR-540](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6.png))
+- **Product Photo 2**: ![AIR-540](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6_2.png) ([View Full Image](https://eiot.blob.core.windows.net/product/images/product_photos/EI_AIR-540_r3c6_2.png))
 - **Platform**: AMD EPYC 8004
 - **Type**: System
 - **Development Stage**: PVT

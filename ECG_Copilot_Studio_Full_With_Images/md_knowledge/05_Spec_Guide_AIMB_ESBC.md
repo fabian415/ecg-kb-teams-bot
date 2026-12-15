@@ -1,0 +1,3089 @@
+# ECG Product Selection Guide: AIMB & ESBC
+
+
+## AIMB Selection Guide (AS)
+
+### AIMB-292
+- **Form Factor**: Mini-ITX compliance
+- **Dimension (mm)**: 170 x 230
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® Q670E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & / 1 E-Key(option B-key)
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB / up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: dGPU (Nvidia 5000Ada / A4500/ 3500Ada) / Computing & Display
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/3
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 0/1
+- **Graphics - Multiple Display**: Quad displays: / 3DP + LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel I226 (2.5G) / LAN2: Intel I226 (2.5G) / LAN3: Intel I210
+- **Ethernet - Connector**: RJ-45 x 3
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/3
+- **Rear I/O - Ethernet**: 3
+- **Rear I/O - USB**: 4 x USB3.2 Gen2
+- **Rear I/O - Audio**: Line out
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: 1/1 (optional)
+- **Internal Connector - USB**: 2 x USB2.0
+- **Internal Connector - Serial**: 2 RS-232/422/485 (by BOM option)
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 19~24V DC-in / Rear: Phoenix
+- **Certification**: CE/FCC Class B
+
+### AIMB-288E A1
+- **Form Factor**: Mini-ITX compliance
+- **Dimension (mm)**: 170 x 190
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 B-Key
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB / up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: dGPU (Nvidia A2000/ A500/ T1000 or Intel Arc A370M) / Display by Intel iGPU
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 0/1
+- **Graphics - Multiple Display**: Triple displays: DP+DP+eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM / LAN2: Intel I226 (1G)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Line out
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: -/1
+- **Internal Connector - USB**: 2 x USB3.2 Gen1
+- **Internal Connector - Serial**: 2 RS-232/422/485 (by BOM option)
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Power Input**: 19~24V DC-in / Rear: Phoenix
+- **Certification**: CE/FCC Class B
+
+### AIMB-288E B1
+- **Form Factor**: Mini-ITX compliance
+- **Dimension (mm)**: 170 x 190
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB / up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: dGPU (Nvidia A2000/T1000) / Display by Intel iGPU or dGPU
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 0/1
+- **Graphics - Multiple Display**: Triple displays: DP+DP+eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM / LAN2: Intel I226 (1G)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Line out
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: -/1
+- **Internal Connector - USB**: 2 x USB3.2 Gen1
+- **Internal Connector - Serial**: 2 RS-232/422/485 (by BOM option)
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Power Input**: 19~24V DC-in / Rear: Phoenix
+- **Certification**: CE/FCC Class B
+
+### AIMB-294
+- **Mini-ITX**: DVT
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: NVIDIA Jetson Thor T5000
+- **Processor System - Socket**: 699-pin connector
+- **Processor System - Max. Speed**: 1.57 GHz max GPU / 2.6 GHz max CPU (14-core) / AI Performance: 2070 TFLOPS (FP4—Sparse)
+- **Processor System - TDP**: 130W
+- **Processor System - L2 Cache**: 1 MB L2 cache per CPU core
+- **Processor System - L3 Cache**: 16 MB shared system L3 cache
+- **Expansion Slot - M.2**: 1 M-Key & 1 B-Key & 1 E-Key
+- **Memory - Technology**: 128GB 256-bit LPDDR5X
+- **Memory - Max. Capacity**: 128GB  (273 GB/s)
+- **Graphics - Controller**: NVIDIA Jetson Thor T5000
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 0/0
+- **Graphics - Type-C Alt.**: 1
+- **Graphics - Multiple Display**: Triple displays: DP+DP+HDMI
+- **Ethernet - Interface**: 1/5/10 Gbps
+- **Ethernet - Controller**: LAN 1: QSFP28 (4*25G) / LAN 2: RTL8126AI (5G)
+- **Ethernet - Connector**: QSFP28 x1, RJ-45 x 1
+- **TPM**: TPM 2.0
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 1 x USB Type C 3.2 Gen2 / 1 x USB 2.0
+- **Rear I/O - Audio**: Mic in & Line out
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: -/-
+- **Internal Connector - USB**: 2 x USB3.2
+- **Internal Connector - Serial**: 2 x RS232/RS485
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 24V DC in
+- **Certification**: CE/FCC Class B
+
+### AIMB-293
+- **Mini-ITX**: DVT
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Qualcomm IQ-X
+- **Processor System - Max. Speed**: Oryon 12-core CPU up to 3.4 GHz
+- **Processor System - TDP**: 101 Watts
+- **Processor System - Chipset**: Qualcomm X1E-78-10
+- **Processor System - BIOS**: Insys EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 B-Key / 1 E-Key / 1 M-Key
+- **Memory - Technology**: LPDDR5
+- **Memory - Max. Capacity**: 16GB (8533 MT/s)
+- **Graphics - Controller**: Qualcomm Adreno GPU
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Multiple Display**: Triple displays: DP+DP+LVDS/eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN 1: RTL8153BI / LAN 2: RTL8153BI / LAN 3 : RTL8153BI
+- **Ethernet - Connector**: RJ-45 x 3
+- **TPM**: fTPM
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/2
+- **Rear I/O - Ethernet**: 3
+- **Rear I/O - USB**: 6 x USB Type C 3.2 Gen2
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1 Lockable DC-in connector
+- **Internal Connector - LVDS/eDP**: 1/1 (optional)
+- **Internal Connector - USB**: 3x USB 3.2 Gen 1 / 2x USB 2.0
+- **Internal Connector - Serial**: 2 x RS-232 (with RI/5V/12V select by jumper) / 2 x RS-232/422/485
+- **Internal Connector - eMMC/UFS**: -/1
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12-24V DC-in / Rear : Lockable DC-Jin ack
+- **Certification**: CE/FCC Class B
+
+### AIMB-2710
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Core™ Ultra Series 2
+- **Processor System - Socket**: LGA1851
+- **Processor System - Max. Speed**: P-core up to 5.6 GHz E-core up to 4.6 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L2 Cache**: Up to 40MB
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® Q870/H810
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe4 x16
+- **Memory - Technology**: 2-CH DDR5 up to 6400 MT/S  / SDRAM
+- **Memory - Max. Capacity**: 96GB/up to 48GB per SODIMM
+- **Memory - Socket**: 2 x 262pin CSO/SODIMM
+- **Graphics - Controller**: Intel® Graphics (Xe-LPG)
+- **Graphics - VGA/DVI-D/HDMI/DP++**: - / - / 1 / 1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Type-C Alt.**: 1 (by SKU)
+- **Graphics - Multiple Display**: Quad displays: DP+DP+HDMI+LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: 2.5 GbE Intel I226-LM (vPro) / LAN2: 2.5 GbE Intel I226-V
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: - / - / 1 / 2 (1 from USB4 Type-C Alt. mode)
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4x USB 3.2 Gen2 x1 / 1x USB4 Type-C
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Internal Connector - LVDS/eDP**: 1/1 (eDP optional)
+- **Internal Connector - USB**: 2x USB 3.2 Gen 1 / 2x USB 2.0
+- **Internal Connector - Serial**: 2 ( RS232 + RS232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: Rear: 12-24V Phoenix or ATX (8-pin + 3pin 5VSB)
+- **Certification**: CE/FCC Class B
+
+### AIMB-279 A1
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® Q670E/H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe4 x16
+- **Memory - Technology**: 2-CH DDR4 / 3200 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB/ up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Multiple Display**: Quad displays: DP+DP+HDMI+LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel I219LM LAN2: Intel I226 (2.5G)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 2 x USB3.2 Gen2
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in(option)
+- **Internal Connector - LVDS/eDP**: 1/1 (eDP optional)
+- **Internal Connector - USB**: 2 x USB3.2 Gen1 / 2 x USB2.0
+- **Internal Connector - Serial**: 2 ( RS232 + RS232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: Phoenix
+- **Certification**: CE/FCC Class B
+
+### AIMB-279 B1
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Core Series 2 & 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® Q670E/H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe4 x16
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB/up to 48GB per SODIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Multiple Display**: Quad displays: DP+DP+HDMI+LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel I219LM LAN2: Intel I226 (2.5G)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 2 USB3.2 Gen2 / 2 USB3.2 Gen1
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in(option)
+- **Internal Connector - LVDS/eDP**: 1/1 (eDP optional)
+- **Internal Connector - USB**: 2 x USB2.0
+- **Internal Connector - Serial**: 2 ( RS232 + RS232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: Phoenix
+- **Certification**: CE/FCC Class B
+
+### AIMB-278 B1
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® Q670E/H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe5 x16
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB / up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS is optional)
+- **Graphics - Multiple Display**: Quad displays: DP+DP+HDMI+eDP (or LVDS)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel I219LM LAN2: Intel I226 (2.5G)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 6 x USB3.2 Gen2
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 x USB2.0
+- **Internal Connector - Serial**: 2 (RS232/422/485 + RS232)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 6-bit GPIO
+- **Power Input**: ATX / Internal: ATX 20-pin+8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-289 A2
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Core Series 2 & 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x4
+- **Memory - Technology**: 2-CH DDR5 / 5600 MHz SDRAM
+- **Memory - Max. Capacity**: 96GB / up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2 (1*USB type C DP Alt. mode)
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Type-C Alt.**: 1 (by SKU)
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel I226 (2.5G) / LAN2: Intel® I226 (2.5G) / LAN3: Intel® I226 (2.5G)
+- **Ethernet - Connector**: RJ-45 x 3
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 3
+- **Rear I/O - USB**: 2 x USB 3.2 Gen1x1 + 1 x USB 3.2 Gen2x1 + 1 x USB 3.2 Gen2 Type-C
+- **Rear I/O - Audio**: Line out, Mic in
+- **Rear I/O - DC Jack**: 1 (DC-IN)
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 4 x USB2.0
+- **Internal Connector - Serial**: 4 (2x RS232 + 2x RS232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: DC Jack / Internal: ATX 4pin+3pin 5VSB header
+- **Certification**: CE/FCC Class B
+
+### AIMB-208
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe4 x16
+- **Memory - Technology**: 2-CH DDR4 / 3200MHz SDRAM
+- **Memory - Max. Capacity**: 64GB/ up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS (or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219V LAN2: Intel® I226V (GbE, 2.5GbE by option)
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1x1 & / 4 x USB2.0
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 x USB2.0
+- **Internal Connector - Serial**: 6 (5 x RS-232, / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: ATX / Internal: ATX 20-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-287 A2
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 10th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1200
+- **Processor System - Max. Speed**: up to 3.2 GHz
+- **Processor System - TDP**: 65W/58W/35W
+- **Processor System - L3 Cache**: Up to 20MB
+- **Processor System - Chipset**: Intel® H420E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Memory - Technology**: 2-CH DDR4 / 2933 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB / up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/2/-
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 0/1
+- **Graphics - Multiple Display**: Dual display: HDMI + HDMI, HDMI+eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210AT
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/2/-
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Line out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: -/1
+- **Internal Connector - USB**: 2 x USB3.2 Gen1 & / 2 x USB 2.0
+- **Internal Connector - Serial**: 4 (2 x RS-232, / 2 x RS-232/422/485; / RS-422/485 by BOM optional)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-277
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 10th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1200
+- **Processor System - Max. Speed**: up to 3.2 GHz
+- **Processor System - TDP**: 65W/58W/35W
+- **Processor System - L3 Cache**: Up to 20MB
+- **Processor System - Chipset**: Intel® Q470E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x16
+- **Memory - Technology**: 2-CH DDR4 / 2933 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB / up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 1/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: DP+DP+HDMI, DP+HDMI+LVDS (or eDP), LVDS(or eDP)+DP+DP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210AT
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen2
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - VGA**: 1 (pin header)
+- **Internal Connector - USB**: 4 x USB3.2 Gen1
+- **Internal Connector - Serial**: 2 (RS232/422/485)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-286
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 8th/9th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.7 GHz
+- **Processor System - TDP**: 65W/54W/35W
+- **Processor System - L3 Cache**: Up to 12MB
+- **Processor System - Chipset**: Intel® H310
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x4
+- **Memory - Technology**: 2-CH DDR4 / 2666 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB / up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Dual display: DP+HDMI, DP+LVDS(or eDP), HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1:  RTL8111H / LAN2: RTL8111H / LAN3: Intel® I210
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 3
+- **Rear I/O - USB**: 4 x USB 3.0
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 4 x USB2.0 (by SKU)
+- **Internal Connector - Serial**: 6 (4 x RS-232, / 2 x RS-232/422/485, / RS-422/485 by BOM optional)
+- **Internal Connector - SATA**: 3 (Maximum)
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 16-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-286EF
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 8th/9th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.7 GHz
+- **Processor System - TDP**: 65W/54W/35W
+- **Processor System - L3 Cache**: Up to 12MB
+- **Processor System - Chipset**: Intel® H310
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x16
+- **Memory - Technology**: Single-CH DDR4 2666 MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 32GB per DIMM
+- **Memory - Socket**: 1 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Dual display: DP+HDMI, DP+LVDS(or eDP), HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1:  RTL8111H LAN2:  RTL8111H LAN3: Intel® I210AT
+- **Ethernet - Connector**: RJ-45 x 3
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 3
+- **Rear I/O - USB**: 4 x USB 3.0
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 4 x USB2.0
+- **Internal Connector - Serial**: 2 (1 x RS-232, / 1 x RS-232/422/485; / RS-422/485 by BOM optional)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 16-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-276
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 8th/9th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.7 GHz
+- **Processor System - TDP**: 65W/58W/54W/35W
+- **Processor System - L3 Cache**: Up to 12MB
+- **Processor System - Chipset**: Intel® Q370
+- **Processor System - BIOS**: AMI EFI 256 Mbits, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x16
+- **Memory - Technology**: 2-CH DDR4 / 2666 MHz SDRAM
+- **Memory - Max. Capacity**: 64GB / up to 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: DP+DP+HDMI, DP+DP+LVDS(or eDP), DP+HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I226
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 6 USB 3.1 + 2 USB USB 3.0 (USB06 is USB 3.1 type C, supports 5V/3A, BOM optional)
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 (USB 3.0)
+- **Internal Connector - Serial**: 2 (1 x RS-232; / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in, Rear: Phoenix connector Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-285
+- **Mini-ITX**: EOL
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 6th/7th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.4 Ghz
+- **Processor System - TDP**: 65W/54W/51W/35W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - Chipset**: Intel® H110
+- **Processor System - BIOS**: AMI EFI 128 Mbits,SPI
+- **Expansion Slot - Mini PCIe**: 2
+- **Expansion Slot - PCIe**: 1 x PCIe3 x4
+- **Memory - Technology**: 2-CH DDR4 / 2400 MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 1/-/1/1 / (VGA by pin header)
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/- (LVDS by option)
+- **Graphics - Multiple Display**: Dual displays: DP+HDMI, DP+VGA, HDMI+VGA, DP+LVDS, HDMI+LVDS, VGA+LVDS
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1:  RTL8119I / LAN2: RTL8119I
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/- (by SKU)
+- **Internal Connector - VGA**: 1
+- **Internal Connector - USB**: 4 x USB 2.0
+- **Internal Connector - Serial**: 2 (1 x RS-232; / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-275
+- **Mini-ITX**: EOL
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 6th/7th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.6 GHz
+- **Processor System - TDP**: 65W/54W/51W/35W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - Chipset**: Intel® Q170
+- **Processor System - BIOS**: AMI EFI 128 Mbits,SPI
+- **Expansion Slot - M.2**: 1 B-Key
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 x PCIe3 x16
+- **Memory - Technology**: 2-CH DDR4 / 2400 MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS DP+HDMI+eDP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210-AT
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 3
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Mic-in, Line-out, Line-in
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 x USB3.2 Gen1 / 4 x USB2.0
+- **Internal Connector - Serial**: 2 (1 x RS-232; / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 3
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: Phoenix connector Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-205
+- **Mini-ITX**: EOL
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 6th/7th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.6 GHz
+- **Processor System - TDP**: 65W/51W/54W/35W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - Chipset**: Intel® H110
+- **Processor System - BIOS**: AMI EFI 128 Mbits,SPI
+- **Expansion Slot - M.2**: 1 B-Key
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 x PCIe3 x16
+- **Memory - Technology**: 2-CH DDR4 / 2400 MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 1/1/-/1(DP, not DP++)
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Dual displays: DP+VGA, DP+LVDS(or eDP), / DP+DVI-D, DVI-D+VGA, DVI-D+LVDS(or eDP), VGA+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1:  RTL8119I / LAN2: RTL8119I
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: 1/1/-/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.0 Gen1 & / 4 x USB2.0
+- **Rear I/O - Audio**: Mic-in, Line-in, Line-out
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) eDP co-lay with DP
+- **Internal Connector - USB**: 6 (USB11-14 is BOM optional)
+- **Internal Connector - Serial**: 8 (7 x RS-232; / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: ATX / Internal: ATX 20 pin 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-234
+- **Mini-ITX**: DVT
+- **Form Factor**: Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Core™ Ultra Series 3 Processors
+- **Processor System - Socket**: BGA
+- **Processor System - Max. Speed**: up to 4.8 GHz
+- **Processor System - TDP**: 25W
+- **Processor System - BIOS**: AMI EFI 512Mb SPI
+- **Expansion Slot - M.2**: 1 B-Key / 1 E-Key / 1 M-Key
+- **Expansion Slot - PCIe**: 1 x PCIe x8
+- **Memory - Technology**: 1-CH DDR5 / 7200MHz SDRAM
+- **Memory - Max. Capacity**: 128 GB / up to 64GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: eDP/LVDS: using CH7513 by pass mode
+- **Graphics - Type-C Alt.**: 1
+- **Graphics - Multiple Display**: Quad displays: DP+DP+HDMI+eDP (or LVDS)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1: I226-LM / LAN2: I226-V
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 2 x USB3.2 Type-A
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) LVDS/eDP co-lay with DP
+- **Internal Connector - USB**: 2 x USB3.0 Gen1 / 2 x USB2.0
+- **Internal Connector - Serial**: 4 (1x RS-232, 1x RS-232/422/485, by BOM option, 2 x RS-232)
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12-24V DC-in (tolerence: -10% / + 20%) / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-233
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 8th Gen Intel® Core™ ULT (Mobile)
+- **Processor System - Socket**: BGA1528
+- **Processor System - Max. Speed**: up to 2.2 GHz
+- **Processor System - TDP**: 15W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - BIOS**: AMI EFI 256 Mbits, SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - Mini PCIe**: 1 (F/S), optional
+- **Expansion Slot - PCIe**: 1 x PCIe3 x1
+- **Memory - Technology**: 2-CH DDR4 / 2400MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/-
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Type-C Alt.**: 1
+- **Graphics - Multiple Display**: Triple displays:  Type C Alt. + HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210-AT
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1 (optional)
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 3 USB3.1 Gen2 Type-A / 1 USB3.1 Gen2 Type-C / (by option)
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1 (4-pin Phoenix connector)
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 x USB3.0 Gen1 / 2 x USB2.0
+- **Internal Connector - Serial**: 6 (5 x RS-232, / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: Phoenix connector
+- **Certification**: CE/FCC Class B
+
+### AIMB-232
+- **Mini-ITX**: EOL
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: 6th/7th Gen Intel® Core™ ULT (Mobile)
+- **Processor System - Socket**: BGA1356
+- **Processor System - Max. Speed**: up to 2.8 GHz
+- **Processor System - TDP**: 15W
+- **Processor System - L3 Cache**: Up to 4MB
+- **Processor System - BIOS**: AMI uEFI 16 Mbits, SPI
+- **Expansion Slot - Mini PCIe**: 2
+- **Memory - Technology**: 2-CH DDR4 / 2400MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics 520
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+ LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Intel® I219LM LAN2: Intel® I210-AT
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB3.2 Gen1
+- **Rear I/O - Audio**: Mic-in, Line-out
+- **Rear I/O - Serial**: Mic-in, Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (LVDS by default)
+- **Internal Connector - USB**: 2 x USB3.2 Gen1 / 2 x USB2.0
+- **Internal Connector - Serial**: 2 (RS-232)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-2210
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: AMD Embedded Ryzen R8000
+- **Processor System - Socket**: BGA
+- **Processor System - Max. Speed**: up to 5.1Ghz
+- **Processor System - TDP**: Up to 54W
+- **Processor System - L2 Cache**: 8 MB
+- **Processor System - L3 Cache**: Up to 16 MB
+- **Processor System - BIOS**: AMI EFI 256 Mbit, SPI
+- **Expansion Slot - M.2**: 2 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe4 x16 / (real bandwidth PCIe4 x8)
+- **Memory - Technology**: 2-CH DDR5 / 5600MHz SDRAM
+- **Memory - Max. Capacity**: 96GB/ up to 48GB per DIMM
+- **Memory - Socket**: 2 x 262-pin SODIMM
+- **Graphics - Controller**: AMD RDNA 3 Radeon
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/4
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Quad displays. / DP1/DP2/DP3/DP4, / LVDS or eDP + DP2/DP3/DP4
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1/2: RTL8111K (1G), / option 2.5G by RTL8125BG
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/4
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB 3.2 Gen2x1
+- **Rear I/O - Audio**: Line out, Mic-in
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) LVDS/eDP co-lay with DP
+- **Internal Connector - USB**: 4 (USB 2.0)
+- **Internal Connector - Serial**: 6 (4 x RS-232, / 2 x RS-232/422/485, / 1 supports CCTalk, / 1 supports TTL)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 16-bit GPIO
+- **Power Input**: 12-24V DC-in (tolerence: -10% / + 20%) / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-229
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: AMD Embedded Ryzen V2000
+- **Processor System - Socket**: BGA
+- **Processor System - Max. Speed**: up to 4.25Ghz
+- **Processor System - TDP**: Up to 54W
+- **Processor System - L2 Cache**: 4MB
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1 M-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x8
+- **Memory - Technology**: 2-CH DDR4 3200MHz SDRAM (ECC/non-ECC)
+- **Memory - Max. Capacity**: 64GB / 32GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: AMD Radeon
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/2/2
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Type-C Alt.**: 2
+- **Graphics - Multiple Display**: Quad displays: HDMI+HDMI+DP+DP, eDP+HDMI+DP+DP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Realtek RTL8111H LAN2: Realtek RTL8111H
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/2/2
+- **Rear I/O - Type-C Alt.**: 2
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 x USB 3.2 Gen2 / / 2 x USB 3.2 Gen1
+- **Rear I/O - Audio**: Line-out + Mic/Line-in
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1 (optional)
+- **Internal Connector - USB**: 2 (USB 2.0)
+- **Internal Connector - Serial**: 6 (4 x RS-232; / 2 x RS-232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 16-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-228 A2
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: AMD Embedded Ryzen V2000/R1000/R2000
+- **Processor System - Socket**: BGA
+- **Processor System - Max. Speed**: up to 3.35 GHz
+- **Processor System - TDP**: Up to 54W (V1000) / Up to 25W (R2000/R1000)
+- **Processor System - L2 Cache**: 2MB
+- **Processor System - L3 Cache**: Up to 4MB
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x8 (max. x8, by SKU)
+- **Memory - Technology**: 2-CH DDR4 3200MHz SDRAM (ECC/non-ECC)
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: AMD Radeon
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/-/4 (V1000/R2544/ R2514/R2314) / -/-/-/3 (R1000/R2312) / -/-/-/2 (R1102G)
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/- (LVDS by option)
+- **Graphics - Multiple Display**: R2544/R2514/R2314/V1000: DP/LVDS+DP+DP+DP / R2312/R1000: DP/LVDS+DP+DP / R1102G: DP/LVDS+DP
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Realtek RTL8111K LAN2: Realtek RTL8111K
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/-/4 (V1000/R2544/ R2514/R2314) / -/-/-/3 (R1000/R2312) / -/-/-/2 (R1102G)
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 (2 USB 3.1 Gen2x1 / / 2 USB 2.0)
+- **Rear I/O - Audio**: Line-out + Mic/Line-in
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1 (optional) / LVDS co-lay with DP
+- **Internal Connector - USB**: 2 (USB 2.0)
+- **Internal Connector - Serial**: 6 (4 x RS-232, / 2 x RS-232/422/485, / 1 supports CCTalk, / 1 supports TTL)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 16-bit GPIO
+- **Power Input**: 12~24V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-219 A1
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Core™ i3, N series and Atom® / x7000 Series Processors
+- **Processor System - Socket**: FCBGA
+- **Processor System - Max. Speed**: up to 3.8 GHz
+- **Processor System - TDP**: Up to 15W
+- **Processor System - L2 Cache**: 6 MB
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x1
+- **Memory - Technology**: 1-CH DDR4 / 3200MHz SDRAM
+- **Memory - Max. Capacity**: 16GB
+- **Memory - Socket**: 1 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Type-C Alt.**: 1
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1/2: RTL8111K (1G), / option 2.5G by RTL8125BG
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0 (by SKU)
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 2 x USB3.2 Gen2x1 + / 1 x USB3.2 Gen2x1 Type-C
+- **Rear I/O - Audio**: Line-Out, Mic-In
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) eDP co-lay with LVDS
+- **Internal Connector - USB**: 5 x USB2.0 / 1 x USB3.2 Gen2 (Type-A)
+- **Internal Connector - Serial**: 6 (5 x RS-232, / 1 x RS-232/422/485), / TTL/CCTalk optional
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin + 3-pin / 5VSB
+- **Certification**: CE/FCC Class B
+
+### AIMB-219 B1
+- **Mini-ITX**: PVT
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Core™ i3 and Core™ 3/ X7000E/X7000RE / (Twin Lake/Amston Lake/Alder Lake-N)
+- **Processor System - Socket**: FCBGA
+- **Processor System - Max. Speed**: up to 3.9 GHz
+- **Processor System - TDP**: Up to 15W
+- **Processor System - L2 Cache**: 6 MB
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x1
+- **Memory - Technology**: 1-CH DDR5 / 4800MHz SDRAM
+- **Memory - Max. Capacity**: 16GB
+- **Memory - Socket**: 1 x 262-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (eDP is optional)
+- **Graphics - Type-C Alt.**: 1
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000/2500 Mbps
+- **Ethernet - Controller**: LAN1/2: RTL8111K (1G), / option 2.5G by RTL8125BG
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0 (by SKU)
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Type-C Alt.**: 1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 2 x USB3.2 Gen2x1 + / 1 x USB3.2 Gen2x1 Type-C
+- **Rear I/O - Audio**: Line-Out, Mic-In
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) eDP co-lay with LVDS
+- **Internal Connector - USB**: 5 x USB2.0 / 1 x USB3.2 Gen2 (Type-A)
+- **Internal Connector - Serial**: 6 (5 x RS-232, / 1 x RS-232/422/485), / TTL/CCTalk optional
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin + 3-pin / 5VSB
+- **Certification**: CE/FCC Class B
+
+### AIMB-218 A2
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Pentium®/ Celeron®/Atom® (Elkhart lake)
+- **Processor System - Socket**: FCBGA
+- **Processor System - Max. Speed**: up to 2.0 GHz
+- **Processor System - TDP**: Up to 10W
+- **Processor System - L2 Cache**: 1.5MB
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - M.2**: 1 B-Key & 1 E-Key
+- **Expansion Slot - PCIe**: 1 x PCIe3 x1
+- **Memory - Technology**: 2-CH DDR4 / 3200MHz SDRAM
+- **Memory - Max. Capacity**: 32GB / up to 16GB per DIMM
+- **Memory - Socket**: 2 x 260-pin SODIMM
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: -/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 differ by SKU
+- **Graphics - Multiple Display**: Triple displays: DP+HDMI+LVDS(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Realtek RTL8111H LAN2: Realtek RTL8111H
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: TPM 2.0 (by SKU)
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 1
+- **SATA - eSATA/mSATA**: -/-
+- **Rear I/O - VGA/DVI/HDMI/DP**: -/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 (3 x USB 3.2 Gen2 / / 1 x USB 2.0)
+- **Rear I/O - Audio**: Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) eDP co-lay with LVDS
+- **Internal Connector - USB**: 4 (USB 2.0)
+- **Internal Connector - Serial**: 6 (5 x RS-232, / 1 x RS-232/422/485) / COM3~6 (optional)
+- **Internal Connector - SATA**: 1
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-217 A3
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Pentium® / Celeron® /Atom® (Apollo lake)
+- **Processor System - Socket**: FCBGA
+- **Processor System - Max. Speed**: up to 1.6 GHz
+- **Processor System - TDP**: Up to 12W
+- **Processor System - L2 Cache**: 2MB
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1 E-Key
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 x PCIe2 x1
+- **Memory - Technology**: 2-CH DDR3L 1600MHz SDRAM
+- **Memory - Max. Capacity**: 16GB/ up to 8GB per DIMM
+- **Memory - Socket**: 2 x 204-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 1/-/1/1
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Triple displays: VGA(or EDP)+ DP(or LVDS)+HDMI
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Realtek RTL8111H LAN2: Realtek RTL8111H
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 600 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: 1/-/1/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 (USB 3.0)
+- **Rear I/O - Audio**: Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) / LVDS co-lay with DP, eDP co-lay with VGA
+- **Internal Connector - USB**: 4 (USB 2.0)
+- **Internal Connector - Serial**: 6 (5 x RS-232; / 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-215 B3
+- **Form Factor**: THIN Mini-ITX
+- **Dimension (mm)**: 170 x 170
+- **Processor System - CPU**: Intel® Celeron® / Atom (Bay Trail)
+- **Processor System - Socket**: FCBGA
+- **Processor System - Max. Speed**: up to 2.0 GHz
+- **Processor System - TDP**: Up to 10W
+- **Processor System - L2 Cache**: 2MB/2MB/1MB
+- **Processor System - BIOS**: AMI EFI 16Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 x PCIe2 x1
+- **Memory - Technology**: 2-CH/2-CH/1-CH DDR3L 1333MHz SDRAM
+- **Memory - Max. Capacity**: 8GB / up to 4GB per DIMM
+- **Memory - Socket**: 2 / 2 / 1 x 204-pin SODIMM
+- **Graphics - Controller**: Intel® HD Graphics
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 1/-/-/1(DP1.2)
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 1/1 (LVDS by default)
+- **Graphics - Multiple Display**: Dual displays: VGA+DP(or eDP), VGA+LVDS, LVDS+DP(or eDP)
+- **Ethernet - Interface**: 10/100/1000 Mbps
+- **Ethernet - Controller**: LAN1: Realtek RTL8111H LAN2: Realtek RTL8111H
+- **Ethernet - Connector**: RJ-45 x 2
+- **TPM**: Optional
+- **SATA - Max Data Transfer Rate**: 300 MB/s
+- **SATA - Channel**: 2
+- **SATA - eSATA/mSATA**: -/1
+- **Rear I/O - VGA/DVI/HDMI/DP**: 1/-/-/1
+- **Rear I/O - Ethernet**: 2
+- **Rear I/O - USB**: 4 (1 x USB 3.0 Gen1 / / 3 x USB 2.0)
+- **Rear I/O - Audio**: Line-out
+- **Rear I/O - DC Jack**: 1
+- **Internal Connector - LVDS/eDP**: 1/1 (optional) eDP co-lay with DP
+- **Internal Connector - USB**: 4 (USB 2.0)
+- **Internal Connector - Serial**: 6 (5 x RS-232; / 1 x RS-232/422/485) / COM3~6 (optional)
+- **Internal Connector - SATA**: 2
+- **Internal Connector - eMMC/UFS**: -/-
+- **Internal Connector - GPIO**: 8-bit GPIO
+- **Power Input**: 12V DC-in / Rear: DC Jack Internal: ATX 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-523
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: AMD Ryzen™ 7000 series / AMD Ryzen™ 9000 series
+- **Processor System - Socket**: AM5
+- **Processor System - Max. Speed**: Ryzen 7000 / Up to 5.4 Ghz / Ryzen 9000 / Up to 5.7 Ghz
+- **Processor System - TDP**: 170W/120W 105W/ 65W
+- **Processor System - L2 Cache**: Up to 16MB
+- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - Chipset**: B650
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Technology**: 1
+- **Memory - Max. Capacity**: 1 (x4 slot)
+- **Memory - Socket**: - / 1 (M-Key)
+- **Graphics - Controller**: Ryzen 7000 / Dual Channel DDR5 5200MHz UDRAM / Ryzen 9000 / Dual Channel DDR5 5600MHz UDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: Ryzen 7000 / 128GB / up to 32GB per DIMM / Ryzen 9000 / 192GB / up to 48GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Radeon Graphics
+- **Graphics - Multiple Display**: Shared system memory
+- **TPM**: 2
+- **SATA - Max Data Transfer Rate**: 1 / -
+- **SATA - Channel**: 2 HDMI, HDMI+DP
+- **SATA - eSATA/mSATA**: 2 HDMI + 1 DP
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN 1~6: Intel I226V (523BF) / LAN 1~2: Intel I226V (523BL)
+- **Rear I/O - USB**: RJ45 x6 (523BF) / RJ45 x2 (523BFL)
+- **Rear I/O - Audio**: TPM 2.0
+- **Rear I/O - Serial**: 600 MB/S
+- **Rear I/O - PS/2**: 4
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - VGA**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
+- **Internal Connector - USB**: 4 (2 x RS-232 & 2 x RS-232/422/485)
+- **Internal Connector - eMMC/UFS**: 6
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-523E
+- **Mini-ITX**: DVT
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: AMD EPYC™ 4005 series
+- **Processor System - Socket**: AM5
+- **Processor System - Max. Speed**: Up to 5.7 Ghz
+- **Processor System - TDP**: 170W/ 65W
+- **Processor System - L2 Cache**: Up to 16MB
+- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - Chipset**: B650
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Technology**: 1
+- **Memory - Max. Capacity**: 1 (x4 slot)
+- **Memory - Socket**: - / 1 (M-Key)
+- **Graphics - Controller**: Dual Channel DDR5 5600MHz UDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB / up to 48GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Radeon Graphics
+- **TPM**: 1 (ONLY for console management)
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN 1~6: Intel I226LM / (LAN5/6 optional PSE LAN)
+- **Rear I/O - USB**: RJ-45 x 6
+- **Rear I/O - Audio**: TPM 2.0
+- **Rear I/O - Serial**: 600 MB/S
+- **Rear I/O - PS/2**: 4
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - VGA**: (Rear) 6 x USB 3.2 Gen 2 / (internal) 1 x USB Type-A & 2 x USB 3.2 Gen1
+- **Internal Connector - USB**: 4 (2 x RS-232 & 2 x RS-232/422/485)
+- **Internal Connector - eMMC/UFS**: 6
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-522 A2
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: AMD Ryzen™ 5000 series
+- **Processor System - Socket**: AM4
+- **Processor System - Max. Speed**: Up to 3.9 Ghz
+- **Processor System - TDP**: 105W/ 65W
+- **Processor System - L3 Cache**: Up to 64MB
+- **Processor System - Chipset**: X570
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Technology**: 2
+- **Memory - Socket**: - / 2 (M-Key & E-Key)
+- **Graphics - Controller**: Dual Channel DDR4 2666MHz UDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Radeon Graphics (APU only)
+- **Graphics - Multiple Display**: Shared system memory
+- **Ethernet - Interface**: 1
+- **TPM**: 1
+- **SATA - Max Data Transfer Rate**: 1 / -
+- **SATA - eSATA/mSATA**: VGA+DP+HDMI / (with CPU 5600G/5700G only)
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN 1/2: Intel® I226LM / LAN 3/4: RTL8119i
+- **Rear I/O - USB**: RJ-45 x 4
+- **Rear I/O - Audio**: TPM 2.0
+- **Rear I/O - Serial**: 600 MB/S
+- **Rear I/O - PS/2**: 4
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - LVDS/eDP**: 1
+- **Internal Connector - VGA**: 8 x USB 3.2 Gen 2 / 3 x USB 2.0
+- **Internal Connector - USB**: 6 (4 x RS-232; 2 x RS-232/422/485)
+- **Internal Connector - eMMC/UFS**: 4
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-593
+- **Mini-ITX**: DVT
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: AMD EPYC™ 7003 series
+- **Processor System - Socket**: SP6
+- **Processor System - Max. Speed**: Up to 3.1 Ghz
+- **Processor System - TDP**: 200W/180W / 160W/125W / 100W
+- **Processor System - L3 Cache**: Up to 128MB
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 4
+- **Memory - Socket**: - /2 x M-key
+- **Graphics - Controller**: Six Channel DDR5 up to 4800 MHz RDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 576GB / up to 96GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 6 x 288-pin DIMM
+- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
+- **Rear I/O - Ethernet**: LAN1~2: 2.5GbE Intel i226-LM  / LAN3~4: 10GbE Intel X710-AT2
+- **Rear I/O - USB**: RJ-45 x 4
+- **Rear I/O - Audio**: TPM 2.0
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - VGA**: 5 x USB 3.2 Gen 1
+- **Internal Connector - USB**: 1 x RS-232
+- **Internal Connector - eMMC/UFS**: 4
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class A
+
+### AIMB-592
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: AMD EPYC™ 7003 series
+- **Processor System - Socket**: SP3
+- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - TDP**: 155W/225W
+- **Processor System - L3 Cache**: Up to 256MB
+- **Processor System - BIOS**: AMI BIOS 256 Mbit SPI
+- **Expansion Slot - Mini PCIe**: 4
+- **Memory - Socket**: - /1 x M-key
+- **Graphics - Controller**: Six Channel DDR4 up to 3200 MHz RDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 768GB / up to 128GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 6 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: BMC  (AST2500/AST2510)
+- **Ethernet - Interface**: 1
+- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
+- **Rear I/O - Ethernet**: LAN1~2: 2.5GbE Intel i226-LM / LAN3~4: 10GbE Intel X550 / LAN5: BMC LAN
+- **Rear I/O - USB**: RJ45 x5 (592SF) / RJ45 x2 (592SL)
+- **Rear I/O - Audio**: TPM2.0
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 8
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - LVDS/eDP**: 1
+- **Internal Connector - VGA**: 5 x USB 3.2 Gen 1
+- **Internal Connector - USB**: 1 x RS-232
+- **Internal Connector - eMMC/UFS**: 5
+- **Certification**: 8-bit GPIO
+- **Certification**: ATX input
+- **Certification**: CE/FCC Class B
+
+### AIMB-589
+- **Mini-ITX**: DVT
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: Intel® Core™ Ultra Series 2
+- **Processor System - Socket**: LGA1851
+- **Processor System - Max. Speed**: Up to 5.6 Ghz
+- **Processor System - TDP**: 65W/35W
+- **Processor System - L3 Cache**: Up to 30MB
+- **Processor System - Chipset**: Intel® W880/Q870
+- **Processor System - BIOS**: AMI EFI 512Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 2
+- **Memory - Technology**: 2
+- **Memory - Socket**: - /2 x M-key
+- **Graphics - Controller**: Dual Channel DDR5 up to 5600 MT/s
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB/ up to 48GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Intel® Xe LPG
+- **TPM**: 1
+- **SATA - Max Data Transfer Rate**: 2 / 1
+- **SATA - Channel**: DP + HDMI, DP + DP, DP + eDP, HDMI + eDP
+- **SATA - eSATA/mSATA**: DP + DP + HDMI, DP + DP + eDP, / DP + HDMI + eDP
+- **Rear I/O - VGA/DVI/HDMI/DP**: DP + DP + HDMI + Edp
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN 1: Intel I226LM / LAN 2: Intel I226V / LAN 3~4: Intel I210AT
+- **Rear I/O - USB**: RJ45 x4 (589WF) / RJ45 x2 (589QM)
+- **Rear I/O - Audio**: TPM 2.0
+- **Rear I/O - Serial**: 600 MB/S
+- **Rear I/O - PS/2**: 8
+- **Rear I/O - DC Jack**: -/-
+- **Internal Connector - VGA**: AIMB-589WF: / 1 x USB4 Gen 3×2 40Gbps Type-C / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0 / AIMB-589QM: / 6 x USB3.2 Gen2 / 2 x USB3.2 Gen1 / 4 x USB2.0
+- **Internal Connector - USB**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
+- **Internal Connector - eMMC/UFS**: 4
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-588 B1
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: Core Series 2 & 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 4.3 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® R680E/Q670E/H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 (R optional)
+- **Memory - Technology**: 2
+- **Memory - Socket**: 1 x M-key
+- **Graphics - Controller**: Dual Channel DDR5 up to 4400 MT/s
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 192GB/ up to 48GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Intel® UHD Graphics
+- **TPM**: 1
+- **SATA - Max Data Transfer Rate**: 1 / 1
+- **SATA - Channel**: DP + HDMI, DP + DP, DP / + eDP, HDMI + eDP
+- **SATA - eSATA/mSATA**: DP + DP + HDMI, DP + DP / + eDP, / DP + HDMI + eDP
+- **Rear I/O - VGA/DVI/HDMI/DP**: DP + DP + HDMI + eDP / (R/Q sku)
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN1: Intel® I219LM / LAN2: Intel® I226LM / LAN3: Intel® I226LM / LAN4: Intel® I226LM
+- **Rear I/O - USB**: RJ45 x2 (588QM) / RJ45 x4 (588RF) / RJ45 x1 (588HL)
+- **Rear I/O - Audio**: TPM2.0
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 8
+- **Rear I/O - DC Jack**: - / 1 (M-key)
+- **Internal Connector - VGA**: AIMB-588QM: 4 USB 3.2 Gen2 type A; 1 USB 3.2 Gen1 type A; 1 USB3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588RF: 5 USB 3.2 Gen2 type A; 1 USB 3.2 Gen2 Type C; 4 USB 2.0 type A / AIMB-588HL: 2 USB 3.2 Gen2 type A; 4 USB 2.0
+- **Internal Connector - USB**: 6(5 x RS-232, 1 x RS-232/422/485 with auto flow control)
+- **Internal Connector - eMMC/UFS**: Up to 4 (1 x 1GbE, 3 x 2.5GbE)
+- **Power Input**: Mic-in/ Line-out
+- **Certification**: 8-bit GPIO
+- **Certification**: ATX input
+- **Certification**: CE/FCC Class B
+
+### AIMB-587
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 10th Gen Intel® Xeon®/ Core™ Desktop
+- **Processor System - Socket**: LGA1200
+- **Processor System - Max. Speed**: up to 3.8 Ghz
+- **Processor System - TDP**: 95W/ 80W/ 65W/ 58W/ 35W
+- **Processor System - L3 Cache**: up to 20MB
+- **Processor System - Chipset**: Q470E/ W480E/ H420
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Expansion Slot - PCIe**: 1 (F/WG2/QG2 option)
+- **Memory - Technology**: 1
+- **Memory - Max. Capacity**: 1
+- **Memory - Socket**: - / 1(M-Key for QG2/F/ WG2)
+- **Graphics - Controller**: Dual Channel DDR4 2400/2666/2933 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288-pin DIMM (QG2/F/ WG2), / 2 x 288-pin DIMM (L)
+- **Graphics - Type-C Alt.**: Intel® HD Graphics
+- **Graphics - Multiple Display**: Shared system memory up to 1GB
+- **Ethernet - Interface**: 1 (WG2/QG2/L option)
+- **SATA - Max Data Transfer Rate**: 2/1 (WG2/L option)
+- **SATA - Channel**: DP++ + VGA, DP++ + DP++ DP++ + eDP, VGA + eDP
+- **SATA - eSATA/mSATA**: DP++ + DP++ + VGA, DP++ + DP++ + eDP, DP++ + VGA + eDP
+- **Rear I/O - Type-C Alt.**: 10/100/1000/10GbE Mbps
+- **Rear I/O - Ethernet**: LAN1: Intel® I219LM / LAN2: Intel® I210 / LAN3/4: X550-AT2
+- **Rear I/O - USB**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2) / RJ 45 x 4 (F)
+- **Rear I/O - Audio**: Optional
+- **Rear I/O - Serial**: 600 MB/S
+- **Rear I/O - PS/2**: 6 -QG2 SKU; 8 - WG2/F SKU (SW RAID)
+- **Rear I/O - DC Jack**: - / 1 (M-Key)
+- **Internal Connector - LVDS/eDP**: 1 (QG2/WG2/L)
+- **Internal Connector - VGA**: 6 x USB2.0 / 6 x USB3.2 Gen1 / 4 x USB3.2 Gen2
+- **Internal Connector - USB**: F/QG2 SKU: 6 (5 x RS-232, 1 x RS-232/422/485) / WG2/L SKU: 2 (1 x RS-232, 1 x RS-232/422/485)
+- **Internal Connector - SATA**: 1 (on board)
+- **Internal Connector - eMMC/UFS**: Up to 4 (2 x 1GbE, 2 x 10GbE)
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 16-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 8-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-586
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 8th/9th Gen Intel® Xeon®/ Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - TDP**: 80W/ 71W/ 65W/ 35W
+- **Processor System - L3 Cache**: Up to 16MB
+- **Processor System - Chipset**: Intel® Q370/ C246/H310
+- **Processor System - BIOS**: AMI EFI 256Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1 (QG2/L: x16 link, WG2: x8 link)
+- **Expansion Slot - PCIe**: 1 (WG2 only)
+- **Memory - Technology**: 1
+- **Memory - Max. Capacity**: 1 (QG2/WG2 only)
+- **Memory - Socket**: -/ 2 (M-Key & E-Key, QG2/WG2 only)
+- **Graphics - Controller**: Dual Channel DDR4 2400/2666 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 128GB / up to 32GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 4 x 288 pin U DIMM (QG2/WG2) / 2 x 288 pin U DIMM (L)
+- **Graphics - Type-C Alt.**: Intel® HD Graphics
+- **Graphics - Multiple Display**: Shared system memory up to 1GB
+- **TPM**: 1 (QG2/WG2 for optional HDMI 2.0a)
+- **SATA - Max Data Transfer Rate**: 2 / 1 (L: eDP is option)
+- **SATA - Channel**: DP++ + HDMI, DP++ + DP++, DP++ + eDP/LVDS, HDMI + eDP/LVDS
+- **SATA - eSATA/mSATA**: DP++ + DP++ + HDMI, DP++ + DP++ + eDP/LVDS, DP++ + HDMI + eDP/LVDS
+- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
+- **Rear I/O - Ethernet**: LAN1: Intel® I219LM LAN2: Intel® I220 / LAN3/4: RTL8111H
+- **Rear I/O - USB**: RJ 45 x 2 (Max up to 4 ports via BOM option on QG2/WG2)
+- **Rear I/O - Audio**: Optional
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 6 (QG2); 8 (WG2), 1 colay with M.2 M key; 4 (L)
+- **Rear I/O - DC Jack**: - / 1 M-Key, 1 E-Key
+- **Internal Connector - VGA**: 4 x USB3.1, 2 x USB3.0 (QG2/WG2 SKU) / 4 x USB3.0 (L SKU) / 6 x USB2.0 ( all SKU has option with added 2 x USB2.0)
+- **Internal Connector - USB**: 5 (4 x RS-232, 1 x RS-232/422/485 with auto flow control supported on QG2/WG2) / 1 (1 x RS-232/422/485with auto flow control supported on L )
+- **Internal Connector - SATA**: 1 (on board)
+- **Internal Connector - eMMC/UFS**: 4 (2 optional)
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 16-bit
+- **Certification**: ATX or 12V DC-in Internal: ATX 24-pin+4-pin(12V) or / 8-pin(12V)
+- **Certification**: CE/FCC Class B
+
+### AIMB-585 SV
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 6th/7th Gen Intel® Xeon®/ Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.8 Ghz
+- **Processor System - TDP**: 80W/ 65W/ 51W/ 35W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - Chipset**: C236
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Technology**: 1(L SKU: 0)
+- **Memory - Socket**: 1/-
+- **Graphics - Controller**: Dual Channel DDR4 2133 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB/ up to 16GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin UDIMM (can up to 4 DIMM)
+- **Graphics - Type-C Alt.**: Intel® HD Graphics
+- **Graphics - Multiple Display**: Shared system memory up to 1GB
+- **Ethernet - Interface**: 1 (optional)
+- **Ethernet - Connector**: 1
+- **TPM**: 1 (QG2/WG2 for optional HDMI 2.0a)
+- **SATA - Max Data Transfer Rate**: support max resolution / 1 (option)
+- **SATA - Channel**: DP++ + HDMI, DP++ + DVI-D, DP++ + eDP/ VGA, HDMI + DVI-D, HDMI + eDP/ VGA, eDP, VGA + DVI-D
+- **SATA - eSATA/mSATA**: eDP/ VGA + DP++ + HDMI, eDP/ VGA + HDMI + DVI-D, DP++ + / eDP/ VGA + DVI-D, DVI-D + DP++ + HDMI
+- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
+- **Rear I/O - Ethernet**: LAN1: Intel® I219LM LAN2: Intel® I210AT
+- **Rear I/O - USB**: RJ-45 x2
+- **Rear I/O - Audio**: Optional
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 8
+- **Rear I/O - DC Jack**: 1 / -
+- **Internal Connector - LVDS/eDP**: 1 (on board, option)
+- **Internal Connector - VGA**: 10 x USB3.0 (QG2/WG2 optional with added 2 x USB3.0) / 2 x USB2.0 (L default has 4 x USB2.0)
+- **Internal Connector - USB**: 2 (2 x RS-232, 1 x RS-422/485 BOM change)
+- **Internal Connector - SATA**: 1 (on board)
+- **Internal Connector - eMMC/UFS**: 2
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 16-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-508
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 14th/13th/12th Gen Intel® Core™ Desktop
+- **Processor System - Socket**: LGA1700
+- **Processor System - Max. Speed**: P-core up to 5.8 GHz / E-core up to 5.5 GHz
+- **Processor System - TDP**: 65W/60W/46W/35W
+- **Processor System - L3 Cache**: Up to 36MB
+- **Processor System - Chipset**: Intel® H610E
+- **Processor System - BIOS**: AMI EFI 256Mbit SPI
+- **Expansion Slot - M.2**: 2
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Technology**: 1
+- **Memory - Socket**: 1 x M-key
+- **Graphics - Controller**: Dual Channel DDR4 3200 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB/ up to 32GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Intel® UHD Graphics
+- **Graphics - Multiple Display**: 1/-/1/1
+- **Ethernet - Interface**: 1
+- **TPM**: 1
+- **SATA - Max Data Transfer Rate**: 1 / 1
+- **SATA - Channel**: DP +VGA, DP+eDP, DP +HDMI, HDMI + eDP, HDMI + VGA, eDP+VGA
+- **SATA - eSATA/mSATA**: eDP+HDMI+DP, eDP+VGA+DP, HDMI+DP+VGA, HDMI+eDP+VGA
+- **Rear I/O - Type-C Alt.**: 10/100/1000/2500 Mbps
+- **Rear I/O - Ethernet**: LAN1: Intel® I219V / LAN2: Intel® I226V
+- **Rear I/O - USB**: RJ-45 x 2
+- **Rear I/O - Audio**: Optional
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 4
+- **Rear I/O - DC Jack**: - / 1 (M-key)
+- **Internal Connector - LVDS/eDP**: 1
+- **Internal Connector - VGA**: 8 x USB3.2 Gen1 / 4 x USB2.0
+- **Internal Connector - USB**: 9 (AIMB-508HF); 4 (AIMB-508HL)
+- **Internal Connector - eMMC/UFS**: 2 (1 x 1GbE, 1 x 2.5GbE)
+- **Power Input**: Mic-in, Line-out, Line-in
+- **Certification**: 8-bit GPIO
+- **Certification**: ATX input
+- **Certification**: CE/FCC Class B
+
+### AIMB-506 A3
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 8th/9th Gen Intel® Xeon®/ Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.7 Ghz
+- **Processor System - TDP**: 65W/ 58W/ 35W
+- **Processor System - L3 Cache**: Up to 12MB
+- **Processor System - Chipset**: Intel® H310
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 2 (L SKU: 0)
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Max. Capacity**: 1
+- **Memory - Socket**: -/ 1 (B-Key, L SKU:0)
+- **Graphics - Controller**: Dual Channel DDR4 2666 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 64GB / up to 32GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Intel® HD Graphics
+- **Graphics - Multiple Display**: Shared system memory up to 1GB
+- **Ethernet - Interface**: 1
+- **Ethernet - Controller**: Dual Channel 48-bit LVDS (optional)
+- **Ethernet - Connector**: 1
+- **SATA - Max Data Transfer Rate**: 1/1 ( G2/ L SKU without eDP)
+- **SATA - Channel**: DP+ DVI-D, DP+VGA, DVI- D+VGA, DP+eDP(LVDS), DVI- D+eDP(LVDS), VGA+eDP(LVDS)
+- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
+- **Rear I/O - Ethernet**: LAN1: RTL8111K / LAN2:  RTL8111K
+- **Rear I/O - USB**: RJ-45 x2
+- **Rear I/O - Audio**: TPM2.0
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 3
+- **Rear I/O - DC Jack**: - /1 (B-Key, F, G2 SKU)
+- **Internal Connector - LVDS/eDP**: 1
+- **Internal Connector - VGA**: F SKU: 20 (8 USB 3.0 + 12 / USB 2.0) / G2 SKU: 12 (4 USB 3.0 + 8 / USB 2.0) / L SKU: 8 (4 USB 3.0 + 4 / USB 2.0)
+- **Internal Connector - USB**: F SKU: 14 (12 x RS-232; / 2 x RS-232/422/485) / G2 SKU: 10 (8 x RS-232; / 2 x RS-232/422/485) / L SKU: 2 (2 x RS-232)
+- **Internal Connector - Parallel**: 1 (L SKU:0)
+- **Internal Connector - SATA**: 1 (on board)
+- **Internal Connector - eMMC/UFS**: 2
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 16-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Certification**: CE/FCC Class B
+
+### AIMB-505 A3
+- **Mini-ITX**: EOL
+- **Form Factor**: Micro-ATX
+- **Dimension (mm)**: 244 x 244
+- **Processor System - CPU**: 6th/7th Gen Intel® Xeon®/ Core™ Desktop
+- **Processor System - Socket**: LGA1151
+- **Processor System - Max. Speed**: up to 3.9 Ghz
+- **Processor System - TDP**: 65W/ 51W/ 35W
+- **Processor System - L3 Cache**: Up to 8MB
+- **Processor System - Chipset**: Intel® H110
+- **Processor System - BIOS**: AMI EFI 128Mbit, SPI
+- **Expansion Slot - M.2**: 1
+- **Expansion Slot - Mini PCIe**: 1
+- **Memory - Max. Capacity**: 2
+- **Memory - Socket**: 1/-
+- **Graphics - Controller**: Dual Channel DDR4 2133 MHz SDRAM
+- **Graphics - VGA/DVI-D/HDMI/DP++**: 32GB/ up to 16 GB per DIMM
+- **Graphics - Dual Channel / 24-bit LVDS/eDP**: 2 x 288-pin DIMM
+- **Graphics - Type-C Alt.**: Intel® HD Graphics
+- **Graphics - Multiple Display**: Shared system memory up to 1GB
+- **Ethernet - Interface**: 1
+- **Ethernet - Controller**: Dual Channel 48-bit LVDS (optional)
+- **Ethernet - Connector**: 1
+- **SATA - Max Data Transfer Rate**: 1 / 1
+- **SATA - Channel**: VGA + DVI, VGA + DP, VGA + eDP, DVI / + DP, DVI + eDP, DP + eDP
+- **Rear I/O - Type-C Alt.**: 10/100/1000 Mbps
+- **Rear I/O - Ethernet**: LAN1: RTL8111K / LAN2:  RTL8111K
+- **Rear I/O - USB**: RJ-45 x2
+- **Rear I/O - Audio**: Optional
+- **Rear I/O - Serial**: 600 MB/s
+- **Rear I/O - PS/2**: 3
+- **Rear I/O - DC Jack**: 1 / -
+- **Internal Connector - LVDS/eDP**: 1
+- **Internal Connector - VGA**: 8 x USB 3.0 / 6 x USB 2.0
+- **Internal Connector - USB**: 9 (7 x RS-232, 2 x RS-232/422/485)
+- **Internal Connector - SATA**: 1 (on board)
+- **Internal Connector - eMMC/UFS**: 2
+- **Power Input**: Mic-in, Line-out
+- **Certification**: 8-bit
+- **Certification**: ATX / Internal: ATX 24-pin + 4-pin
+- **Certification**: CE/FCC Class B
+
+
+## ESBC Selection Guide (ES)
+
+### MIO-4370
+- **ESBC Product Selection Guide**: Howard
+- **Form-Factor**: 4" EPIC SBC
+- **Platform - CPU**: i9-14900T/i9-13900TE/i9-12900TE/i7-14700T/i7-13700TE/i7-12700TE/i5-14500T/i5-13500TE/i5-12500TE/i3-14100T/i3-13100TE/i3-12100TE
+- **Platform - # of Cores**: 4 (4P+0E) ~ 24 (8P+16E)
+- **Platform - # of Threads**: 8~32
+- **Platform - Max. Turbo Frequency**: 4.0GHz ~ 5.5GHz
+- **Platform - Base Frequency**: 1.0GHz ~ 2.1GHz
+- **Platform - Last Level Cache (LLC)**: 12MB ~ 36MB
+- **Platform - CPU TDP (Watt)**: 35W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR5 4800MT/s
+- **Memory - Max. Capacity**: 32GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Memory - ECC Support**: Support by PCH SKU
+- **Graphics - Chipset**: Integrated GFx
+- **Graphics - Controller**: Intel® UHD Graphics 770/730
+- **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL2.1
+- **Graphics**: eDP1.4b up to / 5120 x3200 x24bpp @60Hz
+- **Graphics - HDMI1**: HDMI1.2, 1920 x 1200 x24bpp @60Hz
+- **Graphics - HDMI2**: HDMI1.2, 1920 x 1200 x24bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i226
+- **I/O**: i226
+- **I/O**: 4 (10 Gbps) with PCH R680E
+- **I/O**: 2 (Internal)
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O**: 1x CANBus 2.0
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIex1, USB2.0)
+- **Expansion - M.2 B-Key 3042**: *Opt. to M.2 B-Key 3042 (USB2.0) with Nano SIM
+- **Expansion - M.2 M-Key 2280**: 2 (PCIe Gen.4x4) with PCH R680E
+- **Others - TPM**: TPM2.0 or fTPM
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2p 180D, Optional 90D
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 28.6W@12V  / (i9-12900TE)
+- **Power - Power Consumption (Full Load)**: 135.2W@12V  / (i9-12900TE)
+- **Thermal - Fan or Fanless**: Active Cooler
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5377/MIO-5377R
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i7-1370PE/i7-1370PRE/i7-1365UE/i7-1365URE/i7-1270PE/i7-1265UE/i5-1345UE/i5-1245UE/i3-1315UE/i3-1215UE/U300E
+- **Platform - # of Cores**: 5 (1P+4E) ~ 14 (6P+8E)
+- **Platform - # of Threads**: 6~20
+- **Platform - Max. Turbo Frequency**: 4.3GHz ~ 4.8GHz
+- **Platform - Base Frequency**: 1.0GHz ~ 1.9GHz
+- **Platform - Last Level Cache (LLC)**: 8MB ~ 24MB
+- **Platform - CPU TDP (Watt)**: 15W/ 28W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR5 4800MT/s
+- **Memory - Max. Capacity**: 64GB
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Memory - ECC Support**: Support by CPU SKU
+- **Graphics - Chipset**: Integrated GFx
+- **Graphics - Controller**: Intel® Iris® Xe Graphics/ Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
+- **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 4
+- **I/O - Ethernet**: i219
+- **I/O**: i226
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O - USB**: 1x USB 4 (20 ~ 40 Gbps, USB 3.2, w/Display & PCIe) + 1x USB 3.2 (10 Gbps w/DP Alt. Mode)
+- **I/O**: 4 (external, 10 Gbps)
+- **I/O**: 2 (Internal)
+- **I/O - UART**: 2
+- **I/O**: 2 (4-wire)
+- **I/O - Serial Bus**: 3
+- **I/O**: Opt. to SMbus
+- **I/O**: 2x CANBus 2.0
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: 1 (PCIe x1, SATA, USB 2.0) w/Nano SIM
+- **Expansion - M.2 B-Key 3052**: *Opt. to 3052
+- **Expansion - M.2 M-Key 2280**: 1 (PCIe Gen.4x4)
+- **Others - TPM**: TPM2.0
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12~24V
+- **Power - Connector**: ATX 2x2p 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 23.4W@12V / 24.3W@24V / (i7-1370PE)
+- **Power - Power Consumption (Full Load)**: 46.7W @12V / 48.5W @24V / (i7-1370PE)
+- **Thermal - Fan or Fanless**: Active/ Passive
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5376
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: AMD R2314  / (*R2514 by request)
+- **Platform - # of Cores**: 4
+- **Platform - # of Threads**: 4
+- **Platform - Max. Turbo Frequency**: 3.5GHz
+- **Platform - Base Frequency**: 2.1GHz
+- **Platform - CPU TDP (Watt)**: 15W (cTDP: 12W/25W)
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR4-2667MHz
+- **Memory - Max. Capacity**: 32GB
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Graphics - Chipset**: AMD Radeon Graphics
+- **Graphics - Controller**: AMD Radeon Graphics
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
+- **Graphics - DisplayPort1**: DP1.4a/ DP++,  / up to 4096 x2304 x36bpp @60Hz or 4150 x3200 x24bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i226
+- **I/O**: i226
+- **I/O**: i226
+- **I/O**: *2x LAN optional support PSE with MIOe-PSE
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2(external, 10Gbps)
+- **I/O**: 2 (internal, 5Gbps)
+- **I/O**: 2 (internal)
+- **I/O - UART**: 2
+- **I/O**: 2 (4-wire)
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O**: 1x CANBus 2.0
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: 1 (USB3.2/2.0, PCIe) w/Nano SIM
+- **Expansion - M.2 B-Key 3052**: *Opt. to 3052
+- **Expansion - M.2 M-Key 2280**: 1 (PCIe Gen.3x4, SATA)
+- **Others - TPM**: TPM2.0
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V~24V
+- **Power - Connector**: 2p Pheonix connector
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 16.95W (12V) / 18.11W (24V)
+- **Power - Power Consumption (Full Load)**: 29.59W (12V)  / 30.42W (24V)
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5375
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i3-1115G4E/ i5-1145G7E/ i7-1185G7E/ i7-1185GRE / (*Celeron 6305E by request)
+- **Platform - # of Cores**: 2 ~ 4
+- **Platform - # of Threads**: 2 ~ 8
+- **Platform - Max. Turbo Frequency**: 3.90GHz ~ 4.40GHz
+- **Platform - Base Frequency**: 1.50GHz ~ 3.0GHz
+- **Platform - Last Level Cache (LLC)**: 4MB ~ 12MB
+- **Platform - CPU TDP (Watt)**: 15W~28W (cTDP: 12~28W)
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR4-3200MHz
+- **Memory - Max. Capacity**: 64GB
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Graphics - Chipset**: Integrated GFx
+- **Graphics - Controller**: Intel® Iris® Xe Graphics/ Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics**: Opt. eDP1.4, / up to 4096 x2304 x36bpp @60Hz or 5120 x3200 x24bpp @24Hz
+- **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
+- **Graphics - DisplayPort1**: HDMI2.0,  / 4096 x 2304@60Hz, 24bpp
+- **Graphics - # of Display Pipe (Multi-Display)**: 4
+- **I/O - Ethernet**: i219LM
+- **I/O**: i210
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O - USB**: 1 x USB3.2 Gen. 2x2 20Gbps, support DP1.4a via Alt. Mode
+- **I/O**: 4 (external, 10Gbps)
+- **I/O**: 2 (Internal)
+- **I/O - UART**: 2
+- **I/O**: 2 (4-wire)
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O**: 1x CANBus 2.0
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: 1 (USB 2.0)  / w/Nano SIM
+- **Expansion - M.2 M-Key 2280**: 1 (PCIe Gen.4x4 ; *optional SATA)
+- **Expansion - MIOe**: Support
+- **Others - TPM**: TPM2.0
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V~24V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 15.1W (12V) / (i7-1185G7E @28W)
+- **Power - Power Consumption (Full Load)**: 97.86W (12V) / (i7-1185G7E @28W)
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5354
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: x7835RE/x7433RE/ / x7211RE/i3-N305/N97
+- **Platform - # of Cores**: 2 ~ 8
+- **Platform - # of Threads**: 2 ~ 8
+- **Platform - Max. Turbo Frequency**: 3.2GHz ~ 3.8GHz
+- **Platform - Base Frequency**: 1.0GHz ~ 2.0GHz
+- **Platform - Last Level Cache (LLC)**: 6MB
+- **Platform - CPU TDP (Watt)**: 6W ~ 15W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR5 4800MT/s
+- **Memory - Max. Capacity**: 16GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Memory - ECC Support**: Yes (IBECC)
+- **Graphics - Chipset**: Integrated GFx
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
+- **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i226
+- **I/O**: i210
+- **I/O**: *LAN1 optional support PSE with MIOe-PSE
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2(external, 10Gbps)
+- **I/O**: 2 (internal, 5Gbps)
+- **I/O**: 2 (external)
+- **I/O - UART**: 2
+- **I/O**: 4
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: *Opt. to 3042
+- **Expansion - M.2 B-Key 3052**: 1 (USB 3.0 *Opt to PCIe x1 or PCIe x2, USB 2.0) w/Nano SIM
+- **Expansion - M.2 B-Key 2280**: 1 (PCIe x1 or SATA)
+- **Others - TPM**: TPM2.0
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12~24V
+- **Power - Connector**: ATX 2x2p 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: TBC
+- **Power - Power Consumption (Full Load)**: TBC
+- **Thermal - Fan or Fanless**: Active/ Passive
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5154
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i3-N305/N97/N50
+- **Platform - # of Cores**: 2 ~ 8
+- **Platform - # of Threads**: 2 ~ 8
+- **Platform - Max. Turbo Frequency**: 3.4GHz ~ 3.8GHz
+- **Platform - Last Level Cache (LLC)**: 6MB
+- **Platform - CPU TDP (Watt)**: 6W ~ 15W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR5 4800MT/s
+- **Memory - Max. Capacity**: 16GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Memory - ECC Support**: Yes (IBECC)
+- **Graphics - Chipset**: Integrated GFx
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - HDMI1**: HDMI 2.0b, up to 4096 x2160 x24bpp @60Hz
+- **Graphics - DisplayPort1**: DP1.4a,  / up to 4096 x2160 x36bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: Realtek RTL8111K
+- **I/O**: Realtek RTL8111K
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2(external, 10Gbps)
+- **I/O**: 2 (internal, 5Gbps)
+- **I/O**: 2 (external)
+- **I/O - UART**: 2
+- **I/O**: 2 (4-wire)
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: *Opt. to 3042
+- **Expansion - M.2 B-Key 3052**: 1 (USB 3.0 *Opt. to PCIe x1, USB 2.0) w/Nano SIM
+- **Expansion - M.2 B-Key 2280**: 1 (PCIe x1 or SATA)
+- **Others - TPM**: fTPM  / (*Optional discrete TPM)
+- **Others - Fan**: 1 x SMART Fan, 4-wire
+- **Others - WatchDog Timer**: Support
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2p 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 9.93W (i3-N305)
+- **Power - Power Consumption (Full Load)**: 30.57W i3-N305)
+- **Thermal - Fan or Fanless**: Passive (*Opt; Active)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5152
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: N6210/J6412/x6425E
+- **Platform - # of Cores**: 2 ~ 4
+- **Platform - # of Threads**: 2 ~ 4
+- **Platform - Max. Turbo Frequency**: 2.6GHz ~ 3.0GHz
+- **Platform - Base Frequency**: 1.2GHz ~ 2.0GHz
+- **Platform - Last Level Cache (LLC)**: 1.5 MB L2 Cache
+- **Platform - CPU TDP (Watt)**: 6.5W ~ 12W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR4-3200MHz
+- **Memory - Max. Capacity**: 32GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Intel Gen11 Graphics Engines
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL1.2
+- **Graphics - LFP**: Dual Channel 18/24-bit, up to 1920 x 1200
+- **Graphics - HDMI1**: HDMI 2.0, 4096 x 2160 x 24bpp @60Hz
+- **Graphics - DisplayPort1**: DP1.4a,  / 4096 x 2160 x 36bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: RTL8111H
+- **I/O**: RTL8111H
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 4 (external, 10 Gbps)
+- **I/O**: 2 (Internal)
+- **I/O - UART**: 2
+- **I/O**: 4
+- **I/O - Serial Bus**: 1
+- **I/O**: Opt. to SMbus
+- **I/O - Audio**: Realtek ALC888S, Line-in/Line-out/MIC
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: 1 (PCIe, USB2.0)
+- **Expansion - M.2 B-Key 3042**: *Opt. to M.2 E-Key 3042 (PCIe x1, USB2.0) with Nano SIM
+- **Expansion - M.2 M-Key 2242**: 1 (SATA)
+- **Others - TPM**: TPM2.0
+- **Others - Fan**: 4-Wire Smart Fan
+- **Others - WatchDog Timer**: 1 ~ 255 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 7.13W (J6412)
+- **Power - Power Consumption (Full Load)**: 21.39W (J6412)
+- **Thermal - Fan or Fanless**: Fanless
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0~60C
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5393
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i5-8400H/i7-9850HL / i7-9850HE/ E-2276ME
+- **Platform - # of Cores**: 4 ~ 6
+- **Platform - # of Threads**: 8 ~ 12
+- **Platform - Max. Turbo Frequency**: 4.1 GHz ~ 4.5GHz
+- **Platform - Base Frequency**: 1.9 GHz ~ 2.8 GHz
+- **Platform - Last Level Cache (LLC)**: 8MB ~12MB
+- **Platform - CPU TDP (Watt)**: 25W~45W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR4-2400MHz
+- **Memory - Max. Capacity**: 32GB (64GB*)
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Memory - ECC Support**: Yes (E-2276ME Only)
+- **Graphics - Chipset**: Intel Gen.9LP
+- **Graphics - Controller**: Intel® UHD Graphics P630/630
+- **Graphics - 3D Accelerator**: DX3D 2015/11.2, OGL5.0, OCL2.1/2.0/1.2
+- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - HDMI1**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
+- **Graphics - DisplayPort1**: DP1.2 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - # of Display Pipe (Multi-Display)**: 3 (w/ MIOe)
+- **I/O - Ethernet**: Intel i219
+- **I/O**: Intel i210
+- **I/O - SATA**: 2
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 4 (10 Gbps)
+- **I/O**: 2 (Internal)
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: 1
+- **I/O**: 1
+- **I/O**: 1
+- **I/O - Audio**: Realtek ALC888S
+- **I/O - GPIO (DIO)**: 16-bit
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - M.2 B-Key 2280**: PCIe x2, SATA, USB2.0
+- **Expansion - M.2 M-Key 2280**: *Opt. to M.2 M-Key 2280 (PCIex4, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - TPM**: TPM2.0 (SLB9670XQ2.0 FW7.63/SPI)
+- **Others - Fan**: 4-Wire Smart Fan
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 11.55W
+- **Power - Power Consumption (Full Load)**: 44.55W/ 74.44W/ 95.38W/ 102.75W
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5391
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i3-7102E/ i5-7442EQ/ i7-7820EQ/ E3-1505MV6
+- **Platform - # of Cores**: 2 ~ 4
+- **Platform - # of Threads**: 4 ~ 8
+- **Platform - Max. Turbo Frequency**: 2.90GHz ~ 4.00GHz
+- **Platform - Base Frequency**: 2.10GHz ~ 3.00GHz
+- **Platform - Last Level Cache (LLC)**: 3MB~8MB
+- **Platform - CPU TDP (Watt)**: 25W~45W
+- **Platform - BIOS**: AMI UEFI 128Mb
+- **Memory - Technology**: DDR4-2400MHz
+- **Memory - Max. Capacity**: 32GB (64GB*)
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Memory - ECC Support**: Support
+- **Graphics - Chipset**: Intel Gen.9LP
+- **Graphics - Controller**: Intel® HD Graphics P630
+- **Graphics - 3D Accelerator**: DX3D 2015/11.2, OGL5.0, OCL2.1/2.0/1.2
+- **Graphics - VGA**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics - HDMI1**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
+- **Graphics - HDMI2**: HDMI1.4, 4096 x 2304@30Hz, 24bpp
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: Intel i219LM
+- **I/O**: Intel i210IT
+- **I/O - SATA**: 2
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 4 (5.0 Gb/s)
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O**: Optional 2 Ports to GPIO
+- **I/O - Serial Bus**: Option to SMBus, 100K/400K
+- **I/O**: 1
+- **I/O - Audio**: Realtek ALC888S
+- **I/O - GPIO (DIO)**: 16-bit
+- **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
+- **Expansion - M.2 E-Key 2230**: PCIe (x1/x2), USB2.0
+- **Expansion - mini-PCIe**: Option to mSATA (PCIex1, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - TPM**: TPM2.0 (SLB9665XQ2.0 FW5.62)
+- **Others - Fan**: 4-Wire Smart Fan
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: TBU
+- **Power - Power Consumption (Full Load)**: TBU
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5373
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i7-8665UE/i5-8365UE/i3-8145UE/Celeron 4305U*
+- **Platform - Max. Turbo Frequency**: 3.90GHz ~ 4.40GHz
+- **Platform - Base Frequency**: 1.60GHz ~ 2.20GHz
+- **Platform - Last Level Cache (LLC)**: 4MB~8MB
+- **Platform - CPU TDP (Watt)**: 15W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR4-2400MHz
+- **Memory - Max. Capacity**: 32GB (64GB*)
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Graphics - Chipset**: Intel Gen.9
+- **Graphics - Controller**: Intel® UHD Graphics 620
+- **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
+- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics**: Opt. eDP1.4 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - HDMI1**: HDMI1.4 / 4096 x 2160@24Hz, 24bpp
+- **Graphics - DisplayPort1**: DP1.2 / 3840 x 2160@60Hz, 30bpp / 4096 x 2304@60Hz, 24bpp
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i219
+- **I/O**: i210IT
+- **I/O - SATA**: 1, option 2 to NVMe
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 4 (10GT/s)
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O**: Optional 2 Ports to GPIO
+- **I/O - Serial Bus**: 1
+- **I/O**: 1
+- **I/O**: 1
+- **I/O - Audio**: Realtek ALC888S
+- **I/O - GPIO (DIO)**: 16-bit
+- **Storage - eMMC**: 32GB
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - M.2 B-Key 2280**: PCIe x2, SATA, USB2.0
+- **Expansion - M.2 M-Key 2280**: *Opt. to M.2 M-Key 2280 (PCIex4, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - TPM**: TPM2.0 (SLB9670XQ2.0FW7.63)
+- **Others - Fan**: 4-Wire Smart Fan
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12~24V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 6.61W@12V; 7.42W@24V
+- **Power - Power Consumption (Full Load)**: 30.10W@12V; 33.33W@24V
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5272
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: i7-7600U/ i5-6300U/ i3-6100U
+- **Platform - Max. Turbo Frequency**: 3.0GHz ~ 3.40GHz
+- **Platform - Base Frequency**: 2.30GHz ~ 2.80GHz
+- **Platform - Last Level Cache (LLC)**: 3MB~4MB
+- **Platform - CPU TDP (Watt)**: 15W
+- **Memory - Technology**: DDR3L-1600MHz
+- **Memory - Max. Capacity**: 16GB
+- **Memory - # of Channels**: 2
+- **Memory - # of Sockets**: 2
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 620
+- **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
+- **Graphics - VGA**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics - HDMI1**: HDMI1.4 / 4096 x 2160@24Hz, 24bpp
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i219
+- **I/O**: i210IT
+- **I/O - SATA**: 2
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2 (5.0 Gb/s)
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: Option to SMBus
+- **I/O**: 1
+- **I/O - Audio**: Realtek ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
+- **Expansion - mini-PCIe**: 1 x F/S (PCIex1, USB2.0), Opt. 2nd to mSATA
+- **Expansion - MIOe**: Support
+- **Others - TPM**: Option SLB9665XQ2.0 FW 5.00
+- **Others - Fan**: 3-wire Smart Fan
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 6.46W@12V
+- **Power - Power Consumption (Full Load)**: 22.03W@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5350
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: N4200/ N3350/ E3930/ E3940/ E3950
+- **Platform - # of Cores**: 4/ 2/ 4/ 4/ 2
+- **Platform - # of Threads**: 2 ~ 4
+- **Platform - Max. Turbo Frequency**: 2.5GHz/ 2.4GHz/ 2GHz/ 1.8GHz/ 1.8GHz
+- **Platform - Base Frequency**: 1.1GHz/ 1.1GHz/ 1.6GHz/ 1.6GHz/  1.3GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 2MB/ 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 6W/ 6W/ 12W/ 9.5W/ 6.5W
+- **Platform - BIOS**: AMI UEFI 64 Mb
+- **Memory - Technology**: DDR3L 1867MHz
+- **Memory - Max. Capacity**: 16GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel Gen9 graphic engine
+- **Graphics - 3D Accelerator**: Direct3D 2015, OpenGL4.5, OpenCL2.1
+- **Graphics - VGA**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. eDP1.4, 4096 x 2160@30Hz
+- **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
+- **Graphics - DisplayPort1**: Opt. DP1.2a 4096x2260@60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 3
+- **I/O - Ethernet**: i210AT
+- **I/O**: i210AT
+- **I/O - SATA**: 1, opt. 2
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2 (5.0 Gb/s)
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O**: 2
+- **I/O - Serial Bus**: Opt. with SMBus, 100K/400K
+- **I/O**: Support
+- **I/O - Audio**: Realtek ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S mSATA (SATA, USB2.0)
+- **Expansion - M.2 E-Key 2230**: PCIe, USB2.0
+- **Expansion - MIOe**: Support
+- **Others - TPM**: Opt. TPM2.0 (SLB9665TT2.0)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 0.4A@12V
+- **Power - Power Consumption (Full Load)**: 1.26A@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5251
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: J1900/ E3845/ E3825
+- **Platform - # of Cores**: 4/4/2
+- **Platform - # of Threads**: 4/4/2
+- **Platform - Max. Turbo Frequency**: 2.42GHz / -/ -
+- **Platform - Base Frequency**: 2.00GHz/ 1.9GHz/ 1.33GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 1MB
+- **Platform - CPU TDP (Watt)**: 10W/ 10W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1333/ 1066MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics for Z3700 Series
+- **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.2
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. 2560 x 1600 @ 60Hz
+- **Graphics - HDMI1**: HDMI1.4a 1920 x 1080 @ 60Hz
+- **Graphics - DisplayPort1**: Opt. to HDMI, up to 2560 x 1600 @ 60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210AT
+- **I/O**: i210AT
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 1
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O**: 2
+- **I/O - Serial Bus**: Opt. to SMBus
+- **I/O**: 1
+- **I/O - Audio**: ALC888
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0, SMBus)
+- **Expansion - MIOe**: Support
+- **Others - Fan**: Fan (12V)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 0.62A@12V
+- **Power - Power Consumption (Full Load)**: 1.16A@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-5850
+- **Form-Factor**: 3.5" MI/O-Compact SBC
+- **Platform - CPU**: J1900/ E3845/ E3825
+- **Platform - # of Cores**: 4/ 4/ 2
+- **Platform - # of Threads**: 4/4/2
+- **Platform - Max. Turbo Frequency**: 2.42GHz / -/ -
+- **Platform - Base Frequency**: 2.00GHz/ 1.9GHz/ 1.33GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 1MB
+- **Platform - CPU TDP (Watt)**: 10W/ 10W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1333/ 1066MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics for Z3700 Series
+- **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. 2560 x 1600 @ 60Hz
+- **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210AT
+- **I/O**: i210AT
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 1
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O**: 2
+- **I/O - Serial Bus**: Opt. to SMBus
+- **I/O**: 1
+- **I/O - Audio**: ALC888
+- **I/O - GPIO (DIO)**: 16-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
+- **Storage - eMMC**: On board 32GB / Opt. up to 64GB
+- **Expansion - M.2 E-Key 2230**: Opt to mini-PCIe (PCIex1, USB2.0)
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
+- **Others - Fan**: Fan (12V)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: Phoenix 1x2
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: Check test report (DS need update)
+- **Power - Power Consumption (Full Load)**: Check test report (DS need update)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### PCM-9366
+- **Form-Factor**: 3.5" Single Board Computers
+- **Platform - CPU**: N4200/ E3950/ N3350
+- **Platform - # of Cores**: 4/ 4/ 2
+- **Platform - # of Threads**: 4/4/2
+- **Platform - Max. Turbo Frequency**: 2.5GHz /2.0GHz /2.4GHz
+- **Platform - Base Frequency**: 1.1GHz/ 1.6GHz/ 1.1GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 6W/ 12W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1867MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 505
+- **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. eDP1.3, 3840 x 2160@60Hz
+- **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O**: i210IT
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O**: 2
+- **I/O - Serial Bus**: Option to SMBus
+- **I/O**: 1 (option with I2C)
+- **I/O**: 2
+- **I/O - Audio**: ALC888
+- **I/O - GPIO (DIO)**: 16-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0, SMBus)
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
+- **Others - TPM**: Optional (SLB9665XQ2.0 FW 5.00)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 9-36V
+- **Power - Connector**: Phoenix 1x2
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: Check test report (DS need update)
+- **Power - Power Consumption (Full Load)**: Check test report (DS need update)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0~60C
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### PCM-9310
+- **Form-Factor**: 3.5" Single Board Computers
+- **Platform - CPU**: N3160/ N3060 / X5-E8000
+- **Platform - # of Cores**: 4/ 2/ 4
+- **Platform - # of Threads**: 4/2/4
+- **Platform - Max. Turbo Frequency**: 2.24GHz /2.48GHz /2.00GHz
+- **Platform - Base Frequency**: 1.6GHz/ 1.6GHz/ 1.04GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 6W/ 6W/ 5W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1600
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 400
+- **Graphics - 3D Accelerator**: DX11.1, OGL4.2, OCL1.2
+- **Graphics - VGA**: 1920 x 1200
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
+- **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp@30Hz or 2560x1600x24bpp @30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: RTL8111
+- **I/O**: RTL8111
+- **I/O - SATA**: 1, opt. 2 to mSATA
+- **I/O**: Gen3 (6.0GT/s), opt. port with Gen2
+- **I/O**: 2 (5 Gb/s)
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O**: 2
+- **I/O - Serial Bus**: Option to SMBus (simulated)
+- **I/O**: 1
+- **I/O - Audio**: ALC892
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0)
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0), opt. 2nd to mSATA
+- **Others - TPM**: Optional TPM2.0 (SLB9665XQ2.0 FW5.00)
+- **Others - Fan**: Fan (12V)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT/ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 0.58A@12V
+- **Power - Power Consumption (Full Load)**: 1.03A@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0~60C
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### PCM-9365
+- **Form-Factor**: 3.5" Single Board Computers
+- **Platform - CPU**: N2930/ E3825
+- **Platform - # of Cores**: 4/ 2
+- **Platform - # of Threads**: 4/ 2
+- **Platform - Max. Turbo Frequency**: 2.16GHz / -
+- **Platform - Base Frequency**: 1.83GHz/ 1.33GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 1MB
+- **Platform - CPU TDP (Watt)**: 7.5W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1333/ DDR3L-1066
+- **Memory - Max. Capacity**: On board Up to 4GB
+- **Memory - # of Channels**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics Z3700 Series
+- **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2, OGLES2.0
+- **Graphics - VGA**: 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. eDP1.3, 2560x1440x24bpp@60Hz
+- **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp@30Hz or 2560x1600x24bpp @30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: RTL8111E
+- **I/O**: RTL8111E
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 1 (5 Gb/s)
+- **I/O**: 5
+- **I/O - UART**: 1
+- **I/O**: 3
+- **I/O - Serial Bus**: Option to SMBus (simulated)
+- **I/O**: 1 (IT8528)
+- **I/O - Audio**: ALC898
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0)
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
+- **Others - TPM**: Optional TPM2.0 (SLB9665XQ2.0 FW5.00)
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT/ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 180D, Optional 90D
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 0.51@12V
+- **Power - Power Consumption (Full Load)**: 0.75@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2364
+- **Form-Factor**: 2.5" Pico-ITX SBC
+- **Platform - CPU**: i3-N305/ N97/ x7221E
+- **Platform - # of Cores**: 2008-04-02
+- **Platform - # of Threads**: 2008-04-02
+- **Platform - Max. Turbo Frequency**: 3.8GHz / 3.6GHz /3.2GHz
+- **Platform - Base Frequency**: 1.8GHz / 2.0GHz /1.0GHz
+- **Platform - Last Level Cache (LLC)**: 6MB/ 6MB/ 6MB
+- **Platform - CPU TDP (Watt)**: 15W/ 12W/ 6W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: DDR5-4800
+- **Memory - Max. Capacity**: Up to 16GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL1.2
+- **Graphics - LFP**: 18/24-bit LVDS 1920 x 1080
+- **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i226LM
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: Share w/ SMBus
+- **I/O**: 1
+- **I/O - Audio**: ALC898
+- **I/O - GPIO (DIO)**: 8-bit
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - M.2 B-Key 3042**: SATAx1 or PCIex1, USB2.0x1, USB3.0x1
+- **Expansion - M.2 B-Key 3052**: Optional
+- **Others - TPM**: fTPM support by Intel® Platform Trust Technology / Discrete TPM2.0 (*optional)
+- **Others - Fan**: Smart Fan 0.3A@12V
+- **Others - WatchDog Timer**: 65536 Level,  0~65535 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: i3-N305: 55.30 W / N97: 43.50 W / x7221E: 24.84 W
+- **Power - Power Consumption (Full Load)**: i3-N305: 10.38 W / N97: 8.32 W / x7221E: 10.33 W
+- **Thermal - Fan or Fanless**: Active (Fan Base)/ Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2363
+- **Form-Factor**: 2.5" Pico-ITX SBC
+- **Platform - CPU**: x6425E/ x6413E/ x6211E
+- **Platform - # of Cores**: 4/ 2/ 2
+- **Platform - # of Threads**: 4/ 2/ 2
+- **Platform - Max. Turbo Frequency**: 3.0GHz / 3.0GHz /3.0GHz
+- **Platform - Base Frequency**: 2.0GHz/ 1.5GHz/ 1.3GHz
+- **Platform - Last Level Cache (LLC)**: 1.5MB/ 1.5MB/ 1.5MB
+- **Platform - CPU TDP (Watt)**: 12W/ 9W/ 6W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: LPDDR4x-3733
+- **Memory - Max. Capacity**: up to 8GB
+- **Memory - # of Channels**: 2002-02-02
+- **Memory - ECC Support**: Support
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® UHD Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.5, OCL1.2, Vulkan 1.1
+- **Graphics - LFP**: 18/24-bit LVDS
+- **Graphics - HDMI1**: 2160 x 3840 @ 30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O**: i210IT
+- **I/O**: 2
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: 1
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - eMMC**: 64GB
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - M.2 B-Key 3042**: SATA, USB2.0, opt to PCIe x1
+- **Others - TPM**: TPM2.0 (Infineon SLB 9670)
+- **Others - WatchDog Timer**: 1~255 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12~24V
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 9.35W (12V), 11.60 (24V)
+- **Power - Power Consumption (Full Load)**: 26.69W (12V), 28.7W (24V)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2375
+- **Form-Factor**: 2.5" Pico-ITX SBC
+- **Platform - CPU**: i7-1185G7E/ i7-1185GRE/ i5-1145G7E/ i3-1115G4E
+- **Platform - # of Cores**: 4/ 4/ 4/ 2
+- **Platform - # of Threads**: 8/ 8/ 8/ 4
+- **Platform - Max. Turbo Frequency**: 4.40GHz/ 4.40GHz/4.10GHz/ 3.90GHz
+- **Platform - Base Frequency**: 1.80GHz/ 1.80GHz/ 1.50GHz/ 2.20GHz
+- **Platform - Last Level Cache (LLC)**: 12MB/ 12MB/ 8MB/ 6MB
+- **Platform - CPU TDP (Watt)**: 15W/ 15W/ 15W/ 15W
+- **Platform - BIOS**: AMI UEFI 256Mb
+- **Memory - Technology**: LPDDR4x-4267
+- **Memory - Max. Capacity**: Onboard 16GB
+- **Memory - # of Channels**: 2
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® Iris® Xe Graphics
+- **Graphics - 3D Accelerator**: DX12, OGL4.0, OCL2.0
+- **Graphics**: eDP1.4 HBR3, up to 4096x2304x36bpp@60Hz; with DSC 7680x4320x30bpp@60 Hz
+- **Graphics - DisplayPort1**: x DP1.4 (DP++), up to 4096x2304x36bpp@60Hz; with DSC 7680x4320x30bpp@60 Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i219
+- **I/O**: i210
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2
+- **I/O**: 2
+- **I/O - UART**: 1
+- **I/O**: 1
+- **I/O - Serial Bus**: 1
+- **I/O**: Optional
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 4-bit
+- **Expansion - M.2 E-Key 2230**: PCIe x2, USB2.0
+- **Expansion - M.2 B-Key 3042**: SATA, USB2.0
+- **Expansion - M.2 M-Key 2242**: PCIe x2
+- **Others - TPM**: TPM2.0 (Infineon SLB 9670)
+- **Others - Fan**: Smart Fan, 1A@12V
+- **Others - WatchDog Timer**: 65536 Level, , 0~65535 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 23.388 W
+- **Power - Power Consumption (Full Load)**: 9.029 W
+- **Thermal - Fan or Fanless**: Active (Fan Base)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2361
+- **Form-Factor**: 2.5" Pico-ITX SBC
+- **Platform - CPU**: E3950/ E3940/ E3930/ N4200/ N3350
+- **Platform - # of Cores**: 4/ 4/ 2/ 4/ 2
+- **Platform - # of Threads**: 4/ 4/ 2/ 4/ 2
+- **Platform - Max. Turbo Frequency**: 2.00GHz/ 1.8GHz/1.8GHz/ 2.50GHz/ 2.4GHz
+- **Platform - Base Frequency**: 1.6GHz/ 1.6GHz/ 1.3GHz/ 1.1GHz/ 1.1GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 2MB/ 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 12W/ 9W/ 6W/ 6W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: LPDDR4-2400
+- **Memory - Max. Capacity**: Onboard 4GB
+- **Memory - # of Channels**: 2
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 505
+- **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp @30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O**: i210IT
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: Option to SMBus
+- **I/O**: 1
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: Option to mini-PCIe
+- **Storage - eMMC**: 32GB
+- **Expansion - M.2 E-Key 2230**: PCIe x1, USB2.0
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
+- **Others - TPM**: TPM2.0 (Infineon SLB 9670)
+- **Others - Fan**: Fan (12V)
+- **Others - WatchDog Timer**: 65536 Level, , 0~65535 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12/24V Selectable
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: E3950: 8.59 W (12V) / E3950: 8.81 W (24V)
+- **Power - Power Consumption (Full Load)**: E3950: 26.27 W (12V) / E3950: 26.51 W (24V)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2360
+- **Form-Factor**: 2.5” Pico-ITX (MI/O-Ultra) SBC
+- **Platform - CPU**: E3940/ E3930/ N4200/ N3350
+- **Platform - # of Cores**: 4/ 2/ 4/ 2
+- **Platform - # of Threads**: 4/ 2/ 4/ 2
+- **Platform - Max. Turbo Frequency**: 1.8GHz/1.8GHz/ 2.50GHz/ 2.4GHz
+- **Platform - Base Frequency**: 1.6GHz/ 1.3GHz/ 1.1GHz/ 1.1GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB/ 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 9W/ 6W/ 6W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1867
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 505
+- **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
+- **Graphics - VGA**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP**: 24-bit, 1440 x 900
+- **Graphics - HDMI1**: HDMI1.4b 3840x2160@30Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2 (3 with MIOe)
+- **I/O - Ethernet**: i210AT
+- **I/O - SATA**: 1
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 2 (5.0 Gb/s)
+- **I/O**: 2
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: Option to SMBus (Intel LPSS)
+- **I/O**: 1
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: H/S (SATA, USB2.0)
+- **Expansion - mini-PCIe**: F/S (PCIex1, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - WatchDog Timer**: 1~255 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: N4200: 4.89 W (12V) / N3350: 4.61 W (12V) / E3940: 5.39W (12V)
+- **Power - Power Consumption (Full Load)**: N4200: 12.90 W (12V) / N3350: 17.18 W (12V) / E3940: 13.55W (12V)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-2263
+- **Form-Factor**: 2.5” Pico-ITX (MI/O-Ultra) SBC
+- **Platform - CPU**: J1900/ E3825
+- **Platform - # of Cores**: 4/ 2
+- **Platform - # of Threads**: 4 /2
+- **Platform - Max. Turbo Frequency**: 2.42GHz / -
+- **Platform - Base Frequency**: 2.0GHz/ 1.33GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 1MB
+- **Platform - CPU TDP (Watt)**: 10W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1333/ DDR3L-1066
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics Z3700 Series
+- **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.2, OGLES2.0
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 24-bit, 1440 x 900
+- **Graphics - HDMI1**: Opt. to VGA
+- **Graphics - # of Display Pipe (Multi-Display)**: 3 (2 with MIOe)
+- **I/O - Ethernet**: i210AT
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 1
+- **I/O**: 3
+- **I/O - UART**: 1
+- **I/O**: 1
+- **I/O**: Support
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: H/S (SATA, SMBus, no USB2.0)
+- **Expansion - mini-PCIe**: H/S (PCIex1, USB2.0, SMBus)
+- **Expansion - MIOe**: Support
+- **Others - Fan**: 12V Only
+- **Others - WatchDog Timer**: 1~255 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: Wafer 2P 3.96mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: J1900: 0.86@12V / E3825: '0.59@12V
+- **Power - Power Consumption (Full Load)**: J1900: 1.04@12V / E3825: 0.76@12V
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-3360
+- **Form-Factor**: 2.5” Pico-ITX (MI/O-Ultra) SBC
+- **Platform - CPU**: N4200/ N3350
+- **Platform - # of Cores**: 4/ 2
+- **Platform - # of Threads**: 4 /2
+- **Platform - Max. Turbo Frequency**: 2.50GHz/ 2.40GHz
+- **Platform - Base Frequency**: 1.10GHz/ 1.10GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 6W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L-1867
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel® HD Graphics 505
+- **Graphics - 3D Accelerator**: DX12, OGL4.3, OCL2.0
+- **Graphics - VGA**: 1920 x 1200 @ 60Hz
+- **Graphics - LFP**: 48-bit, 1920 x 1200
+- **Graphics**: Opt. eDP1.3, 3840 x 2160@60Hz
+- **Graphics - HDMI1**: HDMI 1.4b, 3840x2160x24bpp @30Hz
+- **Graphics - DisplayPort1**: Option HDMI
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O**: Gen3 (6.0GT/s)
+- **I/O**: 1
+- **I/O**: 4
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: 1
+- **I/O**: 1
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: H/S (SATA, USB2.0)
+- **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - WatchDog Timer**: 65536 Level, Minute or Second
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: ATX 2x2 90D, /  Optional 180D, DC-Jack
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: 0.37 @ 12V (4.48W)
+- **Power - Power Consumption (Full Load)**: 1.44 @ 12V (17.38W)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0~60C
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### MIO-3260
+- **Form-Factor**: 2.5” Pico-ITX (MI/O-Ultra) SBC
+- **Platform - CPU**: E3825/ N2930
+- **Platform - # of Cores**: 4/ 2
+- **Platform - # of Threads**: 4 /2
+- **Platform - Max. Turbo Frequency**: 2.42 GHz/ -
+- **Platform - Base Frequency**: 2.0 GHz/1.33 GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 1MB
+- **Platform - CPU TDP (Watt)**: 7.5W/ 6W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L 1333/ 1066 MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel Gen7 graphic engine
+- **Graphics - 3D Accelerator**: DX11, OGL3.0, OCL1.1, OGLES2.0
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 1920 x 1200 @ 60Hz
+- **Graphics - DisplayPort1**: Option HDMI
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 1(from MIOe)
+- **I/O**: 4 (internal)
+- **I/O - UART**: 2
+- **I/O - Serial Bus**: 1
+- **I/O**: 1
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0)
+- **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
+- **Expansion - MIOe**: Support
+- **Others - WatchDog Timer**: 1~255 sec
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: From 64pin connecter A
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: E3825: 4.47W / N2930: 5.08W
+- **Power - Power Consumption (Full Load)**: E3835: 7.13W / N2930: 5.08W
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### PCM-3365
+- **Form-Factor**: PC/104 CPU Board
+- **Platform - CPU**: E3845/ E3825/ N2930
+- **Platform - # of Cores**: 4/ '4/ 2
+- **Platform - # of Threads**: 4/ '4/ 2
+- **Platform - Max. Turbo Frequency**: -/ -/ 2.16 GHz
+- **Platform - Base Frequency**: 1.91GHz/1.33 GHz/ 1.83GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 1MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 10W/ 6W/ 7.5W
+- **Platform - BIOS**: AMI UEFI 64Mbit
+- **Memory - Technology**: DDR3L 1333/ 1066 MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel Gen7 graphic engine
+- **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.1
+- **Graphics - VGA**: Up to 2560 x 1600 @ 60Hz
+- **Graphics - LFP**: 1920 x 1200 @ 60Hz
+- **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @60Hz
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210IT
+- **I/O - SATA**: 1
+- **I/O**: Gen2 (3.0 Gb/s)
+- **I/O**: 6
+- **I/O - UART**: 1
+- **I/O**: 2
+- **I/O - Serial Bus**: Option to SMBus
+- **I/O**: Support
+- **I/O - Audio**: Intel High Definition audio interface (requires an audio extension module P/N: / PCE-SA01-00A1E
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA signal shared with Onboard flash)
+- **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
+- **Others - WatchDog Timer**: 1-255 sec/min, output to Reset
+- **Power - Power Type**: AT, ATX (Support PC104-Plus Power module)
+- **Power - Power Supply Voltage**: 12V, 5V, 5VSB
+- **Power - Connector**: Wafer 8P 2.00mm
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: E3845: 4.72W / E3825: 4.47W / N2930: 4.42W
+- **Power - Power Consumption (Full Load)**: E3845: 7.69W / E3825: 5.68W / N2930: 6.84W
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B
+
+### PCM-9563
+- **Form-Factor**: 5.25" Single Board Computer
+- **Platform - CPU**: N4200/ N3350
+- **Platform - # of Cores**: 4/ 2
+- **Platform - # of Threads**: 4 /2
+- **Platform - Max. Turbo Frequency**: 2.50GHz/ 2.40GHz
+- **Platform - Base Frequency**: 1.10GHz/ 1.10GHz
+- **Platform - Last Level Cache (LLC)**: 2MB/ 2MB
+- **Platform - CPU TDP (Watt)**: 6W/ 6W
+- **Platform - BIOS**: AMI EFI 16Mbit
+- **Memory - Technology**: DDR3L 1867MHz
+- **Memory - Max. Capacity**: Up to 8GB
+- **Memory - # of Channels**: 1
+- **Memory - # of Sockets**: 1
+- **Graphics - Chipset**: Integrated SoC
+- **Graphics - Controller**: Intel Gen9 graphic engine
+- **Graphics - 3D Accelerator**: DX11, OGL3.2, OCL1.1
+- **Graphics - VGA**: 1920 x 1200
+- **Graphics - LFP**: 48-bit, 1920 x 1200 @ 60Hz
+- **Graphics**: v1.4 (1920x1200@ 60Hz)
+- **Graphics - HDMI1**: HDMI1.4a, 1920x1200x24bpp @30Hz
+- **Graphics - DisplayPort1**: DP 1.2a(1920 x 1200 @60Hz)/ HDMI1.4a, (1920x1200x24bpp @30Hz)
+- **Graphics - # of Display Pipe (Multi-Display)**: 2
+- **I/O - Ethernet**: i210
+- **I/O**: i210, (3rd LAN support by request)
+- **I/O - SATA**: 2 (2nd support by request)
+- **I/O**: Gen3 (6.0 Gb/s)
+- **I/O**: 2
+- **I/O**: 6
+- **I/O - UART**: 2
+- **I/O**: 4
+- **I/O - Serial Bus**: Option to SMBus
+- **I/O**: Support
+- **I/O - Audio**: ALC888S
+- **I/O - GPIO (DIO)**: 8-bit
+- **Storage - mSATA**: F/S (SATA, USB2.0)
+- **Expansion - M.2 E-Key 2230**: 1
+- **Expansion - mini-PCIe**: Opt. to mSATA,  (PCIex1, USB2.0)
+- **Expansion - PCI104**: 1
+- **Others - WatchDog Timer**: 255 levels timer interval, programmable by software
+- **Power - Power Type**: AT, ATX
+- **Power - Power Supply Voltage**: 12V
+- **Power - Connector**: 2X2 ATX Connector
+- **Power - Power Management**: ACPI
+- **Power - Power Consumption (Idle)**: N4200: 0.44 @ 12V (5.28W) / N3350: 0.48 @12V(5.76W)
+- **Power - Power Consumption (Full Load)**: N4200: 1.32 @ 12V (15.84W) / N3350: 1.36 @12V(16.32W)
+- **Thermal - Fan or Fanless**: Passive (Fan-less)
+- **Environment - Operating Temperature / (air flow 0.7 m/sec)**: 0 ~ 60 °C (32 ~ 140 °F); Extend: -40 ~ 85 °C (-40 ~ 185 °F)
+- **Environment - Storage Temperature**: -40~85C
+- **Environment - Relative Humidity (Operating)**: 40 °C @ 95% RH Non-Condensing
+- **Environment - Relative Humidity (Storage)**: -40 °C ~ 85 °C and 60 °C @ 95% RH Non-Condensing
+- **Certification - EMC**: CE/FCC Class B

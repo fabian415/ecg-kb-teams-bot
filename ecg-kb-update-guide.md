@@ -7,11 +7,14 @@ ECG 專案助理是 OpenClaw 上的 agent（id：`ecg-kb`），根據一份唯�
 資料流向：
 
 ```
-PM 維護的「ECG Project Status Update」Excel
-        │  放進 ~/ecg-kb-pipeline/inbox/
-        ▼
-auto_update.sh（systemd timer 每 30 分鐘檢查一次；Excel 沒變就跳過）
-  ① ecg_kb_builder.py   Excel → 8 份 md + 圖片（純 Python）
+「ECG Project Status Update」Excel        「ISG & ISG2 Product Life Cycle」Excel
+  放進 ~/ecg-kb-pipeline/inbox/             放進 ~/ecg-kb-pipeline/inbox/plc/
+        │                                         │
+        └────────────────────┬────────────────────┘
+                             ▼
+auto_update.sh（systemd timer 每 30 分鐘檢查一次；兩份 Excel 都沒變就跳過）
+  ① ecg_kb_builder.py   ECG Excel → 01–08 md + 圖片（純 Python）
+     plc_builder.py      Product Life Cycle Excel → 09 兩份 md + 圖片（純 Python）
   ② 本地 vLLM            只解析新的或改過的簡報/圖表（以圖片 md5 快取）
   ③ upload_images.py    只上傳新的或改過的圖片到 Azure Blob
   ④ validate_kb.py      檢查關卡 + 和線上版本的差異摘要
@@ -62,7 +65,11 @@ loginctl enable-linger $USER    # 沒登入時 timer 也會跑
 
 ### 平常的操作
 
-1. 把新版 Excel 放進 `~/ecg-kb-pipeline/inbox/`（檔名不限，取最新修改的那份）。
+1. 把新版 Excel 放進對應的資料夾（檔名不限，各自取最新修改的那份）：
+   - ECG Project Status Update → `~/ecg-kb-pipeline/inbox/`
+   - ISG & ISG2 Product Life Cycle（每季）→ `~/ecg-kb-pipeline/inbox/plc/`
+
+   只換其中一份就好，另一份留著不動；每次都會用兩份建出完整的 01–09。
 2. 最多 30 分鐘內會自動處理；想立刻跑：`./auto_update.sh`。
 3. `APPLY_MODE="review"`（預設）時，建好後會停在「待確認」：
 
@@ -75,12 +82,27 @@ loginctl enable-linger $USER    # 沒登入時 timer 也會跑
    前幾次建議都用 review；穩定後可改成 `APPLY_MODE="auto"`，檢查全數通過就直接上線，有疑慮的仍會停下來等確認。
 4. 通知記錄在 `~/ecg-kb-pipeline/notify.log`；設定 `NOTIFY_CMD` 可轉寄到信箱或 Teams。
 
+### ISG & ISG2 Product Life Cycle（09）
+
+`plc_builder.py` 從這份 Excel 產生兩個檔案：
+
+| 檔案 | 內容 |
+|---|---|
+| `09_ISG_Product_Lifecycle.md` | 名詞定義、每個型號一行的生命週期資料、比較圖的 VLM 解析、History |
+| `09_ISG_Model_Index.md` | 型號 → 上面那份檔案的行號（型號很多，不放進 `INDEX.md`，避免 `INDEX.md` 大到 agent 讀不完） |
+
+- 四個分頁都要在，名稱不能改：`History`、`IPC, Server, ITS, IVS, ECU,AIR`、`Terminology`、`IPC,MIPC Product  Lifecycle`（Product 後面是兩個空格）。
+- 主表用表頭文字找欄位（`Model Name`、`Category`、`Phase In`、`LTB`…），欄位位置移動沒關係，改名要調整 `plc_builder.py` 的 `COLUMNS`。
+- Excel 裡隱藏（收合）的列也會收錄。
+- 09 上線後，`inbox/plc/` 要一直留著至少一份 Excel；清空的話建置會被擋下，避免把 09 從知識庫刪掉。
+
 ### 檢查關卡會擋下什麼
 
 | 結果 | 情況 | 處理 |
 |---|---|---|
 | ❌ 不通過，不更新 | 轉檔失敗（找不到 `Model`、`Model Name` 或表頭文字、缺分頁）、缺檔、非 UTF-8、還有 `{{IMAGE_BASE_URL}}` | 看 `runs/<時間>/build.log`；多半是 Excel 版面改了，要調整 `ecg_kb_builder.py` 的 `LAYOUT` |
-| ⚠️ 需要人工確認 | 型號數減少超過 5%、某檔案縮小超過 30%、出現沒設定過的新分頁、有新圖片但沒設定 SAS 無法上傳 | 確認是預期的變動就 `--approve` |
+| ❌ 不通過，不更新 | 線上已有 09，但這次建置沒有 09 | 確認 `inbox/plc/` 裡有 Product Life Cycle 的 Excel |
+| ⚠️ 需要人工確認 | 09 型號列減少超過 5%、型號數減少超過 5%、某檔案縮小超過 30%、出現沒設定過的新分頁、有新圖片但沒設定 SAS 無法上傳 | 確認是預期的變動就 `--approve` |
 | ℹ️ 提示 | 有圖表還沒 VLM 解析、Excel 內有壞圖 | 不影響上線 |
 
 ### Excel 版面改了怎麼辦
@@ -88,6 +110,8 @@ loginctl enable-linger $USER    # 沒登入時 timer 也會跑
 轉換規則集中在 `ecg_kb_builder.py` 開頭的 `LAYOUT`：每個分頁對應哪份檔案、用哪種轉換（`table` 一般表格／`npi` 型號時程卡片／`spec` 規格選型卡片），以及用來定位表頭的文字。新增分頁：在 `LAYOUT` 加一行；不需要的分頁：加進 `IGNORED_SHEETS`。
 
 ## 手動更新步驟（舊流程，仍可使用）
+
+> ⚠️ 舊版的 `md_knowledge/` 來源資料夾沒有 09，直接跑 `./update_kb.sh` 會把 09 從知識庫移除（`--dry-run` 會顯示「－ 移除 09_…」）。日常更新請用 `auto_update.sh`。
 
 ### 1. 放入新資料
 

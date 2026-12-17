@@ -29,7 +29,16 @@ REQUIRED = [
     "07_SOM_SKU_Perf_Power.md",
     "08_Visual_Slides_and_Roadmaps.md",
 ]
+# 由 plc_builder.py 產生（inbox/plc/ 有 ISG Product Life Cycle Excel 時）
+PLC_FILES = ["09_ISG_Product_Lifecycle.md", "09_ISG_Model_Index.md"]
 MODEL_LINE = re.compile(r"^- \*\*(.+?)\*\* — (.*)$")
+
+
+def plc_rows(path: Path) -> int:
+    """09 檔裡的型號列數（每個型號一行：- **型號**｜...）。"""
+    if not path.is_file():
+        return 0
+    return sum(1 for l in path.read_text(encoding="utf-8").splitlines() if l.startswith("- **") and "｜" in l)
 
 
 def index_models(kdir: Path) -> dict:
@@ -63,7 +72,9 @@ def main():
     errors, reviews, notes = [], [], []
 
     # ---- 基本檢查 ----
-    for name in REQUIRED:
+    has_plc = any((d / n).exists() for d in (new_k, live_k) for n in PLC_FILES)
+    required = REQUIRED + (PLC_FILES if has_plc else [])
+    for name in required:
         f = new_k / name
         if not f.is_file() or f.stat().st_size == 0:
             errors.append(f"缺少或空白：{name}")
@@ -75,7 +86,7 @@ def main():
             continue
         if "{{IMAGE_BASE_URL}}" in text:
             errors.append(f"{name} 還有 {{{{IMAGE_BASE_URL}}}}（建置時沒給 --base-url）")
-    extra = sorted(p.name for p in new_k.glob("*.md") if p.name not in REQUIRED)
+    extra = sorted(p.name for p in new_k.glob("*.md") if p.name not in required)
     if extra:
         reviews.append(f"多出預期外的檔案：{', '.join(extra)}")
 
@@ -104,8 +115,16 @@ def main():
             if drop > a.max_drop:
                 reviews.append(f"型號數減少 {drop:.1%}（{len(live_models)} → {len(new_models)}），超過 {a.max_drop:.0%}")
 
+    l_rows, n_rows = plc_rows(live_k / PLC_FILES[0]), plc_rows(new_k / PLC_FILES[0])
+    if has_plc and not (new_k / PLC_FILES[0]).exists() and (live_k / PLC_FILES[0]).exists():
+        errors.append("線上有 ISG Product Life Cycle（09），這次建置沒有，上線會把它刪掉；請確認 inbox/plc/ 裡有 Excel")
+    elif l_rows and n_rows < l_rows * (1 - a.max_drop):
+        reviews.append(f"ISG Product Life Cycle 型號列減少（{l_rows} → {n_rows}），超過 {a.max_drop:.0%}")
+    elif n_rows != l_rows:
+        notes.append(f"ISG Product Life Cycle 型號列 {l_rows} → {n_rows}")
+
     files = []
-    for name in REQUIRED:
+    for name in required:
         nf, lf = new_k / name, live_k / name
         n_lines = nf.read_text(encoding="utf-8").count("\n") if nf.exists() else 0
         l_lines = lf.read_text(encoding="utf-8").count("\n") if lf.exists() else 0

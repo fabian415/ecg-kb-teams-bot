@@ -17,6 +17,18 @@ models = defaultdict(lambda: defaultdict(list))
 for f in files:
     text = f.read_text(encoding="utf-8").splitlines()
     lines_out.append(f"### {f.name}（共 {len(text)} 行）")
+    if f.name.startswith("09_ISG_"):
+        # ISG Product Life Cycle 有 600 多個型號，型號索引獨立在 09_ISG_Model_Index.md，這裡只指路
+        if f.name == "09_ISG_Model_Index.md":
+            lines_out.append("- IPC、Server、ITS、IVS、ECU、AIR、SKY、HPC、Blade IPC、Machine Vision、工業 GPU 等型號"
+                             "（例如 IPC-、PCE-、PCA-、ASMB-、ITA-、ECU-、SKY-、HPC-、MIC-、AIMB-7xx）的索引在這一份，"
+                             "下面第二節沒有列")
+        else:
+            for i, l in enumerate(text, 1):
+                if l.startswith("## "):
+                    lines_out.append(f"- L{i}: {l[3:]}")
+        lines_out.append("")
+        continue
     for i, l in enumerate(text, 1):
         m = re.match(r'^(#{1,3}) (.*)', l)
         if m and len(m.group(1)) >= 2:
@@ -34,6 +46,6 @@ for mdl in sorted(models):
         s = ",".join(map(str, ls[:8])) + ("…" if len(ls) > 8 else "")
         parts.append(f"{fn[:2]}:{s}")
     lines_out.append(f"- **{mdl}** — " + "; ".join(parts))
-lines_out += ["", "檔名代號：" + "、".join(f"`{f.name[:2]}`={f.name}" for f in files)]
+lines_out += ["", "檔名代號：" + "、".join(f"`{f.name[:2]}`={f.name}" for f in files if not f.name.startswith("09_ISG_"))]
 out.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
 print(len(models), "models;", out.stat().st_size, "bytes;", len(lines_out), "lines")

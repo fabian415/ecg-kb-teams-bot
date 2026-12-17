@@ -33,7 +33,6 @@ Teams App「ECG 助理 測試」（新）
 2. Name：`ECG 專案助理 Bot (Test)`，Account types：**Single tenant**
 3. 記下 **Application (client) ID**（下面的 `<TEST_APP_ID>`）
 4. **Certificates & secrets → New client secret**，複製 **Value**（不是 Secret ID，只顯示一次）
-5. Entra → **Users** → 自己的帳號，記下 **Object ID**（下面的 `<MY_OBJECT_ID>`）
 
 ### A2. Azure Bot
 
@@ -91,7 +90,9 @@ cp ~/.openclaw/openclaw.json ~/.openclaw/openclaw.json.bak-before-ecg-test
 nano ~/.openclaw/openclaw.json
 ```
 
-在 `channels.msteams.accounts` 裡，`ecg-kb` 的旁邊加入（注意兩個項目之間的逗號）：
+在 `channels.msteams.accounts` 裡，`ecg-kb` 的旁邊**新增**一個 `ecg-kb-test` 帳號（注意兩個項目之間的逗號）：
+
+> ⚠️ 不要直接改 `ecg-kb` 帳號。它的 `webhook.path` 要維持 `/api/messages/ecg-kb`、`enabled` 維持 `false`。
 
 ```json
 "ecg-kb-test": {
@@ -99,13 +100,15 @@ nano ~/.openclaw/openclaw.json
   "appPassword": "${ECG_TEST_TEAMS_APP_PASSWORD}",
   "tenantId": "${MSTEAMS_TENANT_ID}",
   "webhook": { "path": "/api/messages/ecg-kb-test" },
-  "dmPolicy": "allowlist",
-  "allowFrom": ["<MY_OBJECT_ID>"],
+  "dmPolicy": "open",
+  "allowFrom": ["*"],
   "groupPolicy": "disabled",
   "streaming": { "mode": "off", "block": { "enabled": true } },
   "markdown": { "tables": "bullets" }
 }
 ```
+
+`dmPolicy: open` 加 `allowFrom: ["*"]` 表示公司內任何人都能私聊這個 Bot。要讓測試版也有提示問題，可以把 `ecg-kb` 的 `promptStarters` 整段複製過來。
 
 在 `bindings` 陣列加一筆：
 
@@ -136,7 +139,9 @@ python3 -I build_teams_package.py <TEST_APP_ID> ecg-kb-test-teams-app.zip
 
 把 zip 下載到自己的電腦，Teams → **Apps → Manage your apps → Upload an app → Upload a custom app**。
 
-只自己 sideload，**不要交給 Teams 管理員上架**。
+要給其他人測試，就把同一個 zip 傳給他們，請他們用同樣方式自己上傳。Bot 已經開放給所有人，裝了就能用。
+
+**不要交給 Teams 管理員上架**，避免跟正式版的「ECG 專案助理」同時出現在公司 App 清單。
 
 ---
 
@@ -209,9 +214,10 @@ openclaw gateway restart
 |---|---|
 | Teams 完全沒反應 | 依序看：① `devtunnel show advantech-pw-bot-1211.jpe1` 的 Host connections 是 1 ② `journalctl --user -u openclaw-teams-proxy -n 20` 有沒有收到請求 ③ `openclaw channels status --probe` |
 | proxy log 顯示 `404 refused` | A4 的路徑沒加，或改完沒 `daemon-reload` + `restart` |
+| proxy log 顯示 `-> 404`（沒有 refused） | proxy 有轉過去，但 OpenClaw 沒有聽這個路徑。`probe` 看不到 `ecg-kb-test` 帳號的話，通常是 A5 改到 `ecg-kb` 而不是新增帳號 |
 | `ecg-kb-test` 顯示 `not configured` | 帳號裡少了 `tenantId`，或 `.env` 的兩個變數沒寫 |
 | 401 / JWT 驗證失敗（從 Teams 傳的訊息） | secret 複製成 Secret ID，或 Azure Bot 的 Type of App 不是 Single Tenant |
-| 有收到請求但不回覆 | `allowFrom` 不是你的 Entra **Object ID** |
+| 有收到請求但不回覆 | 確認 `ecg-kb-test` 是 `dmPolicy: "open"`、`allowFrom: ["*"]`；再看 `journalctl --user -u openclaw-gateway -n 50` 有沒有錯誤 |
 | 比較題是條列，開頭有 `(table)` | msteams 外掛的表格修補不見了：`python3 -I ~/workspace/advantech-project-update-3/ecg-kb-tools/teams-app/patch_msteams_tables.py`，再 `openclaw gateway restart` |
 | devtunnel 找不到或連不上 | tunnel 30 天會過期，或登入過期：`devtunnel user show` 檢查，必要時 `devtunnel user login -d` |
 
